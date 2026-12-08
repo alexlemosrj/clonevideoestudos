@@ -20,7 +20,8 @@
     {
       "id": "p10",
       "document": "experiments/P10.md",
-      "kind": "marco"
+      "kind": "marco",
+      "status": "aguarda_aceite_estatico"
     },
     {
       "id": "p7",
@@ -72,6 +73,17 @@
       "document": "PROJECT_STATE.json",
       "kind": "gate",
       "status": "bloqueado"
+    },
+    {
+      "id": "piloto-s009",
+      "document": "experiments/S009_PILOTO.md",
+      "kind": "proposta",
+      "status": "bloqueado"
+    },
+    {
+      "id": "provedores",
+      "document": "PROVEDORES_VISUAL_REMAKE.md",
+      "kind": "auditoria_documental"
     }
   ],
   "edges": [
@@ -174,6 +186,17 @@
       "from": "evidencias",
       "rel": "regido_por",
       "to": "direitos"
+    },
+    {
+      "from": "piloto-s009",
+      "rel": "depende_do_gate",
+      "to": "g3b"
+    },
+    {
+      "from": "piloto-s009",
+      "rel": "compara_provedores_em",
+      "to": "provedores"
     }
-  ]
+  ],
+  "snapshot_revision": "2026-12-08.3"
 }

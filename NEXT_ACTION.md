@@ -1,30 +1,22 @@
-# Próxima missão · correção estática de P10
+# Próxima missão · decisão estática de P10
 
-Prepare e avalie uma edição localizada de F0329 para aplicar a aparência de cabelo e traje comum de Iara, preservando o gesto de marcha. A proposta explora composição local offline com o acervo existente. A entrega é um parecer de candidato estático para decisão humana.
+O Product Owner deve avaliar **P10-F0329-L1** no comparador portátil privado de P10. O HTML incorpora os dois PNGs e abre offline como arquivo único. Um PNG lado a lado atende à consulta sem JavaScript. A correção local está concluída e o marco aguarda decisão humana. A prova tem escopo estático em F0329.
 
-## Pré-condições e entradas
+## Evidência para a decisão
 
-- Confirme o [estado atual](CURRENT_STATE.md) e o aceite do P9-S1.
-- Leia a [ficha de P10](experiments/P10.md), as [regras](AGENTS.md) e a [matriz de direitos](RIGHTS_PROVENANCE.md).
-- Recupere F0329, a dorsal REF-H01-BACK-V1, o JPEG P10-VR-A e seu parecer pelo [índice de evidências](EVIDENCE_INDEX.json). O custodiante fornece os arquivos no ambiente autorizado. Verifique cada SHA-256 antes de avaliar.
-- Use F0305 e F0306, quando acessíveis, para leitura de continuidade do traje. A matriz do still é F0329.
+Solicite ao custodiante apenas o pacote P10-F0329-L1, incluindo comparador, máscara, medições e parecer. Confira o [índice de evidências](EVIDENCE_INDEX.json) antes de abrir a prova. Se a matriz ou o retorno não estiverem no ambiente autorizado, solicite os IDs F0329 e P10-VR-A do mesmo índice.
 
-| Entrada essencial | SHA-256 |
+| Registro | SHA-256 |
 | --- | --- |
-| F0329 | 6e3364b14f36c03a9986615ba4a0ba30430343e2e0aab112ece2b7950ab4faaa |
-| REF-H01-BACK-V1 | 2d1dce84da4451483b520f783ba49fc081a11238729ea8cfd3c90fe7aaea1e7a |
-| P10-VR-A | d9a25ba8aad30be9ba89960cbf0b22b5075ba2df67a817344658d5899a5a1037 |
+| PNG P10-F0329-L1 | a813cdf39e54a4b496d3cbf9b3d834b4f8cb7ef2cdc60e14b1eed9fae0ad63ed |
+| Máscara | 4691312fa7b5deeb392bee89803d7e3a76eef1d89bbc2e8a4427c236604f5aac |
+| Lacre da prova original | 1cee025b44e24f807bfa04c7555a675e9cc2160dad71179f3e55c32bd58c16b4 |
+| HTML portátil | 633e2fa879a614a6252c5968e7ab9ffe4ac4b53ee37eebf6be72e0b2f18457c8 |
 
-## Procedimento
+1. Compare o derivado com F0329 no raster nativo. Reveja braços, apoio e recorte do pé, sombra, perspectiva, luz e foco.
+2. Avalie se o colete com textura simplificada, a calça e a adaptação tonal do cabelo representam Iara no traje comum nesse still. A silhueta e a pele visível têm proteção.
+3. Registre a decisão humana com ID, variante, escopo, data e hash. Se houver ajustes, identifique o critério visual para revisão.
 
-1. Compare P10-VR-A com F0329 por sobreposição sem reenquadrar. Confirme as diferenças dos braços, pés e silhueta. Use a dorsal e o retorno somente para aparência dentro da zona visível autorizada.
-2. Delimite cabelo e partes do traje comum dentro do contorno de F0329. Preserve pele visível, mãos, pés, recorte, eixo, sombra, luz e foco.
-3. Teste uma composição interna e registre o método. Confira se os pixels protegidos vieram da matriz. Nomeie a variante como derivado e mantenha a origem verificável.
-4. Aplique a triagem da arquitetura e faça a avaliação visual de pose, contato dos pés, escala, perspectiva, luz, foco e integração. Se houver ambiguidade, indique o que ficou indeterminado.
-5. Entregue comparação, máscara ou delimitação, hashes, medidas e parecer. O Product Owner decide o aceite estático.
+A triagem mediu 0 px nos eixos de cúpula, arco e parapeito aferidos e 0 de 212.911 pixels alterados fora da máscara. Essa medição sustenta o parecer visual e o aceite continua pendente. P9-S1 conserva o aceite estático vigente. O encadeamento P10 → P7 → P2 segue o [estado atual](CURRENT_STATE.md). Piloto temporal, nova geração, gasto e redistribuição de mídia exigem autorização específica.
 
-## Aceite e interrupção
-
-A edição altera somente a aparência autorizada, mantém o apoio e o recorte dos pés, os braços, a ação e os marcos da cidade. A integração com luz e foco precisa ser legível na comparação. A triagem arquitetônica mede cúpula e arco em x e y e parapeito em y. A decisão do Product Owner encerra o marco.
-
-Pare se faltar o acervo autorizado, se os hashes divergirem, se o método exigir mover a pose ou se o resultado perder a integração. Registre o bloqueio e a evidência que falta. Nova geração, consumo de créditos, publicação de mídia e execução do piloto G3-B exigem autorização própria. Preserve os resultados existentes e o histórico de reprovação.
+Após a decisão de P10, use os comparativos privados F0137-L0 e P2-F0017-L1 para revisar as limitações em P7 e P2 no encadeamento aprovado. Em P2 a primeira questão é se a adaptação tonal é suficiente nessa escala, pois o retorno histórico não oferece um rosto alinhado ao gesto original. S009 segue como proposta em [S009_PILOTO](experiments/S009_PILOTO.md). O comparador privado e os derivados não integram a publicação.

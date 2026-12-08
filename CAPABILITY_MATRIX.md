@@ -10,8 +10,11 @@
 | Previs e pacote de trabalho | Implementados e testados offline | R3.1 com 25 marcos esquemáticos e pacote v6. Acabamento fotográfico depende de retorno |
 | Rubrica e parecer | Implementados e testados offline | P1.4 e R3.1 registram critérios, evidência, correção escopada e revisão humana |
 | Operação Flow pelo Chrome | Demonstrada experimentalmente | Rodadas reais de imagem com configuração conferida. Integração definitiva futura |
-| Composição estática localizada | Comprovada em P9 | S1 aceita. P10 demanda prova própria |
-| Reprodução dos quatro marcos | Em validação | P9 aceito. P10 aberto. P7 e P2 têm históricos com pendências |
-| Transferência contínua e montagem final | Bloqueada ou futura | G3-B bloqueado. G4 depende do piloto. Filme integral segue como meta |
+| Composição estática localizada | P9 aprovado. P10 tecnicamente medido | S1 aceita. P10-L1 aguarda aceite do Product Owner e tem HTML portátil |
+| Aplicação determinística em P7 e P2 | Demonstrada em diagnósticos estáticos | Igualdade fora da máscara nos dois planos. P7 retém profundidade. P2 preserva gesto e contato, com identidade parcial |
+| Avaliação documental multiprovedor | Concluída no escopo de sete opções | Capacidades e preços publicados. Saldo, qualidade e compatibilidade prática permanecem por confirmar |
+| Transferência contínua e montagem final | Proposta offline, execução bloqueada | G3-B bloqueado. S009 planejada em 120 quadros/5 s. G4 depende do piloto |
 
 [Histórico de testes](HISTORY.md) · [Visual Remake](experiments/README.md).
+
+[Provedores](PROVEDORES_VISUAL_REMAKE.md) · [Piloto S009](experiments/S009_PILOTO.md).

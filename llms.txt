@@ -1,13 +1,13 @@
 # InfinityAI Cinematic Director Engine
 
-> Acervo documental público de continuidade. Snapshot 2026-12-08. P9-S1 aceito como still. P10 é a próxima prova estática.
+> Acervo documental público de continuidade. Snapshot 2026-12-08.3. P9-S1 aceito como still. P10-F0329-L1 aguarda decisão humana.
 
 ## Leitura essencial
 - [Guia](START_HERE.md) — ordem e prompt de retomada.
 - [Governança](AGENTS.md) — papéis, segurança, critérios e encerramento.
 - [Contexto](LLM_CONTEXT.md) — produto, lições, estado e autorizações.
 - [Estado atual](CURRENT_STATE.md) — snapshot e quatro marcos.
-- [Próxima missão](NEXT_ACTION.md) — correção estática localizada de P10.
+- [Próxima missão](NEXT_ACTION.md) — decisão estática sobre P10-F0329-L1.
 
 ## Recuperação opcional
 - [Estado estruturado](PROJECT_STATE.json) — fase, aceites e bloqueios.
@@ -17,3 +17,5 @@
 - [Evidências](EVIDENCE_INDEX.json) e [direitos](RIGHTS_PROVENANCE.md).
 - [Histórico de engenharia](HISTORY.md) e [histórico do acervo](CHANGELOG.md).
 - [Operação](OPERATIONS.md) e [validação](VALIDATION.md).
+
+- [Comparação de provedores](PROVEDORES_VISUAL_REMAKE.md) e [proposta offline para S009](experiments/S009_PILOTO.md).

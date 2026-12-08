@@ -11,3 +11,13 @@ A recuperação distinguiu P9-S1 aceito de S2 diagnóstica. Identificou P10 aber
 O conjunto de publicação é definido por lista explícita de arquivos textuais. Os controles de pré-envio verificam extensão, bytes UTF-8, JSON, caminhos relativos, correspondência de estados, hashes, indicadores de segredos e dados privados e ausência de código, patches, bundles, compactados e mídia. Direitos de redistribuição são controlados pela matriz de proveniência. Nenhum visual integra a lista deste snapshot por falta de comprovação pública por ativo.
 
 O MANIFEST registra o SHA-256 e o tamanho dos arquivos publicados. O próprio manifesto é coberto pelo commit do Git. Este ensaio mede a capacidade de retomar pela documentação. As contagens da suíte de engenharia em HISTORY são evidências históricas. [Manifesto](MANIFEST.json) · [Governança](AGENTS.md) · [Direitos](RIGHTS_PROVENANCE.md).
+
+## Revisão local 2026-12-08.2
+
+Foram conferidos os 28 arquivos textuais do manifesto de origem. A prova privada passou na conferência de entradas e lacres, na verificação de links locais do comparador e na análise de sintaxe JavaScript. O replay reproduziu seis arquivos por SHA-256. Os quatro controles da régua repetiram os deslocamentos e os estados arquivados. A maior diferença absoluta de correlação dos controles em relação ao registro anterior foi 0.00004065. O histórico lacrado permaneceu preservado.
+
+A revisão local conserva somente o conjunto documental permitido. O comparador, máscaras, imagens e a reprodução ficam no pacote privado. P10-L1 tem avaliação técnica e parecer visual e aguarda aceite humano.
+
+## Snapshot 2026-12-08.3
+
+A leitura de S009 conferiu SHA-256, resolução, taxa e PTS no arquivo original via ffprobe. O HTML privado de P10 tem apenas imagens incorporadas e o ZIP foi reaberto para conferir os bytes dos PNGs originais. P7 e P2 passaram em diferença de pixels fora da máscara e inspeção estática. Nenhum resultado externo ou temporal foi produzido. A publicação inclui somente documentação sanitizada, com links relativos e manifesto atualizado.

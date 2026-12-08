@@ -1,5 +1,18 @@
 # Histórico do acervo público
 
+## 2026-12-08.3 · prova portátil e viabilidade híbrida
+
+- Disponibilizada a comparação de P10 em HTML autocontido e PNG no acervo privado. P10-L1 aguarda aceite.
+- Registrados diagnósticos determinísticos de P7 e P2, com verificação de pixels protegidos. Preservado o histórico de R2.
+- Verificados os PTS do original de S009 e documentadas a rota local e a alternativa externa de menor custo. Piloto bloqueado.
+- Publicada a comparação documental das sete opções solicitadas e suas limitações. Nenhum crédito consumido.
+
+## 2026-12-08.2 · revisão local, decisão de P10 pendente
+
+- Conferidos os hashes da matriz F0329, da dorsal, de P10-VR-A, do seu parecer e do par de raccord F0305/F0306.
+- Composto P10-F0329-L1 de forma offline. Registrados o teste de integridade, a triagem de arquitetura, o comparador privado e as ressalvas de aparência.
+- Atualizados estado, próxima ação, índice de evidências e manifesto para a decisão humana. Preservados a reprovação de P10-VR-A e o aceite de P9-S1.
+
 ## 2026-12-08 · primeiro snapshot documental
 
 - Criados a entrada universal, o contexto essencial, o estado estruturado e a missão de correção estática do P10.

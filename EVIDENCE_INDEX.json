@@ -196,6 +196,110 @@
       "papel": "Histórico reprovado em gesto e contato",
       "acesso": "privado",
       "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P10-F0329-L1",
+      "kind": "composição local estática",
+      "sha256": "a813cdf39e54a4b496d3cbf9b3d834b4f8cb7ef2cdc60e14b1eed9fae0ad63ed",
+      "papel": "Derivado de F0329. Parecer disponível e aceite pendente",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P10-L1-MASCARA",
+      "kind": "máscara",
+      "sha256": "4691312fa7b5deeb392bee89803d7e3a76eef1d89bbc2e8a4427c236604f5aac",
+      "papel": "Delimitação interna de cabelo, colete e calça",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P10-L1-MEDICOES",
+      "kind": "medição",
+      "sha256": "59e1eee10340d9cfb0fd4444dcea4d644fee72f38b96cd405a8e63d4904f9ffd",
+      "papel": "Triagem arquitetônica, contagem por zona e integridade",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P10-L1-PARECER",
+      "kind": "parecer",
+      "sha256": "23fd729e3a8b4d7377cdfcbb83c0bfe61095652d06757e03c47fd630954a36a5",
+      "papel": "Avaliação visual da composição. Aceite humano pendente",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P10-L1-PACOTE",
+      "kind": "lacre",
+      "sha256": "1cee025b44e24f807bfa04c7555a675e9cc2160dad71179f3e55c32bd58c16b4",
+      "papel": "Pacote privado com comparador e reprodução",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P10-L1-PORTATIL",
+      "kind": "comparador privado",
+      "sha256": "633e2fa879a614a6252c5968e7ab9ffe4ac4b53ee37eebf6be72e0b2f18457c8",
+      "papel": "HTML autocontido para revisão humana de P10",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P10-L1-PRANCHA",
+      "kind": "prancha privada",
+      "sha256": "148caed4d3fcae71a2268de527f5d2da0e88ce51c53b9698e4b8ed36ad4580a3",
+      "papel": "Matriz e candidato lado a lado",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "F0137-L0",
+      "kind": "diagnóstico determinístico",
+      "sha256": "6765daa4e53c21738136a45693a452733a79dc18eebd0dd08402af4a3492b1c1",
+      "papel": "Aparência interna de Iara em F0137. Sem aceite",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P7-L0-COMPARATIVO",
+      "kind": "comparação privada",
+      "sha256": "ecd3e6b8931827242ae8997fa6f0db00407e0349ebf40a29b0b03f64a502cd1d",
+      "papel": "Matriz, diagnóstico e mapa de pixels",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P7-P2-L0-MEDICOES",
+      "kind": "medições privadas",
+      "sha256": "db1775ed4e749235d61cc8fa36dd73ea6b9c489b6e49f573dc401ee065c93531",
+      "papel": "Contagens de P7-L0 e do primeiro diagnóstico de P2",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P2-F0017-L1",
+      "kind": "diagnóstico determinístico",
+      "sha256": "9579841d5c48e29fa333fdc0a4d611e6112ce73b1010ee023df811925ed90dc0",
+      "papel": "Aparência parcial de face e cabelo e proteção do gesto. Sem aceite",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P2-L1-COMPARATIVO",
+      "kind": "comparação privada",
+      "sha256": "873a4aa25d53b00999c8b768b63fc42518683cbc76def5afced643726b7b73dd",
+      "papel": "Matriz, diagnóstico e mapa de pixels",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P2-L1-MEDICOES",
+      "kind": "medições privadas",
+      "sha256": "45d9d69e4ff6c58a0467d7df5a999785d89fb67bcbd87e012221dba0f6eed904",
+      "papel": "Contagens e regiões de P2-F0017-L1",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
     }
   ],
   "ausentes": [
@@ -219,5 +323,6 @@
       "sha256": null,
       "status": "retorno pendente"
     }
-  ]
+  ],
+  "snapshot_revision": "2026-12-08.3"
 }

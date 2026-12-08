@@ -56,32 +56,60 @@
     {
       "id": "P10",
       "matrix": "F0329",
-      "status": "em_aberto",
-      "latest": "P10-VR-A",
-      "result": "reprovado_pose_recorte",
-      "reference": "experiments/P10.md"
+      "status": "aguarda_aceite_estatico",
+      "latest": "P10-F0329-L1",
+      "result": "candidato_com_parecer_visual",
+      "reference": "experiments/P10.md",
+      "previous": {
+        "id": "P10-VR-A",
+        "result": "reprovado_pose_recorte"
+      },
+      "pacote_portatil": "P10-L1-PORTATIL"
     },
     {
       "id": "P7",
       "matrix": "F0137",
-      "status": "visual_remake_pendente",
+      "status": "diagnostico_local_sem_aceite",
       "history": "P7-R2 positivo sem aceite",
-      "reference": "experiments/P7.md"
+      "reference": "experiments/P7.md",
+      "latest": "F0137-L0",
+      "visual_remake_gerado": "pendente"
     },
     {
       "id": "P2",
       "matrix": "F0017",
-      "status": "visual_remake_pendente",
+      "status": "diagnostico_local_sem_aceite",
       "history": "P2-R2 reprovado em gesto e contato",
-      "reference": "experiments/P2.md"
+      "reference": "experiments/P2.md",
+      "latest": "P2-F0017-L1",
+      "visual_remake_gerado": "pendente",
+      "limitation": "identidade_facial_indeterminada"
     }
   ],
   "active_experiments": [
     {
       "id": "P10-CORRECAO-LOCAL",
-      "status": "proxima_missao",
+      "status": "aguarda_decisao_humana",
       "scope": "estático offline",
-      "record": "NEXT_ACTION.md"
+      "record": "NEXT_ACTION.md",
+      "candidate": "P10-F0329-L1"
+    },
+    {
+      "id": "P7-COMPOSICAO-LOCAL",
+      "status": "diagnostico",
+      "candidate": "F0137-L0",
+      "record": "experiments/P7.md"
+    },
+    {
+      "id": "P2-COMPOSICAO-LOCAL",
+      "status": "diagnostico",
+      "candidate": "P2-F0017-L1",
+      "record": "experiments/P2.md"
+    },
+    {
+      "id": "S009-PILOTO",
+      "status": "planejado_bloqueado",
+      "record": "experiments/S009_PILOTO.md"
     }
   ],
   "closed_experiments": [
@@ -153,6 +181,10 @@
       "prerequisites": [
         "aceite estático de P9, P10, P7 e P2",
         "autorização temporal específica"
+      ],
+      "pending": [
+        "aceite estático de P10, P7 e P2",
+        "autorização temporal específica"
       ]
     },
     {
@@ -161,13 +193,14 @@
     }
   ],
   "next_action": {
-    "id": "P10-CORRECAO-LOCAL",
+    "id": "P10-DECISAO-ESTATICA",
     "inputs": [
+      "P10-F0329-L1",
       "F0329",
-      "REF-H01-BACK-V1",
       "P10-VR-A"
     ],
-    "record": "NEXT_ACTION.md"
+    "record": "NEXT_ACTION.md",
+    "portable_evidence": "P10-L1-PORTATIL"
   },
   "restrictions": [
     "documentação pública sanitizada",
@@ -179,8 +212,19 @@
     "record": "EVIDENCE_INDEX.json",
     "rights": "RIGHTS_PROVENANCE.md",
     "provider_returns_archived": 9,
-    "local_compositions_archived": 2,
+    "local_compositions_archived": 3,
     "missing_p9_textual_returns": 2,
-    "public_visual_assets": 0
+    "public_visual_assets": 0,
+    "new_local_diagnostics": 2
+  },
+  "snapshot_revision": "2026-12-08.3",
+  "distribution": "documentacao_publica_sanitizada",
+  "predecessor_local": "2026-12-08.2",
+  "providers": {
+    "record": "PROVEDORES_VISUAL_REMAKE.md",
+    "private_balances": "nao_verificados",
+    "flow": "sem_creditos_informado",
+    "external_spend_usd": 0,
+    "pilot_candidate": "Wan 2.2 Animate Replace via fal"
   }
 }

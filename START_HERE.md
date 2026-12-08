@@ -1,6 +1,6 @@
 # Comece aqui
 
-**Snapshot 2026-12-08.** A prova estática de P9 foi aceita. A correção estática de P10 é a próxima missão. O piloto temporal segue bloqueado.
+**Snapshot 2026-12-08.3 · G3-A.** P9-S1 tem aceite estático. P10-F0329-L1 está disponível em comparação privada portátil e aguarda decisão do Product Owner. P7 e P2 têm diagnósticos locais. O piloto S009 tem proposta offline e segue bloqueado.
 
 ## Leitura essencial em ordem
 
@@ -20,6 +20,8 @@ Uma LLM básica deve consumir os quatro documentos acima e pedir ao custodiante 
 | Quais referências preservam a identidade? | [Iara](characters/IARA.md) e [Mia](characters/MIA.md) |
 | Como conferir uma prova específica? | [P9, P10, P7 e P2](experiments/README.md) |
 | Como retomar, arquivar e fechar uma sessão? | [Operação](OPERATIONS.md) |
+| Quais alternativas ao Flow foram examinadas? | [Provedores](PROVEDORES_VISUAL_REMAKE.md) |
+| Como testar S009 quando autorizado? | [Proposta de piloto](experiments/S009_PILOTO.md) |
 | O que foi estudado fora do produto? | [Upstreams](UPSTREAMS.md) |
 
 ## Prompt universal de retomada
