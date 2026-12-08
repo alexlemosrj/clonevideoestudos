@@ -25,3 +25,7 @@ Este repositório é um acervo documental público. A manutenção do produto e 
 ## Encerramento de sessão
 
 Atualize CURRENT_STATE, NEXT_ACTION e PROJECT_STATE juntos. Ajuste LLM_CONTEXT quando a próxima sessão depender de novo conhecimento. Registre a decisão em DECISIONS, o resultado na ficha do plano e a mudança em CHANGELOG. Verifique a coerência dos gates, reconfira direitos e atualize MANIFEST. Publique somente o snapshot autorizado e confira a leitura remota.
+
+## Checkpoints durante o trabalho (obrigatório)
+
+Siga [CHECKPOINT_PROTOCOL.md](CHECKPOINT_PROTOCOL.md) em todas as sessões: checkpoint local a cada evento relevante e no máximo a cada 10 minutos ou 5 operações; publicação sanitizada por marco e até 30 minutos quando houver mudança material. Registre síntese de justificativas técnicas e evidências, não raciocínio privado ou logs brutos. Não espere o encerramento.
