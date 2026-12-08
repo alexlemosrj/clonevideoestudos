@@ -1,5 +1,7 @@
 # Handoff operacional · Gemini no Antigravity
 
+**Atualização 2026-12-08.10:** a missão de recuperação abaixo foi concluída no snapshot 2026-12-08.9. Não repeti-la. O pacote temporal e a previs foram recuperados e lacrados; saldo elegível fal.ai pendente e HeyGen inadequado para S009. Consulte [NEXT_ACTION.md](NEXT_ACTION.md) para a missão vigente e siga [CHECKPOINT_PROTOCOL.md](CHECKPOINT_PROTOCOL.md) durante a sessão. O histórico abaixo permanece para rastreabilidade.
+
 Snapshot 2026-12-08.8. O Product Owner autorizou a transferência temporária da execução operacional para os modelos Gemini disponíveis no Antigravity enquanto o Codex estiver indisponível por limite de uso. A previsão de retorno informada na sessão é 12/12/2026; não é garantia de disponibilidade. A autoridade de aprovação continua com o Product Owner.
 
 ## Base e estado
