@@ -1,10 +1,9 @@
-# Próxima ação · decisão sobre os stills de G3-A
+# Próxima ação · decisão dos stills corrigidos
 
-Use a central privada **G3A-CENTRAL-DEFINITIVA**. Solicite ao custodiante pelo ID e confira o SHA-256 no [índice de evidências](EVIDENCE_INDEX.json). Cada prancha contém a matriz, a referência, a variante e os recortes de inspeção. A central acrescenta controle de sobreposição e o parecer completo.
+Avalie P10-L2, P7-L1 e P2-L2 na central privada G3A-CENTRAL-DEFINITIVA. O [índice de evidências](EVIDENCE_INDEX.json) contém os IDs das variantes, máscaras e pranchas comparativas com seus hashes.
 
-1. Mantenha o aceite vigente de P9-S1. Use-o como âncora do close de S009 no escopo aprovado.
-2. Julgue P10-L1 pela assinatura dorsal do traje comum. A recomendação visual é pedir correção de trama e costura do colete e leitura da trança, preservando braços, apoio, sombra e cidade.
-3. Julgue P7-L0 pela leitura do colete e cabelo em desfoque. Julgue P2-L1 pelo que o reflexo e o traje permitem ler de Iara. A recomendação é preservar L0/L1 como provas de oclusão e gesto e pedir correções localizadas antes do aceite final.
-4. Registre a decisão humana por variante, hash, escopo e critério. Se houver nova variante, mantenha a anterior como evidência e reabra só os critérios afetados.
+1. P10-L2 tem recomendação de aceite no escopo da vista dorsal estática. Avalie se a textura do colete e a trança dão assinatura suficiente ao traje nesse quadro.
+2. P7-L1 tem recomendação de reprovação artística como still final. A cor do colete melhorou e a transição com a estampa da matriz ainda fica visível. P2-L2 tem recomendação de reprovação como prova de identidade. O gesto e o contato aparente permanecem verificáveis.
+3. Registre a decisão do Product Owner por variante, hash, escopo e critério. P9-S1 mantém seu aceite estático.
 
-Quando os quatro aceites estáticos existirem, registre separadamente a autorização de executar **S009 · F0250–F0369, 120 quadros, 24 fps, 5 s, 360 × 640, US$ 0 de serviço externo**. Use S009-ENTRADAS-E-PTS e S009-PREPARACAO-LOCAL no acervo autorizado. A integração de propagar máscaras com oclusões e a prova de continuidade ocorrem nessa execução. [Preparação](experiments/S009_PILOTO.md) · [Estado](CURRENT_STATE.md).
+G3-B exige os quatro aceites e autorização temporal explícita. S009 continua com o recorte e os insumos verificados na [preparação](experiments/S009_PILOTO.md).

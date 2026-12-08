@@ -304,10 +304,11 @@
     {
       "id": "G3A-CENTRAL-DEFINITIVA",
       "kind": "HTML autocontido",
-      "sha256": "9a4a109458f71bf85a2ddb590f03a53369f385b87c2daf2a253abecdb6cfa1ab",
-      "papel": "Quatro comparações estáticas. Inclui mídia privada embutida",
+      "sha256": "578554341b220486ac44f0fc282900dedbae15ceab24fc4fbaa7b89a36aad961",
+      "papel": "Central atualizada com P9-S1 preservado e comparações matriz, anterior e correção para P10-L2, P7-L1 e P2-L2",
       "acesso": "privado",
-      "publicacao_bytes": "retida"
+      "publicacao_bytes": "retida",
+      "sha256_anterior": "9a4a109458f71bf85a2ddb590f03a53369f385b87c2daf2a253abecdb6cfa1ab"
     },
     {
       "id": "G3A-PRANCHA-P9",
@@ -380,6 +381,86 @@
       "papel": "Estratégia de propagação, proteção de oclusões e inspeção. Piloto bloqueado",
       "acesso": "privado",
       "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P10-F0329-L2",
+      "kind": "composição artística localizada",
+      "sha256": "36206a05a2fafb2e3a8f29f20de9dcb6f9a16d04b2f30f415be4f62d9a398e87",
+      "papel": "P10-L2. Derivada de P10-L1. Decisão humana pendente.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P10-F0329-L2-MASCARA",
+      "kind": "máscara da rodada",
+      "sha256": "02e9d2fb5cca057a373e04e4429bde6d64166cf901be758e776ae73cf359a072",
+      "papel": "Máscara das correções de P10-L2",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "G3A-PRANCHA-P10-L2",
+      "kind": "PNG comparativo",
+      "sha256": "b51ef21cf73893fbd196246ead260c2f374d6812aec3d3ba163792802b0d47fa",
+      "papel": "Matriz, P10-L1, P10-L2, máscara e detalhes ampliados",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P7-F0137-L1",
+      "kind": "composição artística localizada",
+      "sha256": "961d2aacf33f128e03a459c881653f6317399a0d7f1ea7ed35b4c31c0a51d12c",
+      "papel": "P7-L1. Derivada de P7-L0. Decisão humana pendente.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P7-F0137-L1-MASCARA",
+      "kind": "máscara da rodada",
+      "sha256": "2ee01e2ac932fc2ddb16a9b74a71ff297f8d9e0bd01ced6d3ce92af985f9437a",
+      "papel": "Máscara das correções de P7-L1",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "G3A-PRANCHA-P7-L1",
+      "kind": "PNG comparativo",
+      "sha256": "ef59dddd65efcbb0a8b5c5c3d23aa629a87d467b2b49b79231b75047b5fdc5bd",
+      "papel": "Matriz, P7-L0, P7-L1, máscara e detalhes ampliados",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P2-F0017-L2",
+      "kind": "composição artística localizada",
+      "sha256": "1afc7b519812878970422cb42d2b7db6cb845c9755186c70bcf38b02c29c22a6",
+      "papel": "P2-L2. Derivada de P2-L1. Decisão humana pendente.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P2-F0017-L2-MASCARA",
+      "kind": "máscara da rodada",
+      "sha256": "6d46666edcd358113780b9369e9cfba39db028d5c9fda2e2ee35285370360d3d",
+      "papel": "Máscara das correções de P2-L2",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "G3A-PRANCHA-P2-L2",
+      "kind": "PNG comparativo",
+      "sha256": "530c79457474a3df33733cfdbd83f2a4f15c6e174cd7b8f9d4430de7d2a3b7b4",
+      "papel": "Matriz, P2-L1, P2-L2, máscara e detalhes ampliados",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "G3A-MEDICOES-CORRECAO-ARTISTICA",
+      "kind": "relatório de medição",
+      "sha256": "667cc6e4cc2919fa50c89eab1ed0a13b7163a4ee45200577a92e972c665bc5e2",
+      "papel": "Integridade dos pixels protegidos, geometria e parecer da rodada",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
     }
   ],
   "ausentes": [
@@ -404,5 +485,5 @@
       "status": "retorno pendente"
     }
   ],
-  "snapshot_revision": "2026-12-08.4"
+  "snapshot_revision": "2026-12-08.5"
 }

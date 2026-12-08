@@ -1,6 +1,6 @@
 # InfinityAI Cinematic Director Engine
 
-> Acervo documental público de continuidade. Snapshot 2026-12-08.4. P9-S1 tem aceite estático. P10-L1 aguarda aceite e tem recomendação técnica de correção. P7-L0 e P2-L1 estão avaliados como diagnósticos, com correções de identidade recomendadas. A central privada reúne os quatro planos. S009 tem insumos e PTS verificados. G3-B segue bloqueado.
+> Acervo documental público de continuidade. Snapshot 2026-12-08.5. P9-S1 permanece aceito. P10-L2 tem recomendação de aceite estático. P7-L1 e P2-L2 têm recomendação de reprovação como stills finais e seguem disponíveis como provas de oclusão e gesto. Os três pareceres aguardam decisão humana. G3-B segue bloqueado.
 
 ## Leitura essencial
 - [Guia](START_HERE.md) — ordem e prompt de retomada.

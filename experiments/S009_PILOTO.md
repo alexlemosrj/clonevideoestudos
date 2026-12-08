@@ -1,6 +1,6 @@
 # S009 · preparação do piloto temporal local
 
-**G3-B bloqueado.** Snapshot 2026-12-08.4. Fonte, mapa de 120 posições por PTS, insumos estáticos e roteiro de inspeção conferidos. Os recursos privados podem ser recuperados pelos IDs S009-ENTRADAS-E-PTS e S009-PREPARACAO-LOCAL. [Índice](../EVIDENCE_INDEX.json)
+**G3-B bloqueado.** Snapshot 2026-12-08.5. Fonte, mapa de 120 posições por PTS, insumos estáticos e roteiro de inspeção conferidos. Os recursos privados podem ser recuperados pelos IDs S009-ENTRADAS-E-PTS e S009-PREPARACAO-LOCAL. [Índice](../EVIDENCE_INDEX.json)
 
 ## Trecho e referências
 
@@ -11,11 +11,11 @@ O original FILME-PLANETA-LIBRA foi conferido por SHA-256 e leitura de PTS, em 36
 | F0250 | 0 | 129024 | Abertura. Comparar geometria, expressão e identidade com P9-C-P-A-S1, still aceito |
 | F0305 | 55 | 157184 | Último quadro antes do limiar |
 | F0306 | 56 | 157696 | Primeiro quadro do limiar. Comparar o avanço sem salto |
-| F0329 | 79 | 169472 | Chegada dorsal. P10-F0329-L1 é candidato estático com correção de arte recomendada |
+| F0329 | 79 | 169472 | Chegada dorsal. P10-F0329-L2 é o candidato estático com recomendação de aceite |
 | F0369 | 119 | 189952 | Último quadro proposto |
 | F0370 | 120 | 190464 | Fim exclusivo |
 
-REF-H01-FRONT ancora a identidade de Iara. REF-H01-BACK-V1 orienta a aparência dorsal e o traje comum. P9-S1 e P10-L1 são comparações estáticas com estados distintos. P10-L1 só pode virar referência vinculante após aceite específico.
+REF-H01-FRONT ancora a identidade de Iara. REF-H01-BACK-V1 orienta a aparência dorsal e o traje comum. P9-S1 é a referência do close aprovado. P10-L2 é o candidato dorsal e só pode virar referência vinculante após aceite específico. O manifesto privado da preparação registra L1 como insumo histórico. L2 e sua máscara constam do índice.
 
 ## Capacidades disponíveis e trabalho pendente
 

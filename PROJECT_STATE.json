@@ -6,7 +6,7 @@
     "id": "G3-A",
     "scope": "validação estática",
     "status": "em_andamento",
-    "assessment": "quatro_pareceres_consolidados"
+    "assessment": "correcoes_artisticas_avaliadas_aguardam_decisao"
   },
   "checkpoint": {
     "version": "P1.4",
@@ -58,40 +58,45 @@
     {
       "id": "P10",
       "matrix": "F0329",
-      "status": "aguarda_aceite_estatico",
-      "latest": "P10-F0329-L1",
-      "result": "candidato_com_parecer_visual",
+      "status": "aguarda_decisao_humana",
+      "latest": "P10-F0329-L2",
+      "result": "Recomendado para aceite estático",
       "reference": "experiments/P10.md",
       "previous": {
         "id": "P10-VR-A",
         "result": "reprovado_pose_recorte"
       },
       "pacote_portatil": "P10-L1-PORTATIL",
-      "parecer": "O corpo, o apoio, a sombra, o recorte e a arquitetura se mantêm no still. O colete simplifica a trama, a trança recebe adaptação tonal e as mangas marfim da dorsal não aparecem. Recomenda-se correção interna de trama e costura, com as dobras e a luz da matriz, e reforço da trança dentro da silhueta. Manga exige decisão de figurino e máscara de oclusão própria.",
-      "recomendacao": "correcao_localizada"
+      "parecer": "A trama e a costura do colete ficam legíveis com o painel dorsal oficial registrado no quadro. A trança ganha separação modesta de mechas e o contraluz continua vindo da tomada. As mangas marfim seguem ausentes e o contorno da trança continua limitado pela silhueta fotografada. O aceite fica sujeito ao Product Owner considerar suficiente a assinatura dorsal neste enquadramento.",
+      "recomendacao": "aceite_estatico",
+      "previous_local": "P10-F0329-L1"
     },
     {
       "id": "P7",
       "matrix": "F0137",
-      "status": "diagnostico_local_sem_aceite",
+      "status": "aguarda_decisao_humana",
       "history": "P7-R2 positivo sem aceite",
       "reference": "experiments/P7.md",
-      "latest": "F0137-L0",
+      "latest": "P7-F0137-L1",
       "visual_remake_gerado": "pendente",
-      "parecer": "O desfoque, a coluna e a asa ocluída de Mia preservam a profundidade. A roupa estampada e a forma da trança ainda vêm da matriz. Recomenda-se diagnóstico de oclusão e nova prova de tecido azul-petróleo e indicação de trança sob o desfoque e a luz existentes.",
-      "recomendacao": "correcao_localizada"
+      "parecer": "O azul-petróleo fica legível no tecido e a trança recebe detalhe da referência filtrado no desfoque do plano. Mia e a asa mantêm sua profundidade original. Parte da estampa antiga permanece ao redor do azul, deixando perceptível a transição no colete. A trança segue pouco legível, conforme o foco. Um acabamento uniforme exige uma placa mais compatível com o ângulo e o figurino, obtida por captura ou geração controlada.",
+      "recomendacao": "reprovacao_artistica",
+      "previous_local": "F0137-L0",
+      "result": "Reprovação artística recomendada"
     },
     {
       "id": "P2",
       "matrix": "F0017",
-      "status": "diagnostico_local_sem_aceite",
+      "status": "aguarda_decisao_humana",
       "history": "P2-R2 reprovado em gesto e contato",
       "reference": "experiments/P2.md",
-      "latest": "P2-F0017-L1",
+      "latest": "P2-F0017-L2",
       "visual_remake_gerado": "pendente",
       "limitation": "identidade_facial_indeterminada",
-      "parecer": "A anatomia das mãos, a assimetria do gesto, a boca e o contato aparente com o vidro se mantêm. A mudança nas bochechas e no cabelo é cromática e a identidade facial permanece indeterminada. Recomenda-se diagnóstico do gesto e nova prova localizada de mecha grisalha e de tecido visível, com a difusão do vidro.",
-      "recomendacao": "correcao_localizada"
+      "parecer": "A transferência de mechas e detalhes de tecido é sutil após a difusão. As alças receberam composição de área pequena. As mãos, a boca e o gesto continuam dominando a imagem. O recorte exclui os principais traços de Iara. A identidade precisa ser confirmada em um quadro adjacente com rosto visível. Um figurino mais reconhecível neste plano exigiria uma placa de tecido compatível com o reflexo e suas oclusões.",
+      "recomendacao": "reprovacao_artistica",
+      "previous_local": "P2-F0017-L1",
+      "result": "Reprovação como prova de identidade recomendada"
     }
   ],
   "active_experiments": [
@@ -100,18 +105,18 @@
       "status": "aguarda_decisao_humana",
       "scope": "estático offline",
       "record": "NEXT_ACTION.md",
-      "candidate": "P10-F0329-L1"
+      "candidate": "P10-F0329-L2"
     },
     {
       "id": "P7-COMPOSICAO-LOCAL",
-      "status": "diagnostico",
-      "candidate": "F0137-L0",
+      "status": "aguarda_decisao_humana",
+      "candidate": "P7-F0137-L1",
       "record": "experiments/P7.md"
     },
     {
       "id": "P2-COMPOSICAO-LOCAL",
-      "status": "diagnostico",
-      "candidate": "P2-F0017-L1",
+      "status": "aguarda_decisao_humana",
+      "candidate": "P2-F0017-L2",
       "record": "experiments/P2.md"
     },
     {
@@ -201,12 +206,12 @@
     }
   ],
   "next_action": {
-    "id": "G3A-DECISOES-ESTATICAS",
+    "id": "G3A-DECISAO-APOS-CORRECOES",
     "inputs": [
       "G3A-CENTRAL-DEFINITIVA",
-      "P10-F0329-L1",
-      "F0137-L0",
-      "P2-F0017-L1"
+      "P10-F0329-L2",
+      "P7-F0137-L1",
+      "P2-F0017-L2"
     ],
     "record": "NEXT_ACTION.md"
   },
@@ -225,11 +230,13 @@
     "public_visual_assets": 0,
     "new_local_diagnostics": 2,
     "central_privada": "G3A-CENTRAL-DEFINITIVA",
-    "pranchas_privadas": 4
+    "pranchas_privadas": 4,
+    "novas_variantes_locais": 3,
+    "novas_pranchas_privadas": 3
   },
-  "snapshot_revision": "2026-12-08.4",
+  "snapshot_revision": "2026-12-08.5",
   "distribution": "documentacao_publica_sanitizada",
-  "predecessor_local": "2026-12-08.3",
+  "predecessor_local": "2026-12-08.4",
   "providers": {
     "record": "PROVEDORES_VISUAL_REMAKE.md",
     "private_balances": "nao_verificados",
@@ -260,6 +267,7 @@
       "máscaras intermediárias",
       "integração da propagação e oclusões",
       "prova temporal após autorização"
-    ]
+    ],
+    "candidato_dorsal": "P10-F0329-L2"
   }
 }

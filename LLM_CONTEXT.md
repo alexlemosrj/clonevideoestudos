@@ -1,6 +1,6 @@
 # Contexto essencial · InfinityAI Cinematic Director
 
-Este texto acompanha o snapshot 2026-12-08.4. A fase em curso é **G3-A, validação estática**. P9-S1 tem aceite estático. P10-L1 aguarda aceite e tem recomendação técnica de correção. P7-L0 e P2-L1 estão avaliados como diagnósticos, com correções de identidade recomendadas. A central privada reúne os quatro planos. S009 tem insumos e PTS verificados. G3-B segue bloqueado. Consulte [CURRENT_STATE.md](CURRENT_STATE.md) e [NEXT_ACTION.md](NEXT_ACTION.md).
+Este texto acompanha o snapshot 2026-12-08.5. A fase em curso é **G3-A, validação estática**. P9-S1 permanece aceito. P10-L2 tem recomendação de aceite estático. P7-L1 e P2-L2 têm recomendação de reprovação como stills finais e seguem disponíveis como provas de oclusão e gesto. Os três pareceres aguardam decisão humana. G3-B segue bloqueado. Consulte [estado](CURRENT_STATE.md) e [próxima ação](NEXT_ACTION.md).
 
 ## Produto e objetivo
 
@@ -42,8 +42,8 @@ Iara e Mia têm IDs e critérios próprios. Iara é uma mulher madura, com refer
 
 G0 delimita o benchmark e as lacunas. G1 estuda as capacidades disponíveis. G2 valida o planejamento offline. G3-A exige evidência estática e aceite por marco, na sequência P9, P10, P7 e P2. G3-B exige os quatro aceites e uma autorização específica. Seu primeiro alvo é S009 contínua, com o original como guia de movimento, 24 fps e comparação por PTS. A leitura cobre a virada, a passagem F0305/F0306, a chegada dorsal e a estabilidade de figurino, câmera, sombra, foco e identidade. G4 aguarda os resultados antes de expandir a esteira. A R3.2 está suspensa.
 
-A **próxima tarefa** é decidir as variantes pendentes na central privada. Os três pareceres recomendam correções localizadas. A decisão humana deve nomear variante, hash e escopo estático. [Central e evidência](EVIDENCE_INDEX.json) · [Próxima ação](NEXT_ACTION.md).
+A **próxima tarefa** é decidir P10-L2, P7-L1 e P2-L2 na central privada. Solicite a evidência por ID e registre a decisão terminal de cada variante. [Central e evidência](EVIDENCE_INDEX.json) · [Próxima ação](NEXT_ACTION.md).
 
 Trabalhe com as evidências liberadas para cada sessão. Evite repetir a geração textual do close sem hipótese nova e controle de câmera. Evite transferir a pose de um retorno que já falhou em marcha. Não comece o piloto temporal, novos gastos ou publicação de mídia sem a autorização correspondente. Mantenha código, credenciais, logs brutos, dados pessoais, caminhos privados e arquivos sem direitos confirmados fora do acervo público. Ao encerrar a sessão, atualize o estado atual, a próxima ação e o JSON juntos, registre evidências e decisões e confira o manifesto. [Regras](AGENTS.md) · [Próxima ação](NEXT_ACTION.md).
 
-Os diagnósticos F0137-L0 e P2-F0017-L1 preservam a oclusão de Mia e o gesto no vidro em seus respectivos quadros. A contribuição à identidade de Iara permanece tonal. Em P10-L1, o colete aproxima a paleta dorsal e perde leitura de trama. S009 tem fonte, 120 posições por PTS e insumos de âncora conferidos. A montagem permanece bloqueada. [Preparação](experiments/S009_PILOTO.md).
+A rodada artística revisou P10, P7 e P2 com transferência localizada de material das referências. P10-L2 melhora a trama e costura da dorsal. P7-L1 conserva o foco e a oclusão, com transição de colete visível. P2-L2 melhora discretamente mechas e tecido, com o rosto ainda cortado. S009 conserva a preparação e o bloqueio. [Planos](experiments/README.md) · [Preparação](experiments/S009_PILOTO.md).

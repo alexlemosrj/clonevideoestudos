@@ -21,19 +21,19 @@
       "id": "p10",
       "document": "experiments/P10.md",
       "kind": "marco",
-      "status": "aguarda_aceite_estatico"
+      "status": "L2_aguarda_decisao_estatica"
     },
     {
       "id": "p7",
       "document": "experiments/P7.md",
       "kind": "marco",
-      "status": "diagnostico_avaliado_sem_aceite"
+      "status": "L1_diagnostico_aguarda_decisao"
     },
     {
       "id": "p2",
       "document": "experiments/P2.md",
       "kind": "marco",
-      "status": "diagnostico_avaliado_sem_aceite"
+      "status": "L2_diagnostico_aguarda_decisao"
     },
     {
       "id": "iara",
@@ -200,5 +200,5 @@
       "to": "provedores"
     }
   ],
-  "snapshot_revision": "2026-12-08.4"
+  "snapshot_revision": "2026-12-08.5"
 }

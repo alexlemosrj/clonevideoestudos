@@ -5,9 +5,9 @@ Cada plano tem matriz, critério, resumo das variantes e próxima decisão. Comp
 | Plano | Matriz | Leitura atual |
 | --- | --- | --- |
 | [P9](P9.md) | F0250 | Composição S1 aceita no escopo estático |
-| [P10](P10.md) | F0329 | P10-F0329-L1 aguarda decisão. Correção localizada de colete e trança recomendada |
-| [P7](P7.md) | F0137 | F0137-L0 preserva a oclusão. Correção de identidade recomendada |
-| [P2](P2.md) | F0017 | P2-F0017-L1 preserva o gesto. Identidade indeterminada |
+| [P10](P10.md) | F0329 | P10-L2 com trama e costura mais legíveis. Aceite estático recomendado |
+| [P7](P7.md) | F0137 | P7-L1 preserva a oclusão. Integração de figurino insuficiente |
+| [P2](P2.md) | F0017 | P2-L2 preserva o gesto. Identidade facial indeterminada |
 
 Secundários de comparação, retornos brutos, compostos e aceites têm registros próprios. O índice lista IDs e SHA-256 verificáveis. [Índice de evidências](../EVIDENCE_INDEX.json) · [Direitos e recuperação](../RIGHTS_PROVENANCE.md).
 

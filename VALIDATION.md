@@ -25,3 +25,7 @@ A leitura de S009 conferiu SHA-256, resolução, taxa e PTS no arquivo original 
 ## Snapshot 2026-12-08.4
 
 Conferidos hashes das matrizes e variantes, igualdade fora das quatro máscaras, quatro PNGs exportados e 29 imagens incorporadas ao HTML autocontido. A lógica de ajuste da camada e opacidade foi exercitada localmente. A central abriu no Chrome. S009 tem 13 insumos inventariados e 120 entradas consecutivas verificadas no mapa PTS. O vídeo de origem foi conferido por SHA-256 e metadados de stream. A execução do piloto continua pendente.
+
+## Snapshot 2026-12-08.5
+
+Os três PNGs corrigidos preservaram os pixels fora das máscaras antes da codificação. Os hashes dos PNGs, máscaras e pranchas foram conferidos. P10 repetiu o deslocamento zero nos cinco eixos de arquitetura. A seção da central e o arquivo de P9-S1 preservaram seus bytes. As três comparações foram abertas no Chrome. Nenhum piloto temporal foi executado.

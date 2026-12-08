@@ -1,5 +1,11 @@
 # Histórico do acervo público
 
+## 2026-12-08.5 · correção artística estática
+
+- Atualizada a central privada existente com P10-L2, P7-L1 e P2-L2, comparações com as versões anteriores e máscaras. P9-S1 preservado.
+- P10-L2 tem recomendação de aceite estático. P7-L1 e P2-L2 têm recomendação de reprovação como stills finais. Decisões humanas pendentes.
+- Atualizados estados e evidências. Custo externo zero. G3-B bloqueado.
+
 ## 2026-12-08.4 · quatro stills e preparação de S009
 
 - Consolidada a central privada com quatro pranchas, referências, máscaras, sobreposições e parecer técnico e artístico. P9-S1 conserva o aceite estático. P10, P7 e P2 têm correções localizadas recomendadas.
