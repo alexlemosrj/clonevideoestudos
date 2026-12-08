@@ -1,5 +1,11 @@
 # Histórico do acervo público
 
+## 2026-12-08.4 · quatro stills e preparação de S009
+
+- Consolidada a central privada com quatro pranchas, referências, máscaras, sobreposições e parecer técnico e artístico. P9-S1 conserva o aceite estático. P10, P7 e P2 têm correções localizadas recomendadas.
+- Conferidos insumos, metadados e 120 posições por PTS para S009. A validação temporal permanece bloqueada. Custo externo zero.
+- Atualizados estados, próximas ações, decisões e hashes de recuperação. O acervo público contém somente documentação sanitizada.
+
 ## 2026-12-08.3 · prova portátil e viabilidade híbrida
 
 - Disponibilizada a comparação de P10 em HTML autocontido e PNG no acervo privado. P10-L1 aguarda aceite.

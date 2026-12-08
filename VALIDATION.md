@@ -21,3 +21,7 @@ A revisão local conserva somente o conjunto documental permitido. O comparador,
 ## Snapshot 2026-12-08.3
 
 A leitura de S009 conferiu SHA-256, resolução, taxa e PTS no arquivo original via ffprobe. O HTML privado de P10 tem apenas imagens incorporadas e o ZIP foi reaberto para conferir os bytes dos PNGs originais. P7 e P2 passaram em diferença de pixels fora da máscara e inspeção estática. Nenhum resultado externo ou temporal foi produzido. A publicação inclui somente documentação sanitizada, com links relativos e manifesto atualizado.
+
+## Snapshot 2026-12-08.4
+
+Conferidos hashes das matrizes e variantes, igualdade fora das quatro máscaras, quatro PNGs exportados e 29 imagens incorporadas ao HTML autocontido. A lógica de ajuste da camada e opacidade foi exercitada localmente. A central abriu no Chrome. S009 tem 13 insumos inventariados e 120 entradas consecutivas verificadas no mapa PTS. O vídeo de origem foi conferido por SHA-256 e metadados de stream. A execução do piloto continua pendente.

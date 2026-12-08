@@ -1,6 +1,6 @@
-# S009 · proposta mínima de piloto temporal
+# S009 · preparação do piloto temporal local
 
-**G3-B bloqueado.** Planejamento offline do snapshot 2026-12-08.3. A prova parte de uma única tomada autorizada para análise local interna. O original e as imagens permanecem no acervo privado. O envio externo exige decisão específica e direitos compatíveis.
+**G3-B bloqueado.** Snapshot 2026-12-08.4. Fonte, mapa de 120 posições por PTS, insumos estáticos e roteiro de inspeção conferidos. Os recursos privados podem ser recuperados pelos IDs S009-ENTRADAS-E-PTS e S009-PREPARACAO-LOCAL. [Índice](../EVIDENCE_INDEX.json)
 
 ## Trecho e referências
 
@@ -11,23 +11,27 @@ O original FILME-PLANETA-LIBRA foi conferido por SHA-256 e leitura de PTS, em 36
 | F0250 | 0 | 129024 | Abertura. Comparar geometria, expressão e identidade com P9-C-P-A-S1, still aceito |
 | F0305 | 55 | 157184 | Último quadro antes do limiar |
 | F0306 | 56 | 157696 | Primeiro quadro do limiar. Comparar o avanço sem salto |
-| F0329 | 79 | 169472 | Chegada dorsal. P10-F0329-L1 é candidato para avaliação estática |
+| F0329 | 79 | 169472 | Chegada dorsal. P10-F0329-L1 é candidato estático com correção de arte recomendada |
 | F0369 | 119 | 189952 | Último quadro proposto |
 | F0370 | 120 | 190464 | Fim exclusivo |
 
 REF-H01-FRONT ancora a identidade de Iara. REF-H01-BACK-V1 orienta a aparência dorsal e o traje comum. P9-S1 e P10-L1 são comparações estáticas com estados distintos. P10-L1 só pode virar referência vinculante após aceite específico.
 
-## Primeiro ensaio após autorização
+## Capacidades disponíveis e trabalho pendente
 
-1. **Rota principal offline.** Usar os 120 quadros originais em ordem de PTS como autoridade de câmera e atuação. Delimitar máscaras manuais de cabelo, rosto visível e tecido em quadros de referência. Propagar somente a área editável por rastreamento óptico local com verificação direta e inversa. Corrigir manualmente a virada, a passagem F0305/F0306 e a vista dorsal. Em baixa confiança, anotar e revisar a máscara antes de compor. A cor e a aparência vêm de referências estáticas. Mãos, pele protegida, pés, sombra de piso, oclusões e entorno ficam vinculados aos pixels do original.
-2. **Comparação generativa opcional.** Wan 2.2 Animate Replace na fal é o primeiro candidato externo pela correspondência de vídeo original mais uma imagem de personagem. A frontal oficial de corpo inteiro seria a única imagem de entrada inicial. P9-S1 e P10-L1 são comparações offline. O retorno completo seria preservado para verificar deriva antes de qualquer recomposição interna. Kling O1 Edit é a reserva para avaliar referências múltiplas. Não se presume equivalência de resolução, cadência, enquadramento ou fundo.
-3. **Custo.** Rota offline: **US$ 0 de serviço externo**, com tempo de operador e CPU sem medições nesta sessão. Wan a 480p: **US$ 0,30 estimados para 120 frames** pela tabela fal. O custo efetivo depende dos quadros faturados e do saldo elegível. Uma rodada única, sem contratação, sem recarga e sem envio enquanto faltar autorização ou direito do ativo. [Matriz e preços](../PROVEDORES_VISUAL_REMAKE.md)
+| Operação | Estado |
+| --- | --- |
+| Ingestão e conferência de tempo | FFprobe/FFmpeg, leitor de referência do checkpoint P1.4 e mapa de PTS verificado. Fonte conferida por SHA-256 e metadados de vídeo |
+| Composição e máscaras estáticas | Guardas internas, suavização e aplicação por zona demonstradas em P9/P10. Zero alterações RGB fora das zonas no raster pré-codificação |
+| Geometria e integração estática | P9-v2 para close e triagem de marcos arquitetônicos do P10 para a dorsal |
+| Rastreamento óptico | LK piramidal, DIS, transformação afim robusta e remapeamento disponíveis na instalação OpenCV. Execução temporal do plano pendente |
+| Integração temporal | Pendentes máscaras intermediárias e de oclusão, propagação por zona, tratamento de baixa confiança, composição em lote e inspeção por PTS |
 
-## Critérios de continuidade
+## Execução futura após autorização
 
-- 120 posições temporais na rota local e correspondência por PTS com o original. Registre gaps e duplicações. Na rota externa, registre resolução e cadência retornadas e documente qualquer perda antes de sincronizar. Rejeite resultado cuja equivalência temporal dependa de interpolações ocultas.
-- Virada e passagem F0305/F0306 em ordem. Observe sem salto identidade, volume do cabelo, luz, foco, eixo, passada, braços, contato do pé e sombra. Compare a região protegida com o original em cada quadro. No método local a diferença exigida fora das máscaras é **0 pixels antes da codificação**.
-- No F0329 reaplique a régua de arquitetura existente. Avalie no restante do trecho marcos visíveis por comparação no PTS correspondente, sem importar as caixas estáticas quando a cidade ainda não estiver visível. Use lado a lado, sobreposição e reprodução contínua para detectar halo, vazamento e cintilação. Proteja a posição da câmera e as oclusões no limiar.
-- A inspeção de integração usa as referências estáticas e a leitura em movimento. Partes fora da vista, oclusões difíceis, textura do colete e identidade na virada podem ficar indeterminadas. Nenhum vídeo foi gerado nesta sessão.
+1. Guiar rosto, cabelo e tecidos nos marcos já verificados. Revisar a virada em torno de F0290, o par adjacente F0305/F0306, a chegada dorsal F0329 e F0369. A partir de F0341, proteger o título onde visível.
+2. Propagar cada máscara em ambas as direções com verificação de ida e volta. Reancorar nas mudanças de perspectiva, no desocultamento e quando as duas direções divergirem. Preservar a ordem de oclusão de cabelo, rosto, braços, tecido e limiar.
+3. Transportar somente a correção de aparência. Conservar luz, foco, câmera, eixo, passada, braços, apoio, sombra, parapeito e a revelação progressiva da cidade. Manter suavização dentro das máscaras e revisar halos, deformações e cintilação em movimento e por quadro.
+4. Parear cada frame ao PTS de origem na timebase 1/12288. O PTS de saída começa em zero e sobe 512 ticks por quadro. Exigir 120 correspondências sem lacunas, duplicatas ou interpolação e zero diferenças RGB fora das guardas antes de codificar. Reaplicar a régua de arquitetura apenas onde os marcos são visíveis no PTS correspondente.
 
-A autorização de G3-B exige os quatro aceites estáticos e autorização explícita do Product Owner. [Estado](../CURRENT_STATE.md) · [Direitos e proveniência](../RIGHTS_PROVENANCE.md).
+Custo de serviço externo US$ 0. O recorte é uma única tomada a 24 fps sem transição. O piloto depende dos quatro aceites estáticos e de autorização explícita do Product Owner. [Estado](../CURRENT_STATE.md) · [Direitos](../RIGHTS_PROVENANCE.md).

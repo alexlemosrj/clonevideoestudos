@@ -5,7 +5,8 @@
   "phase": {
     "id": "G3-A",
     "scope": "validação estática",
-    "status": "em_andamento"
+    "status": "em_andamento",
+    "assessment": "quatro_pareceres_consolidados"
   },
   "checkpoint": {
     "version": "P1.4",
@@ -51,7 +52,8 @@
       "matrix": "F0250",
       "status": "aceito_estatico",
       "selected": "P9-C-P-A-S1",
-      "reference": "experiments/P9.md"
+      "reference": "experiments/P9.md",
+      "parecer": "A transferência de traços internos é visível e se integra ao foco, à luz e à expressão do close. O figurino segue a base. Manter o aceite vigente no escopo estático."
     },
     {
       "id": "P10",
@@ -64,7 +66,9 @@
         "id": "P10-VR-A",
         "result": "reprovado_pose_recorte"
       },
-      "pacote_portatil": "P10-L1-PORTATIL"
+      "pacote_portatil": "P10-L1-PORTATIL",
+      "parecer": "O corpo, o apoio, a sombra, o recorte e a arquitetura se mantêm no still. O colete simplifica a trama, a trança recebe adaptação tonal e as mangas marfim da dorsal não aparecem. Recomenda-se correção interna de trama e costura, com as dobras e a luz da matriz, e reforço da trança dentro da silhueta. Manga exige decisão de figurino e máscara de oclusão própria.",
+      "recomendacao": "correcao_localizada"
     },
     {
       "id": "P7",
@@ -73,7 +77,9 @@
       "history": "P7-R2 positivo sem aceite",
       "reference": "experiments/P7.md",
       "latest": "F0137-L0",
-      "visual_remake_gerado": "pendente"
+      "visual_remake_gerado": "pendente",
+      "parecer": "O desfoque, a coluna e a asa ocluída de Mia preservam a profundidade. A roupa estampada e a forma da trança ainda vêm da matriz. Recomenda-se diagnóstico de oclusão e nova prova de tecido azul-petróleo e indicação de trança sob o desfoque e a luz existentes.",
+      "recomendacao": "correcao_localizada"
     },
     {
       "id": "P2",
@@ -83,7 +89,9 @@
       "reference": "experiments/P2.md",
       "latest": "P2-F0017-L1",
       "visual_remake_gerado": "pendente",
-      "limitation": "identidade_facial_indeterminada"
+      "limitation": "identidade_facial_indeterminada",
+      "parecer": "A anatomia das mãos, a assimetria do gesto, a boca e o contato aparente com o vidro se mantêm. A mudança nas bochechas e no cabelo é cromática e a identidade facial permanece indeterminada. Recomenda-se diagnóstico do gesto e nova prova localizada de mecha grisalha e de tecido visível, com a difusão do vidro.",
+      "recomendacao": "correcao_localizada"
     }
   ],
   "active_experiments": [
@@ -108,7 +116,7 @@
     },
     {
       "id": "S009-PILOTO",
-      "status": "planejado_bloqueado",
+      "status": "preparado_bloqueado",
       "record": "experiments/S009_PILOTO.md"
     }
   ],
@@ -193,14 +201,14 @@
     }
   ],
   "next_action": {
-    "id": "P10-DECISAO-ESTATICA",
+    "id": "G3A-DECISOES-ESTATICAS",
     "inputs": [
+      "G3A-CENTRAL-DEFINITIVA",
       "P10-F0329-L1",
-      "F0329",
-      "P10-VR-A"
+      "F0137-L0",
+      "P2-F0017-L1"
     ],
-    "record": "NEXT_ACTION.md",
-    "portable_evidence": "P10-L1-PORTATIL"
+    "record": "NEXT_ACTION.md"
   },
   "restrictions": [
     "documentação pública sanitizada",
@@ -215,16 +223,43 @@
     "local_compositions_archived": 3,
     "missing_p9_textual_returns": 2,
     "public_visual_assets": 0,
-    "new_local_diagnostics": 2
+    "new_local_diagnostics": 2,
+    "central_privada": "G3A-CENTRAL-DEFINITIVA",
+    "pranchas_privadas": 4
   },
-  "snapshot_revision": "2026-12-08.3",
+  "snapshot_revision": "2026-12-08.4",
   "distribution": "documentacao_publica_sanitizada",
-  "predecessor_local": "2026-12-08.2",
+  "predecessor_local": "2026-12-08.3",
   "providers": {
     "record": "PROVEDORES_VISUAL_REMAKE.md",
     "private_balances": "nao_verificados",
     "flow": "sem_creditos_informado",
     "external_spend_usd": 0,
     "pilot_candidate": "Wan 2.2 Animate Replace via fal"
+  },
+  "pilot": {
+    "id": "S009",
+    "status": "preparado_bloqueado",
+    "frames": [
+      "F0250",
+      "F0369"
+    ],
+    "end_exclusive": "F0370",
+    "frame_count": 120,
+    "fps": "24/1",
+    "duration_s": 5,
+    "native_raster": [
+      360,
+      640
+    ],
+    "timebase": "1/12288",
+    "external_spend_usd": 0,
+    "manifest_id": "S009-ENTRADAS-E-PTS",
+    "plan_id": "S009-PREPARACAO-LOCAL",
+    "pending": [
+      "máscaras intermediárias",
+      "integração da propagação e oclusões",
+      "prova temporal após autorização"
+    ]
   }
 }

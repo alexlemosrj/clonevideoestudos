@@ -26,12 +26,14 @@
     {
       "id": "p7",
       "document": "experiments/P7.md",
-      "kind": "marco"
+      "kind": "marco",
+      "status": "diagnostico_avaliado_sem_aceite"
     },
     {
       "id": "p2",
       "document": "experiments/P2.md",
-      "kind": "marco"
+      "kind": "marco",
+      "status": "diagnostico_avaliado_sem_aceite"
     },
     {
       "id": "iara",
@@ -77,8 +79,8 @@
     {
       "id": "piloto-s009",
       "document": "experiments/S009_PILOTO.md",
-      "kind": "proposta",
-      "status": "bloqueado"
+      "kind": "preparacao",
+      "status": "preparado_bloqueado"
     },
     {
       "id": "provedores",
@@ -198,5 +200,5 @@
       "to": "provedores"
     }
   ],
-  "snapshot_revision": "2026-12-08.3"
+  "snapshot_revision": "2026-12-08.4"
 }

@@ -22,3 +22,5 @@ O snapshot publica documentação própria sanitizada em Markdown, JSON e texto.
 Faça o pedido ao custodiante pelo canal autorizado do projeto, informando ID, finalidade, extensão do acesso e SHA-256 esperado quando houver. Confira os bytes localmente antes de usar a evidência para aceitar ou comparar um resultado. A ausência de hash é explicitada no índice. Ao obter comprovação de direitos em um snapshot futuro, registre titularidade, licença ou autorização, escopo, origem e hash antes de incluir os bytes.
 
 [Índice privado por ID e hash](EVIDENCE_INDEX.json) · [Ativos efetivamente publicados](MANIFEST.json).
+
+G3A-CENTRAL-DEFINITIVA e as quatro pranchas G3A-PRANCHA são evidências privadas. O HTML incorpora bytes de matrizes, referências e derivados. S009-ENTRADAS-E-PTS e S009-PREPARACAO-LOCAL são operacionais e ficam com o custodiante. O índice público mantém IDs e hashes para recuperação autorizada. [Índice](EVIDENCE_INDEX.json).

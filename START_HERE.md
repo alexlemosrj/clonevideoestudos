@@ -1,6 +1,6 @@
 # Comece aqui
 
-**Snapshot 2026-12-08.3 · G3-A.** P9-S1 tem aceite estático. P10-F0329-L1 está disponível em comparação privada portátil e aguarda decisão do Product Owner. P7 e P2 têm diagnósticos locais. O piloto S009 tem proposta offline e segue bloqueado.
+**Snapshot 2026-12-08.4 · G3-A.** P9-S1 tem aceite estático. P10-L1 aguarda aceite e tem recomendação técnica de correção. P7-L0 e P2-L1 estão avaliados como diagnósticos, com correções de identidade recomendadas. A central privada reúne os quatro planos. S009 tem insumos e PTS verificados. G3-B segue bloqueado.
 
 ## Leitura essencial em ordem
 
@@ -9,7 +9,7 @@
 3. [CURRENT_STATE.md](CURRENT_STATE.md) para confirmar o snapshot e o estado de cada marco.
 4. [NEXT_ACTION.md](NEXT_ACTION.md) para executar a próxima missão ou identificar a entrada privada que falta.
 
-Uma LLM básica deve consumir os quatro documentos acima e pedir ao custodiante só a evidência exigida pela missão. Uma LLM intermediária pode em seguida abrir a [ficha de P10](experiments/P10.md), o [índice de evidências](EVIDENCE_INDEX.json) e a [matriz de direitos](RIGHTS_PROVENANCE.md). Uma LLM avançada pode consultar [PROJECT_STATE.json](PROJECT_STATE.json), o [grafo](KNOWLEDGE_GRAPH.json), a [arquitetura](ARCHITECTURE.md) e o [histórico](HISTORY.md) conforme a dúvida.
+Uma LLM básica deve consumir os quatro documentos acima e pedir ao custodiante só a evidência exigida pela missão. Uma LLM intermediária pode em seguida abrir as [fichas dos quatro planos](experiments/README.md), o [índice de evidências](EVIDENCE_INDEX.json) e a [matriz de direitos](RIGHTS_PROVENANCE.md). Uma LLM avançada pode consultar [PROJECT_STATE.json](PROJECT_STATE.json), o [grafo](KNOWLEDGE_GRAPH.json), a [arquitetura](ARCHITECTURE.md) e o [histórico](HISTORY.md) conforme a dúvida.
 
 ## Recuperação seletiva
 
@@ -21,7 +21,7 @@ Uma LLM básica deve consumir os quatro documentos acima e pedir ao custodiante 
 | Como conferir uma prova específica? | [P9, P10, P7 e P2](experiments/README.md) |
 | Como retomar, arquivar e fechar uma sessão? | [Operação](OPERATIONS.md) |
 | Quais alternativas ao Flow foram examinadas? | [Provedores](PROVEDORES_VISUAL_REMAKE.md) |
-| Como testar S009 quando autorizado? | [Proposta de piloto](experiments/S009_PILOTO.md) |
+| Como testar S009 quando autorizado? | [Preparação do piloto](experiments/S009_PILOTO.md) |
 | O que foi estudado fora do produto? | [Upstreams](UPSTREAMS.md) |
 
 ## Prompt universal de retomada

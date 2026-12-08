@@ -1,13 +1,13 @@
 # InfinityAI Cinematic Director Engine
 
-> Acervo documental público de continuidade. Snapshot 2026-12-08.3. P9-S1 aceito como still. P10-F0329-L1 aguarda decisão humana.
+> Acervo documental público de continuidade. Snapshot 2026-12-08.4. P9-S1 tem aceite estático. P10-L1 aguarda aceite e tem recomendação técnica de correção. P7-L0 e P2-L1 estão avaliados como diagnósticos, com correções de identidade recomendadas. A central privada reúne os quatro planos. S009 tem insumos e PTS verificados. G3-B segue bloqueado.
 
 ## Leitura essencial
 - [Guia](START_HERE.md) — ordem e prompt de retomada.
 - [Governança](AGENTS.md) — papéis, segurança, critérios e encerramento.
 - [Contexto](LLM_CONTEXT.md) — produto, lições, estado e autorizações.
 - [Estado atual](CURRENT_STATE.md) — snapshot e quatro marcos.
-- [Próxima missão](NEXT_ACTION.md) — decisão estática sobre P10-F0329-L1.
+- [Próxima missão](NEXT_ACTION.md) — decisões pendentes de P10, P7 e P2.
 
 ## Recuperação opcional
 - [Estado estruturado](PROJECT_STATE.json) — fase, aceites e bloqueios.
@@ -18,4 +18,4 @@
 - [Histórico de engenharia](HISTORY.md) e [histórico do acervo](CHANGELOG.md).
 - [Operação](OPERATIONS.md) e [validação](VALIDATION.md).
 
-- [Comparação de provedores](PROVEDORES_VISUAL_REMAKE.md) e [proposta offline para S009](experiments/S009_PILOTO.md).
+- [Comparação de provedores](PROVEDORES_VISUAL_REMAKE.md) e [preparação offline de S009](experiments/S009_PILOTO.md).

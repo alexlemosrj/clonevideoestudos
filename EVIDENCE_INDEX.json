@@ -300,6 +300,86 @@
       "papel": "Contagens e regiões de P2-F0017-L1",
       "acesso": "privado",
       "publicacao_bytes": "retida"
+    },
+    {
+      "id": "G3A-CENTRAL-DEFINITIVA",
+      "kind": "HTML autocontido",
+      "sha256": "9a4a109458f71bf85a2ddb590f03a53369f385b87c2daf2a253abecdb6cfa1ab",
+      "papel": "Quatro comparações estáticas. Inclui mídia privada embutida",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "G3A-PRANCHA-P9",
+      "kind": "PNG comparativo",
+      "sha256": "ec1a962af14998281cf782385706e66ccfac722a2923d7f82f339d607038f37b",
+      "papel": "Matriz, referência de personagem, variante P9-C-P-A-S1, máscaras e detalhes",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "G3A-PRANCHA-P10",
+      "kind": "PNG comparativo",
+      "sha256": "70a1291592a4b9b3017d8efdf4c58eb3ed2d9d1478e53155581705155a5ad4d2",
+      "papel": "Matriz, referência de personagem, variante P10-F0329-L1, máscaras e detalhes",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "G3A-PRANCHA-P7",
+      "kind": "PNG comparativo",
+      "sha256": "1601589161fe9bb27e1071f547be65096d6c2561d5fcc57bf8803b7b8821ed81",
+      "papel": "Matriz, referência de personagem, variante F0137-L0, máscaras e detalhes",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "G3A-PRANCHA-P2",
+      "kind": "PNG comparativo",
+      "sha256": "df7dac3a9ec4def6fb1d6051b184453a78231b61a2df429d6db989fe6bf60df3",
+      "papel": "Matriz, referência de personagem, variante P2-F0017-L1, máscaras e detalhes",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P9-S1-GUARDA",
+      "kind": "máscara estática",
+      "sha256": "f6b59a5c5973047bb7df6d457ce7089bc218b7dfc56f5249612226b10a1165ae",
+      "papel": "Guarda da composição aceita do close",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P7-L0-MASCARA",
+      "kind": "máscara estática",
+      "sha256": "4e67c7018745ba95ff471308c8ffb875a3ea4a8f521ae84de50bf2de11a48170",
+      "papel": "Guarda do diagnóstico de oclusão",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P2-L1-MASCARA",
+      "kind": "máscara estática",
+      "sha256": "8c942a2e63c87630ee1ff7ba04b75ebf6224bb47c61308b9355a240a3c8f3cf3",
+      "papel": "Guarda do diagnóstico de gesto",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "S009-ENTRADAS-E-PTS",
+      "kind": "manifesto operacional",
+      "sha256": "3f277b9a67cf9a5a6563e33f44fd7b67a1b990b6fd77a674b0424577138f3292",
+      "papel": "Insumos privados, âncoras estáticas e correspondências de 120 quadros por PTS",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "S009-PREPARACAO-LOCAL",
+      "kind": "roteiro operacional",
+      "sha256": "bc6507c6d58e5654d77dad456f7b7ee1c31f0efa767d76a2e80c1d1eaeea2f42",
+      "papel": "Estratégia de propagação, proteção de oclusões e inspeção. Piloto bloqueado",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
     }
   ],
   "ausentes": [
@@ -324,5 +404,5 @@
       "status": "retorno pendente"
     }
   ],
-  "snapshot_revision": "2026-12-08.3"
+  "snapshot_revision": "2026-12-08.4"
 }
