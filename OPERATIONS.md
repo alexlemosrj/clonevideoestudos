@@ -19,3 +19,7 @@ Mobilize BMAD seletivamente. O analista consolida fatos e requisitos. O arquitet
 ## Encerre com memória incremental
 
 Atualize os três documentos de estado e registre decisão, resultado e limitações. Mantenha originais no acervo autorizado. Revise direitos de qualquer ativo antes de incluir bytes em público. Rode a verificação do conjunto permitido e leia o snapshot após a publicação. [AGENTS](AGENTS.md) · [Direitos](RIGHTS_PROVENANCE.md) · [Validação](VALIDATION.md).
+
+## Salvamento incremental durante a sessão
+
+Execute o [protocolo permanente](CHECKPOINT_PROTOCOL.md) desde o primeiro passo. Grave o progresso, decisão fundamentada e próximo passo antes de iniciar outro lote. Aplique a cadência e os gatilhos de checkpoint também em caso de erro, interrupção e troca de agente.
