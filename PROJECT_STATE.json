@@ -212,14 +212,20 @@
     }
   ],
   "next_action": {
-    "id": "S009-AVALIACAO-HUMANA",
-    "status": "aguarda_avaliacao_do_comparativo",
+    "id": "GEMINI-RECUPERACAO-PREPARACAO",
+    "status": "autorizada_preparacao_sem_geracao",
+    "record": "HANDOFF_GEMINI.md",
     "inputs": [
       "S009-COMPARACAO-01",
       "S009-PARECER-01",
       "S009-PARECER-15S"
     ],
-    "record": "NEXT_ACTION.md"
+    "pending": [
+      "recuperar arquivos locais",
+      "verificar disponibilidade dos provedores em leitura",
+      "preparar pacote temporal e previs",
+      "autorizacao especifica antes de gerar"
+    ]
   },
   "restrictions": [
     "documentação pública sanitizada",
@@ -240,12 +246,12 @@
     "novas_variantes_locais": 3,
     "novas_pranchas_privadas": 3
   },
-  "snapshot_revision": "2026-12-08.7",
+  "snapshot_revision": "2026-12-08.8",
   "distribution": "documentacao_publica_sanitizada",
-  "predecessor_local": "2026-12-08.6",
+  "predecessor_local": "2026-12-08.7",
   "providers": {
     "record": "PROVEDORES_VISUAL_REMAKE.md",
-    "private_balances": "nao_verificados",
+    "private_balances": "pendentes_de_verificacao_apos_login",
     "flow": "sem_creditos_informado",
     "external_spend_usd": 0,
     "pilot_candidate": "Wan 2.2 Animate Replace via fal"
@@ -306,5 +312,12 @@
     "note": "Montagem e sincronização viáveis. Continuidade da aparência bloqueia execução integral.",
     "executed": false,
     "evidence": "S009-PARECER-15S"
+  },
+  "operational_handoff": {
+    "agent": "Gemini no Antigravity",
+    "temporary": true,
+    "codex": "indisponivel_por_limite_de_uso",
+    "local_work": "nao_verificado",
+    "record": "HANDOFF_GEMINI.md"
   }
 }
