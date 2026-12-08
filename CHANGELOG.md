@@ -1,5 +1,9 @@
 # Histórico do acervo público
 
+## 2026-12-08.8 · transferência operacional temporária
+
+- Registrada a interrupção do Codex e a autorização de continuidade com Gemini no Antigravity. Estado local parcial e saldos não confirmados. Preparação apenas, sem nova geração ou gasto autorizado. Gates preservados. [Handoff](HANDOFF_GEMINI.md).
+
 ## 2026-12-08.7 · primeiro piloto temporal de S009
 
 - Executada a prova local sob autorização pontual. Entregues MP4, comparação e evidências no acervo privado. Custo externo US$ 0.
