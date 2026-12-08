@@ -1,6 +1,8 @@
 # Comece aqui
 
-**Snapshot 2026-12-08.7 · G3-A.** P9-S1 permanece aceito. P10-L2 tem recomendação de aceite estático. P7-L1 e P2-L2 têm recomendação de reprovação como stills finais e seguem disponíveis como provas de oclusão e gesto. Os três pareceres aguardam decisão humana. G3-B segue bloqueado. A pesquisa temporal local de S009 foi executada com autorização pontual e ficou reprovada. [Resultado e próxima ação](NEXT_ACTION.md).
+**Snapshot 2026-12-08.8 · G3-A.** P9-S1 permanece aceito. P10-L2 tem recomendação de aceite estático. P7-L1 e P2-L2 têm recomendação de reprovação como stills finais e seguem disponíveis como provas de oclusão e gesto. Os três pareceres aguardam decisão humana. G3-B segue bloqueado. A pesquisa temporal local de S009 foi executada com autorização pontual e ficou reprovada. [Resultado e próxima ação](NEXT_ACTION.md).
+
+**Retomada imediata:** [Handoff Gemini](HANDOFF_GEMINI.md) — recuperar sessão interrompida antes de executar novas tarefas.
 
 ## Leitura essencial em ordem
 
