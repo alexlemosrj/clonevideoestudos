@@ -212,20 +212,14 @@
     }
   ],
   "next_action": {
-    "id": "GEMINI-RECUPERACAO-PREPARACAO",
-    "status": "autorizada_preparacao_sem_geracao",
-    "record": "HANDOFF_GEMINI.md",
+    "id": "PIVOT-TEMPORAL-PREVIS-15S",
+    "status": "aguarda_decisoes_de_escopo_separado",
     "inputs": [
-      "S009-COMPARACAO-01",
-      "S009-PARECER-01",
-      "S009-PARECER-15S"
+      "S009-PACOTE-GENERATIVO",
+      "PREVIS-15S-MAPA",
+      "PREVIS-15S-PARECER"
     ],
-    "pending": [
-      "recuperar arquivos locais",
-      "verificar disponibilidade dos provedores em leitura",
-      "preparar pacote temporal e previs",
-      "autorizacao especifica antes de gerar"
-    ]
+    "record": "NEXT_ACTION.md"
   },
   "restrictions": [
     "documentação pública sanitizada",
@@ -246,12 +240,12 @@
     "novas_variantes_locais": 3,
     "novas_pranchas_privadas": 3
   },
-  "snapshot_revision": "2026-12-08.8",
+  "snapshot_revision": "2026-12-08.9",
   "distribution": "documentacao_publica_sanitizada",
-  "predecessor_local": "2026-12-08.7",
+  "predecessor_local": "2026-12-08.8",
   "providers": {
     "record": "PROVEDORES_VISUAL_REMAKE.md",
-    "private_balances": "pendentes_de_verificacao_apos_login",
+    "private_balances": "heygen_api_verificado_privadamente_fora_escopo_s009; fal_balance_aguarda_confirmacao_privada_po",
     "flow": "sem_creditos_informado",
     "external_spend_usd": 0,
     "pilot_candidate": "Wan 2.2 Animate Replace via fal"
@@ -317,7 +311,31 @@
     "agent": "Gemini no Antigravity",
     "temporary": true,
     "codex": "indisponivel_por_limite_de_uso",
-    "local_work": "nao_verificado",
+    "local_work": "recuperado_e_verificado",
     "record": "HANDOFF_GEMINI.md"
+  },
+  "temporal_followup": {
+    "status": "pacote_preparado_bloqueado",
+    "route": "fal-ai/wan/v2.2-14b/animate/replace",
+    "scope": "5 s, 480p, 1 submissão",
+    "estimated_usd": 0.3,
+    "proposed_cap_usd": 0.32,
+    "spent_usd": 0,
+    "prerequisites": [
+      "confirmação privada do saldo disponível na aba Balance da fal.ai",
+      "autorização específica",
+      "direitos de processamento externo por ativo",
+      "conferência da estimativa e do acesso privado"
+    ],
+    "evidence": "S009-PACOTE-GENERATIVO"
+  },
+  "previs_15s": {
+    "status": "go_tecnico_condicional_sem_execucao",
+    "shot_count": 9,
+    "frame_count": 360,
+    "fps": "24/1",
+    "external_budget_usd": 0,
+    "record": "PREVIS-15S-PARECER",
+    "timeline": "PREVIS-15S-MAPA"
   }
 }

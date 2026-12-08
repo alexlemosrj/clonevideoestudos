@@ -37,3 +37,7 @@ Conferidos os SHA-256 dos 13 insumos do manifesto privado, do manifesto, do rote
 ## Snapshot 2026-12-08.7
 
 Conferidos os 120 pares por PTS em ambos os MP4s, 5,000 s a 24/1 fps e posição dos painéis contra o raster decodificado. Rechecadas a guarda de P10-L2, a reprodução das âncoras e a ausência de alterações RGB fora das guardas. A calibração detectou o pulso conhecido em todos os pares de controle. P9-v2 confirmou F0250 e perdeu legibilidade com a rotação. O comparativo privado foi aberto no Chrome. O gate experimental reprovou. [Resultado](experiments/S009_PILOTO.md).
+
+## Snapshot 2026-12-08.9
+
+Rechecados os 23 lacres privados de S009 (`23/23` íntegros) e os 3 lacres do pacote generativo e da previs (`3/3` íntegros: `S009-PACOTE-GENERATIVO`, `PREVIS-15S-PARECER`, `PREVIS-15S-MAPA`). Conferida a integridade da linha do tempo da previs contra a decupagem (360 quadros, 9 tomadas `S001–S009`, 8 cortes físicos, 24/1 fps, `pts_fim_exclusivo = 184320`). Revisadas em leitura as condições dos provedores sem geração, envio de ativos ou exposição de saldos pessoais. Validados manifesto, JSONs, links relativos e sanitização do acervo público.

@@ -48,3 +48,5 @@ REF-H01-FRONT ancora a identidade de Iara. REF-H01-BACK-V1 orienta a aparência 
 - **Primeiros 15 segundos · NO-GO para execução integral neste estado.** O relógio e a montagem audiovisual estão disponíveis. Cobertura facial na rotação, continuidade de trama, oclusão entre entidades e contato/reflexo exigem evidência própria. A análise por plano está arquivada como S009-PARECER-15S. A execução desse novo escopo depende de autorização específica.
 
 [Próxima ação](../NEXT_ACTION.md) · [Evidências](../EVIDENCE_INDEX.json) · [Direitos](../RIGHTS_PROVENANCE.md).
+
+**Retomada técnica · 2026-12-08.9.** Guardas, ingestão, PTS e comparação são reaproveitáveis. A aparência propagada a partir das âncoras não sustentou o perfil, o cabelo e o traje durante o movimento. A nova hipótese usa geração temporal (`S009-PACOTE-GENERATIVO`) para recuperar aparência e composição local para garantir a proteção espacial. Os limites do primeiro piloto e seu parecer seguem vigentes. [Pacote e próxima ação](../NEXT_ACTION.md).

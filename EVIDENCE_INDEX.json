@@ -517,6 +517,30 @@
       "papel": "230 registros métricos e 22 marcações visuais por quadro e PTS.",
       "acesso": "privado",
       "publicacao_bytes": "retida"
+    },
+    {
+      "id": "S009-PACOTE-GENERATIVO",
+      "kind": "pacote privado",
+      "sha256": "77fe6d22317eb6f56020c58ede22bf6d2d217cacc438e6b517c1bd8d21151058",
+      "papel": "Configuração, comparação por PTS e autorização de uma rodada Wan.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "PREVIS-15S-PARECER",
+      "kind": "parecer privado",
+      "sha256": "7622ff0ceb4d3880eab51a00fa437b63d0c26faf16f0ee6e5f5ecfd3958b6055",
+      "papel": "Operações por tomada e autorização de previs local.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "PREVIS-15S-MAPA",
+      "kind": "mapa de montagem privado",
+      "sha256": "1c0b73c44e8f7f6769caaf2faf8180415ac55354df92dd263df051dad99a3494",
+      "papel": "360 quadros, nove tomadas, ritmo, áudio guia e critérios.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
     }
   ],
   "ausentes": [
@@ -541,5 +565,5 @@
       "status": "retorno pendente"
     }
   ],
-  "snapshot_revision": "2026-12-08.7"
+  "snapshot_revision": "2026-12-08.9"
 }

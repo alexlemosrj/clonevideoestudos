@@ -1,5 +1,11 @@
 # Histórico do acervo público
 
+## 2026-12-08.9 · recuperação operacional Gemini, pacote temporal e previs de 15 s
+
+- Recuperada a sessão interrompida do Codex com verificação dos 3 lacres do pacote generativo e da previs e rechecagem dos 23 lacres do primeiro piloto de S009.
+- Validado o mapa esquemático da previs de 15 s (360 quadros, 9 tomadas, 8 cortes físicos, 24 fps, PTS contínuos) contra a decupagem.
+- Consolidada a verificação de provedores em leitura sem gasto ou geração: HeyGen API avaliada separadamente do Studio e fora do escopo corporal contínuo de S009; confirmação privada da aba `Balance` da fal.ai pendente para decisão sobre `Wan 2.2 Animate Replace`. [Próxima ação](NEXT_ACTION.md) · [Handoff](HANDOFF_GEMINI.md).
+
 ## 2026-12-08.8 · transferência operacional temporária
 
 - Registrada a interrupção do Codex e a autorização de continuidade com Gemini no Antigravity. Estado local parcial e saldos não confirmados. Preparação apenas, sem nova geração ou gasto autorizado. Gates preservados. [Handoff](HANDOFF_GEMINI.md).

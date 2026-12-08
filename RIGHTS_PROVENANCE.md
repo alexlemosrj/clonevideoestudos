@@ -24,3 +24,5 @@ Faça o pedido ao custodiante pelo canal autorizado do projeto, informando ID, f
 [Índice privado por ID e hash](EVIDENCE_INDEX.json) · [Ativos efetivamente publicados](MANIFEST.json).
 
 G3A-CENTRAL-DEFINITIVA e as quatro pranchas G3A-PRANCHA são evidências privadas. O HTML incorpora bytes de matrizes, referências e derivados. S009-ENTRADAS-E-PTS e S009-PREPARACAO-LOCAL são operacionais e ficam com o custodiante. O índice público mantém IDs e hashes para recuperação autorizada. [Índice](EVIDENCE_INDEX.json).
+
+**Processamento externo.** O envio de um vídeo, imagem de identidade, áudio ou derivado a um provedor exige direito de processamento por ativo e autorização específica para a rodada. O escopo de pesquisa local de S009 segue restrito ao ambiente privado. Uma captura própria com autorização de tratamento pode servir como ensaio equivalente, com conclusões vinculadas àquela captura. [Próxima ação](NEXT_ACTION.md).
