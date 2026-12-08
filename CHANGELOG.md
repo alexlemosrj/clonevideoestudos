@@ -1,5 +1,9 @@
 # Histórico do acervo público
 
+## 2026-12-08.10 · checkpoints permanentes
+
+- Adotado protocolo de salvamento incremental e síntese de decisões para todos os agentes ativos, com recuperação local e publicação pública sanitizada por marco. Não instalado serviço em segundo plano. Preservados os estados e autorizações do snapshot anterior. [Protocolo](CHECKPOINT_PROTOCOL.md).
+
 ## 2026-12-08.9 · recuperação operacional Gemini, pacote temporal e previs de 15 s
 
 - Recuperada a sessão interrompida do Codex com verificação dos 3 lacres do pacote generativo e da previs e rechecagem dos 23 lacres do primeiro piloto de S009.
