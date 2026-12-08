@@ -1,6 +1,6 @@
 # Contexto essencial · InfinityAI Cinematic Director
 
-Este texto acompanha o snapshot 2026-12-08.9. A fase em curso é **G3-A, validação estática**. P9-S1 permanece aceito. P10-L2 tem recomendação de aceite estático. P7-L1 e P2-L2 têm recomendação de reprovação como stills finais e seguem disponíveis como provas de oclusão e gesto. Os três pareceres aguardam decisão humana. G3-B segue bloqueado. Consulte [estado](CURRENT_STATE.md) e [próxima ação](NEXT_ACTION.md).
+Este texto acompanha o snapshot 2026-12-08.10. A fase em curso é **G3-A, validação estática**. P9-S1 permanece aceito. P10-L2 tem recomendação de aceite estático. P7-L1 e P2-L2 têm recomendação de reprovação como stills finais e seguem disponíveis como provas de oclusão e gesto. Os três pareceres aguardam decisão humana. G3-B segue bloqueado. Consulte [estado](CURRENT_STATE.md) e [próxima ação](NEXT_ACTION.md).
 
 ## Produto e objetivo
 
@@ -47,3 +47,7 @@ A **próxima decisão** do Product Owner envolve autorizações separadas para a
 Trabalhe com as evidências liberadas para cada sessão. Evite repetir a geração textual do close sem hipótese nova e controle de câmera. Evite transferir a pose de um retorno que já falhou em marcha. Nova execução temporal, gastos e publicação de mídia exigem autorização correspondente. Mantenha código, credenciais, logs brutos, dados pessoais, caminhos privados e arquivos sem direitos confirmados fora do acervo público. Ao encerrar a sessão, atualize o estado atual, a próxima ação e o JSON juntos, registre evidências e decisões e confira o manifesto. [Regras](AGENTS.md) · [Próxima ação](NEXT_ACTION.md).
 
 A rodada artística revisou P10, P7 e P2 com transferência localizada de material das referências. P10-L2 melhora a trama e costura da dorsal. P7-L1 conserva o foco e a oclusão, com transição de colete visível. P2-L2 melhora discretamente mechas e tecido, com o rosto ainda cortado. A preparação de S009 foi reconferida. O ensaio isolado foi executado no escopo pontual, com resultado preservado. G3-B continua bloqueado. [Planos](experiments/README.md) · [Preparação](experiments/S009_PILOTO.md).
+
+## Memória operacional durante a execução
+
+Siga [CHECKPOINT_PROTOCOL.md](CHECKPOINT_PROTOCOL.md): checkpoints locais frequentes, sínteses de decisões e evidências, publicação sanitizada incremental. Não dependa do fim da sessão. O próximo objetivo recomendado é a previs local de 15 s, mediante autorização própria; a geração temporal externa segue condicionada ao saldo e aos direitos.
