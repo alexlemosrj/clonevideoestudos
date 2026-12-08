@@ -1,5 +1,11 @@
 # Histórico do acervo público
 
+## 2026-12-08.7 · primeiro piloto temporal de S009
+
+- Executada a prova local sob autorização pontual. Entregues MP4, comparação e evidências no acervo privado. Custo externo US$ 0.
+- O gate experimental reprovou por cobertura e cintilação. Preservados checkpoints, estados artísticos e bloqueio de G3-B.
+- Arquivado o parecer NO-GO para executar agora os primeiros 15 segundos. [Resultado](experiments/S009_PILOTO.md) · [Retomada](NEXT_ACTION.md).
+
 ## 2026-12-08.6 · decisão operacional de S009
 
 - Encerrada a rodada de refinamento estático. Preservados os pareceres da revisão 2026-12-08.5 e os checkpoints de engenharia.

@@ -461,6 +461,62 @@
       "papel": "Integridade dos pixels protegidos, geometria e parecer da rodada",
       "acesso": "privado",
       "publicacao_bytes": "retida"
+    },
+    {
+      "id": "S009-PILOTO-01",
+      "kind": "MP4 privado",
+      "sha256": "c4137778867c90b16c940b57a8e2b89ef689d8fd83faad72b80d6b99658fcb61",
+      "papel": "120 quadros. Gate experimental reprovado.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "S009-COMPARACAO-01",
+      "kind": "MP4 comparativo privado",
+      "sha256": "88204c86923d97622984dbbfaa884408bf610633af88ce633881c1b1786e44b6",
+      "papel": "Original e resultado sincronizados por PTS.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "S009-FOLHA-01",
+      "kind": "folha privada",
+      "sha256": "5b9e93d98eb0de70581fd6df2b6939bfd6f88104dc3c947e7f4b2cd3a37848fa",
+      "papel": "Marcos temporais.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "S009-METRICAS-01",
+      "kind": "medições privadas",
+      "sha256": "1d37e375421081ab36ea20a9503c73414648939d35f21780c8177704988d788e",
+      "papel": "Cobertura, proteção, cintilação, PTS e CPU.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "S009-PARECER-01",
+      "kind": "parecer privado",
+      "sha256": "3545eb18dcacca70e59fb200380e788ca2c789b08efbf1301d44a9860155c73f",
+      "papel": "Parecer técnico e artístico de S009.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "S009-PARECER-15S",
+      "kind": "parecer privado",
+      "sha256": "846a4189792b42850e88223beb85acaf93d01df1995b52628fe8fcb41fc7068f",
+      "papel": "NO-GO para execução integral no estado atual.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "S009-OCORRENCIAS-01",
+      "kind": "ocorrências privadas",
+      "sha256": "59e3573b22707bf2b7bbff160e2c2b0e1a2a6d85d36b64b3e7de254b582f6dc4",
+      "papel": "230 registros métricos e 22 marcações visuais por quadro e PTS.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
     }
   ],
   "ausentes": [
@@ -485,5 +541,5 @@
       "status": "retorno pendente"
     }
   ],
-  "snapshot_revision": "2026-12-08.5"
+  "snapshot_revision": "2026-12-08.7"
 }

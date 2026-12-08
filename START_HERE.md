@@ -1,6 +1,6 @@
 # Comece aqui
 
-**Snapshot 2026-12-08.6 · G3-A.** P9-S1 permanece aceito. P10-L2 tem recomendação de aceite estático. P7-L1 e P2-L2 têm recomendação de reprovação como stills finais e seguem disponíveis como provas de oclusão e gesto. Os três pareceres aguardam decisão humana. G3-B segue bloqueado. A próxima decisão é a autorização pontual da pesquisa temporal local de S009. [Decisão operacional](NEXT_ACTION.md).
+**Snapshot 2026-12-08.7 · G3-A.** P9-S1 permanece aceito. P10-L2 tem recomendação de aceite estático. P7-L1 e P2-L2 têm recomendação de reprovação como stills finais e seguem disponíveis como provas de oclusão e gesto. Os três pareceres aguardam decisão humana. G3-B segue bloqueado. A pesquisa temporal local de S009 foi executada com autorização pontual e ficou reprovada. [Resultado e próxima ação](NEXT_ACTION.md).
 
 ## Leitura essencial em ordem
 
@@ -21,7 +21,7 @@ Uma LLM básica deve consumir os quatro documentos acima e pedir ao custodiante 
 | Como conferir uma prova específica? | [P9, P10, P7 e P2](experiments/README.md) |
 | Como retomar, arquivar e fechar uma sessão? | [Operação](OPERATIONS.md) |
 | Quais alternativas ao Flow foram examinadas? | [Provedores](PROVEDORES_VISUAL_REMAKE.md) |
-| Como testar S009 quando autorizado? | [Preparação do piloto](experiments/S009_PILOTO.md) |
+| O que o primeiro piloto de S009 demonstrou? | [Procedimento e resultado](experiments/S009_PILOTO.md) |
 | O que foi estudado fora do produto? | [Upstreams](UPSTREAMS.md) |
 
 ## Prompt universal de retomada

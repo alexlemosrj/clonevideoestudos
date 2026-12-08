@@ -118,11 +118,6 @@
       "status": "aguarda_decisao_humana",
       "candidate": "P2-F0017-L2",
       "record": "experiments/P2.md"
-    },
-    {
-      "id": "S009-PILOTO",
-      "status": "preparado_bloqueado",
-      "record": "experiments/S009_PILOTO.md"
     }
   ],
   "closed_experiments": [
@@ -176,6 +171,17 @@
         "P7-R2",
         "P2-R2"
       ]
+    },
+    {
+      "id": "S009-PILOTO",
+      "status": "executado_reprovado",
+      "record": "experiments/S009_PILOTO.md",
+      "scope": "pesquisa local autorizada, G3-B bloqueado",
+      "evidence": [
+        "S009-PILOTO-01",
+        "S009-METRICAS-01",
+        "S009-COMPARACAO-01"
+      ]
     }
   ],
   "approvals": [
@@ -206,13 +212,12 @@
     }
   ],
   "next_action": {
-    "id": "S009-AUTORIZACAO-EXPERIMENTAL",
-    "status": "aguarda_autorizacao_do_product_owner",
+    "id": "S009-AVALIACAO-HUMANA",
+    "status": "aguarda_avaliacao_do_comparativo",
     "inputs": [
-      "S009-ENTRADAS-E-PTS",
-      "P9-C-P-A-S1",
-      "P10-F0329-L2",
-      "P10-F0329-L2-MASCARA"
+      "S009-COMPARACAO-01",
+      "S009-PARECER-01",
+      "S009-PARECER-15S"
     ],
     "record": "NEXT_ACTION.md"
   },
@@ -235,9 +240,9 @@
     "novas_variantes_locais": 3,
     "novas_pranchas_privadas": 3
   },
-  "snapshot_revision": "2026-12-08.6",
+  "snapshot_revision": "2026-12-08.7",
   "distribution": "documentacao_publica_sanitizada",
-  "predecessor_local": "2026-12-08.5",
+  "predecessor_local": "2026-12-08.6",
   "providers": {
     "record": "PROVEDORES_VISUAL_REMAKE.md",
     "private_balances": "nao_verificados",
@@ -247,7 +252,7 @@
   },
   "pilot": {
     "id": "S009",
-    "status": "preparado_bloqueado",
+    "status": "executado_reprovado_no_gate_experimental",
     "frames": [
       "F0250",
       "F0369"
@@ -265,20 +270,41 @@
     "manifest_id": "S009-ENTRADAS-E-PTS",
     "plan_id": "S009-PREPARACAO-LOCAL",
     "pending": [
-      "autorização pontual do Product Owner",
-      "registro derivado com guarda efetiva de P10-L2",
-      "máscaras intermediárias, visibilidade e oclusões",
-      "propagação e avaliação integradas após autorização"
+      "avaliação humana do comparativo no escopo experimental"
     ],
     "candidato_dorsal": "P10-F0329-L2",
     "authorization": {
-      "status": "aguarda_autorizacao_pontual_para_pesquisa",
+      "status": "concedida_em_2026-12-08_e_executada_no_escopo",
       "record": "NEXT_ACTION.md",
       "approved_static_anchor": "P9-C-P-A-S1",
       "experimental_candidate": "P10-F0329-L2",
       "g3_b": "bloqueado",
       "execution": "local_cpu",
       "external_budget_usd": 0
+    },
+    "result": {
+      "protection_pixels_changed": 0,
+      "protected_pixel_frames": 21166555,
+      "facial_core_coverage": 0.401,
+      "face_coverage_failed_frames": 12,
+      "face_observable_frames": 13,
+      "vest_flicker_exceedances": 97,
+      "vest_flicker_pairs": 104,
+      "cpu_s": 55.41,
+      "wall_s": 41.15,
+      "report": "S009-PARECER-01",
+      "metrics": "S009-METRICAS-01"
     }
+  },
+  "feasibility_15s": {
+    "status": "no_go",
+    "frames_output_zero_based": [
+      "F0000",
+      "F0359"
+    ],
+    "frame_count": 360,
+    "note": "Montagem e sincronização viáveis. Continuidade da aparência bloqueia execução integral.",
+    "executed": false,
+    "evidence": "S009-PARECER-15S"
   }
 }

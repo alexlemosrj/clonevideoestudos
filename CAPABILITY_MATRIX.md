@@ -13,7 +13,7 @@
 | Composição estática localizada | P9 aceito e P10-L2 avaliado | Transferência de trama e costura registrada no dorso. Aceite estático recomendado para P10-L2 |
 | Aplicação determinística em P7 e P2 | Demonstrada em diagnósticos estáticos | P7-L1 retém profundidade com transição de colete visível. P2-L2 retém gesto com evidência de identidade insuficiente |
 | Avaliação documental multiprovedor | Concluída no escopo de sete opções | Capacidades e preços publicados. Saldo, qualidade e compatibilidade prática permanecem por confirmar |
-| Preparação temporal de S009 | Fonte, âncoras, PTS e primitivas locais conferidos | 120 quadros, 24 fps, 5 s. Propagação com oclusões e validação temporal pendentes. G3-B bloqueado |
+| Pesquisa temporal de S009 | Executada e reprovada | 120 pares de PTS, 5 s e zero alterações RGB fora das guardas. Cobertura facial e estabilidade de cabelo e traje insuficientes. G3-B bloqueado |
 
 [Histórico de testes](HISTORY.md) · [Visual Remake](experiments/README.md).
 

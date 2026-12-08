@@ -33,3 +33,7 @@ Os três PNGs corrigidos preservaram os pixels fora das máscaras antes da codif
 ## Snapshot 2026-12-08.6
 
 Conferidos os SHA-256 dos 13 insumos do manifesto privado, do manifesto, do roteiro, de P10-L2 e de sua máscara de correção. Os 120 pares do mapa respeitam a cadência de 512 ticks na timebase 1/12288. FFprobe confirmou o raster 360 × 640 e 24 fps da fonte. As APIs LK, DIS, afim parcial e remapeamento estavam disponíveis no OpenCV local. A conferência abrangeu metadados e integridade dos insumos. A execução temporal aguarda autorização.
+
+## Snapshot 2026-12-08.7
+
+Conferidos os 120 pares por PTS em ambos os MP4s, 5,000 s a 24/1 fps e posição dos painéis contra o raster decodificado. Rechecadas a guarda de P10-L2, a reprodução das âncoras e a ausência de alterações RGB fora das guardas. A calibração detectou o pulso conhecido em todos os pares de controle. P9-v2 confirmou F0250 e perdeu legibilidade com a rotação. O comparativo privado foi aberto no Chrome. O gate experimental reprovou. [Resultado](experiments/S009_PILOTO.md).
