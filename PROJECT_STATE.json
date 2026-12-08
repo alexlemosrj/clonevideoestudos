@@ -206,12 +206,13 @@
     }
   ],
   "next_action": {
-    "id": "G3A-DECISAO-APOS-CORRECOES",
+    "id": "S009-AUTORIZACAO-EXPERIMENTAL",
+    "status": "aguarda_autorizacao_do_product_owner",
     "inputs": [
-      "G3A-CENTRAL-DEFINITIVA",
+      "S009-ENTRADAS-E-PTS",
+      "P9-C-P-A-S1",
       "P10-F0329-L2",
-      "P7-F0137-L1",
-      "P2-F0017-L2"
+      "P10-F0329-L2-MASCARA"
     ],
     "record": "NEXT_ACTION.md"
   },
@@ -234,9 +235,9 @@
     "novas_variantes_locais": 3,
     "novas_pranchas_privadas": 3
   },
-  "snapshot_revision": "2026-12-08.5",
+  "snapshot_revision": "2026-12-08.6",
   "distribution": "documentacao_publica_sanitizada",
-  "predecessor_local": "2026-12-08.4",
+  "predecessor_local": "2026-12-08.5",
   "providers": {
     "record": "PROVEDORES_VISUAL_REMAKE.md",
     "private_balances": "nao_verificados",
@@ -264,10 +265,20 @@
     "manifest_id": "S009-ENTRADAS-E-PTS",
     "plan_id": "S009-PREPARACAO-LOCAL",
     "pending": [
-      "máscaras intermediárias",
-      "integração da propagação e oclusões",
-      "prova temporal após autorização"
+      "autorização pontual do Product Owner",
+      "registro derivado com guarda efetiva de P10-L2",
+      "máscaras intermediárias, visibilidade e oclusões",
+      "propagação e avaliação integradas após autorização"
     ],
-    "candidato_dorsal": "P10-F0329-L2"
+    "candidato_dorsal": "P10-F0329-L2",
+    "authorization": {
+      "status": "aguarda_autorizacao_pontual_para_pesquisa",
+      "record": "NEXT_ACTION.md",
+      "approved_static_anchor": "P9-C-P-A-S1",
+      "experimental_candidate": "P10-F0329-L2",
+      "g3_b": "bloqueado",
+      "execution": "local_cpu",
+      "external_budget_usd": 0
+    }
   }
 }

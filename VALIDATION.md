@@ -29,3 +29,7 @@ Conferidos hashes das matrizes e variantes, igualdade fora das quatro máscaras,
 ## Snapshot 2026-12-08.5
 
 Os três PNGs corrigidos preservaram os pixels fora das máscaras antes da codificação. Os hashes dos PNGs, máscaras e pranchas foram conferidos. P10 repetiu o deslocamento zero nos cinco eixos de arquitetura. A seção da central e o arquivo de P9-S1 preservaram seus bytes. As três comparações foram abertas no Chrome. Nenhum piloto temporal foi executado.
+
+## Snapshot 2026-12-08.6
+
+Conferidos os SHA-256 dos 13 insumos do manifesto privado, do manifesto, do roteiro, de P10-L2 e de sua máscara de correção. Os 120 pares do mapa respeitam a cadência de 512 ticks na timebase 1/12288. FFprobe confirmou o raster 360 × 640 e 24 fps da fonte. As APIs LK, DIS, afim parcial e remapeamento estavam disponíveis no OpenCV local. A conferência abrangeu metadados e integridade dos insumos. A execução temporal aguarda autorização.

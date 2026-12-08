@@ -1,6 +1,6 @@
 # Comece aqui
 
-**Snapshot 2026-12-08.5 · G3-A.** P9-S1 permanece aceito. P10-L2 tem recomendação de aceite estático. P7-L1 e P2-L2 têm recomendação de reprovação como stills finais e seguem disponíveis como provas de oclusão e gesto. Os três pareceres aguardam decisão humana. G3-B segue bloqueado.
+**Snapshot 2026-12-08.6 · G3-A.** P9-S1 permanece aceito. P10-L2 tem recomendação de aceite estático. P7-L1 e P2-L2 têm recomendação de reprovação como stills finais e seguem disponíveis como provas de oclusão e gesto. Os três pareceres aguardam decisão humana. G3-B segue bloqueado. A próxima decisão é a autorização pontual da pesquisa temporal local de S009. [Decisão operacional](NEXT_ACTION.md).
 
 ## Leitura essencial em ordem
 

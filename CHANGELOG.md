@@ -1,5 +1,10 @@
 # Histórico do acervo público
 
+## 2026-12-08.6 · decisão operacional de S009
+
+- Encerrada a rodada de refinamento estático. Preservados os pareceres da revisão 2026-12-08.5 e os checkpoints de engenharia.
+- Registrada a proposta de exceção única para pesquisa temporal local de S009. Execução aguarda autorização. G3-B continua bloqueado. [Decisão operacional](NEXT_ACTION.md).
+
 ## 2026-12-08.5 · correção artística estática
 
 - Atualizada a central privada existente com P10-L2, P7-L1 e P2-L2, comparações com as versões anteriores e máscaras. P9-S1 preservado.
