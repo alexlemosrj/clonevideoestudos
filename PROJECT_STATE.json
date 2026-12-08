@@ -240,9 +240,9 @@
     "novas_variantes_locais": 3,
     "novas_pranchas_privadas": 3
   },
-  "snapshot_revision": "2026-12-08.9",
+  "snapshot_revision": "2026-12-08.10",
   "distribution": "documentacao_publica_sanitizada",
-  "predecessor_local": "2026-12-08.8",
+  "predecessor_local": "2026-12-08.9",
   "providers": {
     "record": "PROVEDORES_VISUAL_REMAKE.md",
     "private_balances": "heygen_api_verificado_privadamente_fora_escopo_s009; fal_balance_aguarda_confirmacao_privada_po",
@@ -337,5 +337,14 @@
     "external_budget_usd": 0,
     "record": "PREVIS-15S-PARECER",
     "timeline": "PREVIS-15S-MAPA"
+  },
+  "checkpoint_policy": {
+    "record": "CHECKPOINT_PROTOCOL.md",
+    "local_interval_minutes": 10,
+    "local_max_relevant_operations": 5,
+    "public_interval_minutes_if_material_changes": 30,
+    "event_driven": true,
+    "background_service_installed": false,
+    "scope": "agentes ativos; publicação sanitizada e autorizada"
   }
 }
