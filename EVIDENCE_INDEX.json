@@ -1,0 +1,223 @@
+{
+  "schema_version": "1.0.0",
+  "snapshot": "2026-12-08",
+  "public_visual_assets": 0,
+  "recovery": "Solicite ao custodiante autorizado pelo ID e confira o SHA-256 antes de usar.",
+  "rights": "RIGHTS_PROVENANCE.md",
+  "identificados": [
+    {
+      "id": "FILME-PLANETA-LIBRA",
+      "kind": "vídeo de referência integral",
+      "sha256": "d6bbcc28f070076687132e9bc538cdaf5955023d7986dcc5c744fdc0e128f379",
+      "papel": "Obra de referência, 360 × 640, 24 fps",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "F0250",
+      "kind": "matriz P9",
+      "sha256": "e6d49067de5d3ce5167919902ab39ddb93568c0ace90590c090fb2406969e62d",
+      "papel": "Close S009",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "F0258",
+      "kind": "marco suplementar",
+      "sha256": "d673b86138d8a3d34aa5e94c89df785738e2d2f5c40fa6b66b8cc1028b417194",
+      "papel": "Apoio à rota textual de P9",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "F0305",
+      "kind": "marco de raccord",
+      "sha256": "e1c3ff9b21cf688120323d9062e18bac5df6c31bd79a6a84752a4f3f583a02f5",
+      "papel": "Último quadro antes do limiar da cidade",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "F0306",
+      "kind": "marco de raccord",
+      "sha256": "3f37c4a225e655b8fafcf118dad9171d9465cc81945e06eac7889629587eac5e",
+      "papel": "Primeiro quadro do limiar da cidade",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "F0329",
+      "kind": "matriz P10",
+      "sha256": "6e3364b14f36c03a9986615ba4a0ba30430343e2e0aab112ece2b7950ab4faaa",
+      "papel": "Vista dorsal em marcha",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "F0137",
+      "kind": "matriz P7",
+      "sha256": "eb013df86509a111e574cad33e2bf4687f040dadd763964acd7f88bb17b45bd3",
+      "papel": "Iara desfocada e asa de Mia ocluída",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "F0017",
+      "kind": "matriz P2",
+      "sha256": "447ac293be58fc3238fd503e38b5ae7288b80398aac67c768ec32363881a35db",
+      "papel": "Gesto e contato no vidro",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "REF-H01-FRONT",
+      "kind": "referência de identidade",
+      "sha256": "91c4f4211ecfba8ebcb03bff813b98e6402275bacd4c485792a486a7bec6c065",
+      "papel": "Frontal oficial",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "REF-H01-BACK-V1",
+      "kind": "referência de traje",
+      "sha256": "2d1dce84da4451483b520f783ba49fc081a11238729ea8cfd3c90fe7aaea1e7a",
+      "papel": "Dorsal provisória de Iara no traje comum",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "REF-F01-MASTER-V1",
+      "kind": "referência de identidade",
+      "sha256": "3ed4610a57e4abc44bae39db87727672d1f249650bae5593598ec3840ba8018a",
+      "papel": "Master V1 de Mia",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "REF-F01-NEUTRO",
+      "kind": "referência fotográfica",
+      "sha256": "7cbc53c5e339ffe4d903be82aa801bc3634d6b27461cf9d5988f158ed428ae24",
+      "papel": "Câmera, luz e pose de retrato de Mia",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "REF-H02-BASE",
+      "kind": "referência de identidade",
+      "sha256": "6cbe11ecaa30fda1a832c435260cbde56c662073374073ddd43dab60b648cd62",
+      "papel": "Base aprovada no próprio escopo para candidata a referência da cliente alada, fora dos quatro planos",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P9-A",
+      "kind": "retorno Flow original",
+      "sha256": "51887a37f793d490b360eb9af6ca64b9dc293320745fa11004b2b0f91d11dee5",
+      "papel": "Rodada de 06/12, olho reprovado em P9-v2",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P9-B",
+      "kind": "retorno Flow original",
+      "sha256": "2f7f9f6b942bb02484add54887dd3a85eeccf74c6ecb5e600e398a5169b1f495",
+      "papel": "Rodada de 06/12, integração reprovada",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P9-C-P-A",
+      "kind": "retorno Flow original",
+      "sha256": "683c81f58211e36fba920ac4f4651db8097d60f91ce165a9aa7b33b3f93835d1",
+      "papel": "Variante P, geometria aprovada e integração reprovada",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P9-C-P-B",
+      "kind": "retorno Flow original",
+      "sha256": "a12eecbda0c2b9e9ef7f2911e83975a2454b9f928bc9b587d18888c5b7022fad",
+      "papel": "Variante P, geometria e integração reprovadas",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P9-C-P-A-S1",
+      "kind": "composição local",
+      "sha256": "a6fb3937d9a0b9380c876dd444fa7567e950d52223d13ec4afafb3921263bd7f",
+      "papel": "Still aceito, derivado de P9-C-P-A",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P9-C-P-A-S2",
+      "kind": "composição local",
+      "sha256": "14ea0fa31990886b79888f1d2638be0de3a3f025ed5add46fb4deaf38dd8d1a6",
+      "papel": "Variante diagnóstica, critérios técnicos atendidos",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P10-VR-A",
+      "kind": "retorno Flow original",
+      "sha256": "d9a25ba8aad30be9ba89960cbf0b22b5075ba2df67a817344658d5899a5a1037",
+      "papel": "Reprovado em passada e recorte, cidades com marcos aprovados",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P9-R2",
+      "kind": "PNG histórico recebido em chat",
+      "sha256": "254d7d3b499e8e954b54a823f55406242a4596daa8802351539199ed2781411f",
+      "papel": "Candidato positivo histórico sem aceite",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P10-R2",
+      "kind": "PNG histórico recebido em chat",
+      "sha256": "5ea9b2c81132445693fc6ed87f8ac31ed6e44a4d834e7ae93e0c85ff67bdd201",
+      "papel": "Traje comum, outra escala e enquadramento",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P7-R2",
+      "kind": "PNG histórico recebido em chat",
+      "sha256": "66e5e061412ee7b38bf9f0a1ca7023984c8fffd0bd5afec2b70bbb7305d49c27",
+      "papel": "Candidato positivo histórico sem aceite",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "P2-R2",
+      "kind": "PNG histórico recebido em chat",
+      "sha256": "13b795982238e0a7fb15fa59ccbf060028651196b3479f9d820999a752e3148c",
+      "papel": "Histórico reprovado em gesto e contato",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    }
+  ],
+  "ausentes": [
+    {
+      "id": "P9-R31-TEXTUAL-1",
+      "sha256": null,
+      "status": "relatado, arquivo não localizado"
+    },
+    {
+      "id": "P9-R31-TEXTUAL-2",
+      "sha256": null,
+      "status": "relatado, arquivo não localizado"
+    },
+    {
+      "id": "P7-VR",
+      "sha256": null,
+      "status": "retorno pendente"
+    },
+    {
+      "id": "P2-VR",
+      "sha256": null,
+      "status": "retorno pendente"
+    }
+  ]
+}

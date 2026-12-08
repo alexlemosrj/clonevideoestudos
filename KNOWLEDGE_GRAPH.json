@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0.0",
+  "snapshot": "2026-12-08",
+  "nodes": [
+    {
+      "id": "produto",
+      "document": "README.md",
+      "kind": "produto"
+    },
+    {
+      "id": "estado",
+      "document": "CURRENT_STATE.md",
+      "kind": "snapshot"
+    },
+    {
+      "id": "p9",
+      "document": "experiments/P9.md",
+      "kind": "marco"
+    },
+    {
+      "id": "p10",
+      "document": "experiments/P10.md",
+      "kind": "marco"
+    },
+    {
+      "id": "p7",
+      "document": "experiments/P7.md",
+      "kind": "marco"
+    },
+    {
+      "id": "p2",
+      "document": "experiments/P2.md",
+      "kind": "marco"
+    },
+    {
+      "id": "iara",
+      "document": "characters/IARA.md",
+      "kind": "personagem"
+    },
+    {
+      "id": "mia",
+      "document": "characters/MIA.md",
+      "kind": "personagem"
+    },
+    {
+      "id": "evidencias",
+      "document": "EVIDENCE_INDEX.json",
+      "kind": "indice"
+    },
+    {
+      "id": "direitos",
+      "document": "RIGHTS_PROVENANCE.md",
+      "kind": "governanca"
+    },
+    {
+      "id": "decisoes",
+      "document": "DECISIONS.md",
+      "kind": "memoria"
+    },
+    {
+      "id": "arquitetura",
+      "document": "ARCHITECTURE.md",
+      "kind": "capacidade"
+    },
+    {
+      "id": "proxima",
+      "document": "NEXT_ACTION.md",
+      "kind": "missao"
+    },
+    {
+      "id": "g3b",
+      "document": "PROJECT_STATE.json",
+      "kind": "gate",
+      "status": "bloqueado"
+    }
+  ],
+  "edges": [
+    {
+      "from": "produto",
+      "rel": "tem_estado",
+      "to": "estado"
+    },
+    {
+      "from": "produto",
+      "rel": "se_organiza_em",
+      "to": "arquitetura"
+    },
+    {
+      "from": "estado",
+      "rel": "registra",
+      "to": "decisoes"
+    },
+    {
+      "from": "estado",
+      "rel": "orienta",
+      "to": "proxima"
+    },
+    {
+      "from": "proxima",
+      "rel": "atua_em",
+      "to": "p10"
+    },
+    {
+      "from": "p9",
+      "rel": "compartilha_s009_com",
+      "to": "p10"
+    },
+    {
+      "from": "p9",
+      "rel": "segue_ordem",
+      "to": "p10"
+    },
+    {
+      "from": "p10",
+      "rel": "segue_ordem",
+      "to": "p7"
+    },
+    {
+      "from": "p7",
+      "rel": "segue_ordem",
+      "to": "p2"
+    },
+    {
+      "from": "p9",
+      "rel": "tem_entidade",
+      "to": "iara"
+    },
+    {
+      "from": "p10",
+      "rel": "tem_entidade",
+      "to": "iara"
+    },
+    {
+      "from": "p7",
+      "rel": "tem_entidade",
+      "to": "iara"
+    },
+    {
+      "from": "p7",
+      "rel": "tem_entidade",
+      "to": "mia"
+    },
+    {
+      "from": "p2",
+      "rel": "tem_entidade",
+      "to": "iara"
+    },
+    {
+      "from": "g3b",
+      "rel": "requer_aceite",
+      "to": "p9"
+    },
+    {
+      "from": "g3b",
+      "rel": "requer_aceite",
+      "to": "p10"
+    },
+    {
+      "from": "g3b",
+      "rel": "requer_aceite",
+      "to": "p7"
+    },
+    {
+      "from": "g3b",
+      "rel": "requer_aceite",
+      "to": "p2"
+    },
+    {
+      "from": "estado",
+      "rel": "reconcilia",
+      "to": "evidencias"
+    },
+    {
+      "from": "evidencias",
+      "rel": "regido_por",
+      "to": "direitos"
+    }
+  ]
+}

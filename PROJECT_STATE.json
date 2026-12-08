@@ -1,0 +1,186 @@
+{
+  "schema_version": "1.0.0",
+  "snapshot": "2026-12-08",
+  "project": "InfinityAI Cinematic Director Engine",
+  "phase": {
+    "id": "G3-A",
+    "scope": "validação estática",
+    "status": "em_andamento"
+  },
+  "checkpoint": {
+    "version": "P1.4",
+    "sha": "761c1ba9470bb6b482d32fd5460cd1af9edb75b9",
+    "revision": "G3-A R3.1 preservada no ambiente autorizado",
+    "r32": "suspensa"
+  },
+  "capabilities": [
+    {
+      "id": "planejamento",
+      "state": "validado_offline",
+      "scope": "referência, timebase, entidades, figurino, atuação, fotografia, arte e previs"
+    },
+    {
+      "id": "pacotes",
+      "state": "validado_offline",
+      "scope": "pacote manual e mock, critérios e trilha de revisão"
+    },
+    {
+      "id": "browser",
+      "state": "experimental",
+      "scope": "operação do Flow com assistência de acessibilidade"
+    },
+    {
+      "id": "estatico",
+      "state": "comprovado_em_um_marco",
+      "scope": "P9-S1"
+    },
+    {
+      "id": "temporal",
+      "state": "bloqueado",
+      "scope": "piloto G3-B"
+    },
+    {
+      "id": "filme_integral",
+      "state": "futuro",
+      "scope": "produção e montagem governada ponta a ponta"
+    }
+  ],
+  "shots": [
+    {
+      "id": "P9",
+      "matrix": "F0250",
+      "status": "aceito_estatico",
+      "selected": "P9-C-P-A-S1",
+      "reference": "experiments/P9.md"
+    },
+    {
+      "id": "P10",
+      "matrix": "F0329",
+      "status": "em_aberto",
+      "latest": "P10-VR-A",
+      "result": "reprovado_pose_recorte",
+      "reference": "experiments/P10.md"
+    },
+    {
+      "id": "P7",
+      "matrix": "F0137",
+      "status": "visual_remake_pendente",
+      "history": "P7-R2 positivo sem aceite",
+      "reference": "experiments/P7.md"
+    },
+    {
+      "id": "P2",
+      "matrix": "F0017",
+      "status": "visual_remake_pendente",
+      "history": "P2-R2 reprovado em gesto e contato",
+      "reference": "experiments/P2.md"
+    }
+  ],
+  "active_experiments": [
+    {
+      "id": "P10-CORRECAO-LOCAL",
+      "status": "proxima_missao",
+      "scope": "estático offline",
+      "record": "NEXT_ACTION.md"
+    }
+  ],
+  "closed_experiments": [
+    {
+      "id": "P9-R3.1-TEXTO",
+      "status": "pausado",
+      "missing_returns": 2
+    },
+    {
+      "id": "P9-VR-06",
+      "status": "reprovado",
+      "returns": [
+        "P9-A",
+        "P9-B"
+      ]
+    },
+    {
+      "id": "P9-C-M",
+      "status": "encerrado_no_preflight",
+      "returns": []
+    },
+    {
+      "id": "P9-C-P",
+      "status": "reprovado",
+      "returns": [
+        "P9-C-P-A",
+        "P9-C-P-B"
+      ]
+    },
+    {
+      "id": "P9-COMPOSICAO",
+      "status": "S1_aceita",
+      "returns": [
+        "P9-C-P-A-S1",
+        "P9-C-P-A-S2"
+      ]
+    },
+    {
+      "id": "P10-VR",
+      "status": "reprovado",
+      "returns": [
+        "P10-VR-A"
+      ]
+    },
+    {
+      "id": "G3-A-R2",
+      "status": "historico",
+      "returns": [
+        "P9-R2",
+        "P10-R2",
+        "P7-R2",
+        "P2-R2"
+      ]
+    }
+  ],
+  "approvals": [
+    {
+      "authority": "Product Owner",
+      "target": "P9-C-P-A-S1",
+      "scope": "still estático do P9",
+      "date": "2026-12-08",
+      "asset_sha256": "a6fb3937d9a0b9380c876dd444fa7567e950d52223d13ec4afafb3921263bd7f"
+    }
+  ],
+  "blocking": [
+    {
+      "id": "G3-B",
+      "status": "bloqueado",
+      "prerequisites": [
+        "aceite estático de P9, P10, P7 e P2",
+        "autorização temporal específica"
+      ]
+    },
+    {
+      "id": "G4",
+      "status": "aguarda_piloto"
+    }
+  ],
+  "next_action": {
+    "id": "P10-CORRECAO-LOCAL",
+    "inputs": [
+      "F0329",
+      "REF-H01-BACK-V1",
+      "P10-VR-A"
+    ],
+    "record": "NEXT_ACTION.md"
+  },
+  "restrictions": [
+    "documentação pública sanitizada",
+    "mídia restrita até comprovação de direitos",
+    "geração, gasto e piloto temporal exigem autorização específica",
+    "histórico do produto preservado no ambiente privado"
+  ],
+  "evidence": {
+    "record": "EVIDENCE_INDEX.json",
+    "rights": "RIGHTS_PROVENANCE.md",
+    "provider_returns_archived": 9,
+    "local_compositions_archived": 2,
+    "missing_p9_textual_returns": 2,
+    "public_visual_assets": 0
+  }
+}
