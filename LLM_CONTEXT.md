@@ -1,6 +1,6 @@
 # Contexto essencial · InfinityAI Cinematic Director
 
-Este texto acompanha o snapshot 2026-12-08.12. A fase em curso é **G3-A, validação estática**. P9-S1 permanece aceito. P10-L2 tem recomendação de aceite estático. P7-L1 e P2-L2 têm recomendação de reprovação como stills finais e seguem disponíveis como provas de oclusão e gesto. Os três pareceres aguardam decisão humana. G3-B segue bloqueado. Consulte [estado](CURRENT_STATE.md) e [próxima ação](NEXT_ACTION.md).
+Este texto acompanha o snapshot 2026-12-08.13 (encerramento `08/12/2026` → retomada `09/12/2026`). A fase em curso é **G3-A, validação estática**. P9-S1 permanece aceito. P10-L2 tem recomendação de aceite estático. P7-L1 e P2-L2 têm recomendação de reprovação como stills finais e seguem disponíveis como provas de oclusão e gesto. Os três pareceres aguardam decisão humana. G3-B e G4 seguem bloqueados. Consulte [estado](CURRENT_STATE.md), [próxima ação](NEXT_ACTION.md) e [handoff](HANDOFF_GEMINI.md).
 
 ## Produto e objetivo
 

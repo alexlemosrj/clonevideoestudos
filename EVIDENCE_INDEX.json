@@ -585,8 +585,8 @@
     {
       "id": "CHECKPOINT-LOCAL-RECUPERAVEL",
       "kind": "JSON privado checkpoint",
-      "sha256": "2f3e811e03ee1e1ecd8554ce3c9fd5035efc24b110202cc42d3a28e687587f8a",
-      "papel": "Último checkpoint local CP-009 antes da publicação 2026-12-08.12.",
+      "sha256": "4700f2a2421be33a47733737db804a348fe96031511e521688bed2aab5929688",
+      "papel": "Checkpoint CP-010 preservado antes do fechamento CP-011 / 2026-12-08.13.",
       "acesso": "privado",
       "publicacao_bytes": "retida"
     },
@@ -685,6 +685,14 @@
       "papel": "Lacre SHA-256 dos 23 artefatos produzidos na rodada.",
       "acesso": "privado",
       "publicacao_bytes": "retida"
+    },
+    {
+      "id": "HANDOFF-ENCERRAMENTO-2026-12-08",
+      "kind": "handoff privado encerramento",
+      "sha256": "3df63e7d39b5e50caa813e83108c0ddcb2dda8e51c47ec5ae2cbf02669aeca13",
+      "papel": "Handoff consolidado 08/12 -> 09/12 com checkpoints, artefatos, gates, aprendizados e prioridades P0-P3.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
     }
   ],
   "ausentes": [
@@ -709,5 +717,5 @@
       "status": "retorno pendente"
     }
   ],
-  "snapshot_revision": "2026-12-08.12"
+  "snapshot_revision": "2026-12-08.13"
 }

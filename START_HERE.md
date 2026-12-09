@@ -1,8 +1,8 @@
 # Comece aqui
 
-**Snapshot 2026-12-08.12 · G3-A.** P9-S1 permanece aceito. P10-L2 tem recomendação de aceite estático. P7-L1 e P2-L2 têm recomendação de reprovação como stills finais e seguem disponíveis como provas de oclusão e gesto. Os três pareceres aguardam decisão humana. G3-B segue bloqueado. A pesquisa temporal local de S009 foi executada com autorização pontual e ficou reprovada. Previs Visual V2 (15 s), Folha Comparativa V1 vs V2 e Microprova de Generalização `G001` (4,0 s) foram executadas localmente a custo US$ 0. [Resultado e próxima ação](NEXT_ACTION.md).
+**Snapshot 2026-12-08.13 · Encerramento 08/12 → Retomada 09/12.** P9-S1 permanece aceito. P10-L2 tem recomendação de aceite estático. P7-L1 e P2-L2 têm recomendação de reprovação como stills finais e seguem disponíveis como provas de oclusão e gesto. Previs V1/V2 (15 s) e Microprova `G001` (4,0 s) foram entregues localmente a custo US$ 0 e aguardam avaliação humana. Produção artística dos 15 s segue em `NO-GO`, com `G3-B` e `G4` bloqueados. [Resultado e próxima ação](NEXT_ACTION.md).
 
-**Retomada imediata:** [Handoff Gemini](HANDOFF_GEMINI.md) — Previs Visual V2 (15 s), Microprova `G001` (4,0 s), Inventário de Reutilização (14 operações) e Plano Realista de 15 s concluídos a custo externo US$ 0; aguardando avaliação humana e decisões para a prova temporal única `S009` (`Wan 2.2`).
+**Retomada imediata (09/12/2026):** [Handoff Gemini](HANDOFF_GEMINI.md) — fase repetitiva de previs esquemáticas encerrada; prioridades `P0` (`S009` `Wan 2.2` ou captura própria equivalente) → `P1` (keyframes mínimos) → `P2` (timeline 15 s) → `P3` (generalização futura).
 
 **Obrigatório em toda sessão:** [Protocolo de checkpoints](CHECKPOINT_PROTOCOL.md). Salve durante o trabalho; não apenas ao encerrar.
 

@@ -1,6 +1,6 @@
 # InfinityAI Cinematic Director Engine
 
-> Acervo documental público de continuidade. Snapshot 2026-12-08.12. P9-S1 permanece aceito. P10-L2 tem recomendação de aceite estático. P7-L1 e P2-L2 têm recomendação de reprovação como stills finais e seguem disponíveis como provas de oclusão e gesto. Os três pareceres aguardam decisão humana. G3-B segue bloqueado. Previs Visual V2 (15 s) e Microprova de Generalização G001 (4,0 s) concluídas a custo US$ 0. A pesquisa temporal isolada de S009 foi autorizada e executada. Gate experimental reprovado por cobertura e cintilação.
+> Acervo documental público de continuidade. Snapshot 2026-12-08.13 (encerramento 08/12 -> retomada 09/12). P9-S1 aceito estaticamente; P10-L2 recomendado; P7-L1 e P2-L2 parciais; Previs V1/V2 (15 s) e Microprova G001 (4,0 s) entregues a custo US$ 0 (avaliação humana pendente); S009 determinístico reprovado; S009 generativo bloqueado até autorização; 15 s em NO-GO artístico; G3-B e G4 bloqueados.
 
 ## Leitura essencial
 - [Guia](START_HERE.md) — ordem e prompt de retomada.

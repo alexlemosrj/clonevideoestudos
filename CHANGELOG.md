@@ -1,5 +1,10 @@
 # Histórico do acervo público
 
+## 2026-12-08.13 · handoff de encerramento 08/12 e prioridades 09/12
+
+- Consolidado o handoff de encerramento da sessão de `08/12/2026` (`HANDOFF-ENCERRAMENTO-2026-12-08`), preservando `CP-010`, todas as evidências de engenharia reversa, `P1.4`/`R3.1`, `S009` determinístico reprovado, Previs V1/V2, `G001` e `S009-PACOTE-GENERATIVO`, com custo externo `US$ 0`.
+- Encerrada a fase repetitiva de previs esquemáticas e formalizadas para `09/12/2026` a diretriz do que não repetir, a fila de prioridades **`P0 → P1 → P2 → P3`**, todos os 11 estados de gate (`NO-GO` 15 s, `G3-B`/`G4` bloqueados) e a primeira operação executável de retomada. [Próxima ação](NEXT_ACTION.md) · [Handoff](HANDOFF_GEMINI.md).
+
 ## 2026-12-08.12 · Previs Visual V2, microprova de generalização G001 e plano realista
 
 - Inventariada a reutilização cinematográfica das 14 operações nos contratos P1.4 (9 reutilizáveis e demonstradas, 2 reutilizáveis fora do benchmark pendentes de teste externo, 1 dependente de implementação, 2 dependentes de geração visual, além de 4 critérios de interpretação humana).

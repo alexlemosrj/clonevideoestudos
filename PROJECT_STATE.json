@@ -212,15 +212,14 @@
     }
   ],
   "next_action": {
-    "id": "AVALIACAO-PREVIS-V2-E-MICROPROVA-G001-E-DECISAO-S009",
-    "status": "previs_v2_e_generalizacao_executadas_aguardam_avaliacao_e_decisao_wan",
+    "id": "RETOMADA-2026-12-09-P0-S009",
+    "status": "encerrado_08_12_pronto_para_retomada_09_12",
     "inputs": [
-      "PREVIS-V2-15S-AUDIO-GUIA",
-      "FOLHA-CONTATO-COMPARATIVA-V1-VS-V2",
-      "G001-MP4-AUDIO-GUIA",
-      "G001-FOLHA-CONTATO",
+      "S009-PACOTE-GENERATIVO",
       "PLANO-GERACAO-REALISTA-15S",
-      "S009-PACOTE-GENERATIVO"
+      "PREVIS-V2-15S-AUDIO-GUIA",
+      "G001-MP4-AUDIO-GUIA",
+      "HANDOFF-ENCERRAMENTO-2026-12-08"
     ],
     "record": "NEXT_ACTION.md"
   },
@@ -243,9 +242,9 @@
     "novas_variantes_locais": 3,
     "novas_pranchas_privadas": 3
   },
-  "snapshot_revision": "2026-12-08.12",
+  "snapshot_revision": "2026-12-08.13",
   "distribution": "documentacao_publica_sanitizada",
-  "predecessor_local": "2026-12-08.11",
+  "predecessor_local": "2026-12-08.12",
   "providers": {
     "record": "PROVEDORES_VISUAL_REMAKE.md",
     "private_balances": "heygen_api_verificado_privadamente_fora_escopo_s009; fal_balance_aguarda_confirmacao_privada_po",
@@ -428,5 +427,51 @@
     "dependent_on_implementation": 1,
     "dependent_on_visual_generation": 2,
     "human_interpretation_cross_cutting": 4
+  },
+  "next_session_2026_12_09": {
+    "close_date": "2026-12-08",
+    "resume_date": "2026-12-09",
+    "schematic_previs_repetitive_phase": "closed",
+    "priorities": [
+      {
+        "id": "P0",
+        "title": "Prova temporal generativa S009 (Wan 2.2 Animate Replace, 5s, 480p, 1 submissão, US$ 0.30 / teto US$ 0.32 ou captura própria equivalente)"
+      },
+      {
+        "id": "P1",
+        "title": "Keyframes realistas indispensáveis priorizando capturas próprias gratuitas"
+      },
+      {
+        "id": "P2",
+        "title": "Substituição progressiva na timeline mestre de 15s mantendo NO-GO até cumprimento dos critérios"
+      },
+      {
+        "id": "P3",
+        "title": "Avaliação futura de continuidade multi-tomada, raccord e oclusão em narrativa autoral (sem extrapolar G001)"
+      }
+    ],
+    "do_not_repeat": [
+      "engenharia reversa concluida",
+      "auditorias gerais",
+      "pesquisa documental de provedores",
+      "refinamentos estaticos sem hipotese nova",
+      "propagacao temporal deterministica reprovada",
+      "criacao de novas centrais de revisao",
+      "planejamento de arquitetura sem necessidade demonstrada",
+      "testes de recuperacao de memoria ja aprovados"
+    ],
+    "gates": {
+      "P9-S1": "aceito_estatico",
+      "P10-L2": "recomendacao_aceite_pendente_decisao",
+      "P7-L1": "prova_oclusao_sem_aprovacao_final",
+      "P2-L2": "prova_gesto_identidade_indeterminada",
+      "S009_deterministico": "reprovado",
+      "Previs_V1_V2": "entregues_avaliacao_pendente",
+      "G001": "executada_avaliacao_pendente",
+      "S009_generativo": "bloqueado_ate_autorizacao",
+      "producao_15s": "no_go",
+      "G3-B": "bloqueado",
+      "G4": "bloqueado"
+    }
   }
 }

@@ -49,3 +49,7 @@ Verificadas via `ffprobe` as duas versões MP4 da previs esquemática de 15 s (`
 ## Snapshot 2026-12-08.12
 
 Verificadas via `ffprobe` as versões MP4 da **Previs Visual V2 (15 s)** (`PREVIS-V2-15S-AUDIO-GUIA` e `PREVIS-V2-15S-SILENCIOSA`: `360 × 640`, `24/1` fps, `360` quadros, `timebase 1/12288`, PTS `0..183808` passo `512`, `15,0 s`, `wall = 20,088 s`, `cpu = 10,500 s`, custo `US$ 0`) e da **Microprova de Generalização `G001`** (`G001-MP4-AUDIO-GUIA` e `G001-MP4-SILENCIOSA`: `360 × 640`, `24/1` fps, `96` quadros, `timebase 1/12288`, PTS `0..48640` passo `512`, `4,0 s`, `wall = 5,325 s`, `cpu = 2,375 s`, custo `US$ 0`). Contratos P1.4 (`build_plan` + `validated_plan_inputs`) validados com `PASS` em `CinematicPlan@6` para `G001` sem alteração do motor. Conferidos SHA-256 dos 4 retornos R2 inéditos (`P2-R2`, `P7-R2`, `P9-R2`, `P10-R2`), 23 entregáveis lacrados em `SHA256SUMS-V2-E-GENERALIZACAO` e checkpoints locais `CP-006..CP-010` via `checkpoint_helper.py` (`PASS`). Manifesto, JSONs, links relativos e sanitização validados antes do envio.
+
+## Snapshot 2026-12-08.13
+
+Handoff de encerramento (`HANDOFF-ENCERRAMENTO-2026-12-08`) gravado sem iniciar novos experimentos, gerações ou testes repetitivos, mantendo `CP-010` e `SHA256SUMS-V2-E-GENERALIZACAO` intactos, custo externo `US$ 0`, todos os gates preservados e manifesto, JSONs, links relativos e sanitização auditados antes do envio.

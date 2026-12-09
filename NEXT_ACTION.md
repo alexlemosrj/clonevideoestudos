@@ -1,17 +1,20 @@
-# Próxima ação · avaliação da Previs V2, Microprova G001 e decisão da prova temporal
+# Próxima ação · retomada em 09/12/2026 (`P0 → P1 → P2 → P3`)
 
-**Snapshot 2026-12-08.12.** Concluídas a **Previs Visual V2 de 15 s**, a **Folha de Contato Comparativa V1 vs V2**, a **Microprova de Generalização `G001` (4,0 s)** fora de *Planeta Libra*, o **Inventário de Reutilização Cinematográfica (14 operações)** e o **Plano de Preparação Realista de 15 s** com custo externo **US$ 0,00** e checkpoints incrementais verificados. [Estado](CURRENT_STATE.md) · [Matriz de capacidades](CAPABILITY_MATRIX.md).
+**Snapshot 2026-12-08.13 (Handoff de Encerramento 08/12/2026).** Sessão encerrada com custo externo **US$ 0,00**, `CP-010` preservado e checkpoint final de encerramento registrado. **Fase repetitiva de previs esquemáticas encerrada:** o foco em `09/12/2026` é materializar as instruções cinematográficas em imagens e tomadas realistas. [Handoff](HANDOFF_GEMINI.md) · [Estado](CURRENT_STATE.md).
 
-O piloto determinístico de S009 permanece preservado e reprovado (cobertura facial de 40,1% e excedências de cintilação em cabelo, colete e calça). [Resultado](experiments/S009_PILOTO.md).
+**Não repetir em 09/12:** engenharia reversa já concluída, auditorias gerais, pesquisa documental de provedores, refinamentos estáticos sem hipótese nova, propagação temporal determinística já reprovada, criação de novas centrais de revisão, planejamento de arquitetura sem necessidade demonstrada e testes de recuperação de memória já aprovados.
 
-1. **Avaliação humana da Previs V2 (15 s) e da Microprova `G001` (4 s) no ambiente privado.**
-   - **Previs V2 (`PREVIS-V2-15S-AUDIO-GUIA`, `PREVIS-V2-15S-SILENCIOSA`, `FOLHA-CONTATO-COMPARATIVA-V1-VS-V2`):** 360 quadros (`24/1` fps, `1/12288`, `360 × 640`), 159 quadros em placas estáticas inéditas (`P2-R2`, `P7-R2`, `P9-R2`, `P10-R2`) + PiP blocking V1 (sem falso 2.5D e sem frames do benchmark) e 201 quadros em esquemático V1 com lacunas identificadas.
-   - **Microprova `G001` (`G001-MP4-AUDIO-GUIA`, `G001-MP4-SILENCIOSA`, `G001-FOLHA-CONTATO`):** 96 quadros (`4,0 s`, `24/1` fps, `1/12288`), Iara e Mia em ambiente inédito (*Oficina Noturna*), câmera `compound` 35 mm f/1.8, rack focus `f036–f060` e baixa chave quente, validada por `build_plan` + `validated_plan_inputs` em `CinematicPlan@6`. **Ressalva:** não comprova capacidade universal de interpretar qualquer vídeo.
-2. **Prova temporal generativa prioritária em `S009` (única tomada priorizada — bloqueada).**
-   - Manter `S009-PACOTE-GENERATIVO` (`Wan 2.2 Animate Replace` via fal.ai a 480p, 1 submissão, 120 quadros / 5 s, estimativa US$ 0,30, teto proposto US$ 0,32 sem recarga). `Kling O1 Edit` segue como reserva; `HeyGen API` permanece vedada para `S009` e funções incompatíveis.
-   - **Pré-requisitos antes de executar:** confirmação privada do saldo `Balance` na fal.ai pelo Product Owner, autorização expressa da submissão e comprovação de direitos por ativo (ou captura própria equivalente de 5 s). [Matriz de provedores](PROVEDORES_VISUAL_REMAKE.md) · [Direitos](RIGHTS_PROVENANCE.md).
-3. **Lacunas de keyframes, capturas locais gratuitas e aceites pendentes.**
-   - Produção integral de 15 s permanece **NO-GO**. Keyframes ainda ausentes: macro de olho (`S001`), contracampo/espelho (`S003`), zenital + decisão óptica (`S004`), nuca/trança em ambiente (`S005`), agarre no montante (`S006`, mitigável com captura própria gratuita), corredor/raccord (`S008`) e giro `P9→P10` (`S009 f294–f305`).
-   - Decisões humanas pendentes sobre `P10-L2` (aceite estático recomendado), `P7-L1`, `P2-L2` e comparativo `S009`. `P9-S1` mantém o aceite estático e `G3-B` permanece bloqueado. [Índice](EVIDENCE_INDEX.json).
+1. **`P0` — Prova temporal generativa `S009` (primeira decisão executável).**
+   - Recuperar `S009-PACOTE-GENERATIVO` (`Wan 2.2 Animate Replace` via fal.ai, `5 s`, `480p`, **1 submissão**, estimativa `US$ 0,30`, teto proposto `US$ 0,32`).
+   - Executar **somente após** confirmação de saldo, autorização específica do Product Owner, conferência de custo e direitos de processamento externo dos ativos.
+   - Se a `fal.ai` estiver indisponível ou sem direitos para o benchmark, **não contratar nem recarregar** e avaliar o uso de uma captura própria equivalente de 5 s. `HeyGen API` permanece vedada para `S009`. [Matriz de provedores](PROVEDORES_VISUAL_REMAKE.md) · [Direitos](RIGHTS_PROVENANCE.md).
+2. **`P1` — Keyframes realistas indispensáveis.**
+   - Recuperar `PLANO-GERACAO-REALISTA-15S`, identificar o menor conjunto de referências para avançar e priorizar técnicas gratuitas e capturas próprias para ações físicas (`S001`, `S002`, `S006`), sem produzir dezenas de variantes do mesmo enquadramento nem repetir placas sem justificativa.
+3. **`P2` — Evolução dos 15 segundos.**
+   - Manter a timeline mestre de 360 quadros (`1/12288`) e substituir progressivamente as representações provisórias por tomadas homologadas, sem remontar arquitetura/decupagem/relógio e preservando `NO-GO` artístico enquanto os critérios não forem atendidos.
+4. **`P3` — Generalização.**
+   - Preservar `G001` (avaliação humana pendente junto com Previs V1/V2) e, em etapa posterior, avaliar continuidade multi-tomada, raccord e oclusão em narrativa autoral — sem afirmar interpretação universal de qualquer vídeo com base em `G001`.
+
+**Estado dos gates e pendências humanas:** `P9-S1` aceito estaticamente; `P10-L2` recomendado para aceite (pendente de decisão humana); `P7-L1` (prova de oclusão) e `P2-L2` (prova de gesto) sem aprovação final; `S009` determinístico reprovado; Previs V1/V2 e `G001` aguardam avaliação humana; `S009` generativo bloqueado; produção artística 15 s em **`NO-GO`**; **`G3-B`** e **`G4`** bloqueados. [Índice](EVIDENCE_INDEX.json).
 
 **Protocolo obrigatório:** manter [CHECKPOINT_PROTOCOL.md](CHECKPOINT_PROTOCOL.md) ativo em toda sessão.

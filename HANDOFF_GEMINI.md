@@ -1,5 +1,10 @@
 # Handoff operacional · Gemini no Antigravity
 
+**Atualização 2026-12-08.13 (encerramento 08/12 → retomada 09/12):**
+- Sessão encerrada em **08/12/2026** com custo externo **US$ 0,00** e handoff privado consolidado (`HANDOFF-ENCERRAMENTO-2026-12-08`). Fase repetitiva de previs esquemáticas **encerrada**.
+- **Não repetir em 09/12:** engenharia reversa já concluída, auditorias gerais, pesquisa documental ampla de provedores, refinamentos estáticos sem hipótese nova, propagação determinística já reprovada, criação de novas centrais, planejamento de arquitetura sem necessidade demonstrada nem testes cold-start já aprovados.
+- **Prioridades 09/12:** **`P0`** prova temporal única `S009` (`S009-PACOTE-GENERATIVO`, `Wan 2.2 Animate Replace`, 5 s, 480p, US$ 0,30 / teto US$ 0,32; somente após saldo, autorização, custo e direitos — se indisponível ou sem direitos, não contratar/recarregar e avaliar captura própria equivalente); **`P1`** keyframes realistas indispensáveis (priorizando capturas próprias gratuitas); **`P2`** substituição progressiva na timeline de 15 s mantendo `NO-GO` artístico até cumprimento dos critérios; **`P3`** evolução futura de generalização (`G001` sem extrapolar interpretação universal).
+
 **Atualização 2026-12-08.10:** a missão de recuperação abaixo foi concluída no snapshot 2026-12-08.9. Não repeti-la. O pacote temporal e a previs foram recuperados e lacrados; saldo elegível fal.ai pendente e HeyGen inadequado para S009. Consulte [NEXT_ACTION.md](NEXT_ACTION.md) para a missão vigente e siga [CHECKPOINT_PROTOCOL.md](CHECKPOINT_PROTOCOL.md) durante a sessão. O histórico abaixo permanece para rastreabilidade.
 
 Snapshot 2026-12-08.8. O Product Owner autorizou a transferência temporária da execução operacional para os modelos Gemini disponíveis no Antigravity enquanto o Codex estiver indisponível por limite de uso. A previsão de retorno informada na sessão é 12/12/2026; não é garantia de disponibilidade. A autoridade de aprovação continua com o Product Owner.
