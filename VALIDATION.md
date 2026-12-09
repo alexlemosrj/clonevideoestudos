@@ -41,3 +41,7 @@ Conferidos os 120 pares por PTS em ambos os MP4s, 5,000 s a 24/1 fps e posição
 ## Snapshot 2026-12-08.9
 
 Rechecados os 23 lacres privados de S009 (`23/23` íntegros) e os 3 lacres do pacote generativo e da previs (`3/3` íntegros: `S009-PACOTE-GENERATIVO`, `PREVIS-15S-PARECER`, `PREVIS-15S-MAPA`). Conferida a integridade da linha do tempo da previs contra a decupagem (360 quadros, 9 tomadas `S001–S009`, 8 cortes físicos, 24/1 fps, `pts_fim_exclusivo = 184320`). Revisadas em leitura as condições dos provedores sem geração, envio de ativos ou exposição de saldos pessoais. Validados manifesto, JSONs, links relativos e sanitização do acervo público.
+
+## Snapshot 2026-12-08.11
+
+Verificadas via `ffprobe` as duas versões MP4 da previs esquemática de 15 s (`PREVIS-15S-MP4-AUDIO-GUIA` e `PREVIS-15S-MP4-SILENCIOSA`): 360 × 640, `24/1` fps, `360` quadros, `timebase 1/12288`, PTS contíguos `0..183808` em passo `512` ticks, `15,0 s` e zero frames brutos do filme original. Lacres conferidos: `9/9` entregáveis da previs 15 s, `3/3` pacote/previs (`2026-12-08.8`) e `23/23` piloto S009 (`2026-12-08.7`). Teste simulado de recuperação cold-start executado por agente `research` isolado: `PASS` nos 6 critérios do `CHECKPOINT_PROTOCOL.md`, com completude de hashes reforçada no checkpoint subsequente e confirmação explícita de ausência de daemon no SO. Manifesto, JSONs, links relativos e sanitização validados antes do envio.

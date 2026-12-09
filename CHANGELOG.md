@@ -1,5 +1,11 @@
 # Histórico do acervo público
 
+## 2026-12-08.11 · previs esquemática 15 s executada e checkpoints validados
+
+- Incorporado `CHECKPOINT_PROTOCOL.md` ao grafo BMAD local e validado mecanismo CLI auxiliar isolado (sem daemon no SO) com teste simulado de recuperação cold-start (`PASS`).
+- Executada e verificada via `ffprobe` a previs esquemática local de 15 s (360 quadros, 24 fps, 360 × 640, 9 tomadas, 8 cortes físicos, PTS passo 512 em `1/12288`, custo externo US$ 0), em versões com áudio guia sintético próprio e silenciosa, acompanhada de folha de contato, mapa PTS e parecer técnico.
+- Preservado o pacote `S009-PACOTE-GENERATIVO` e mantido bloqueio de gerações externas e `G3-B`. [Próxima ação](NEXT_ACTION.md) · [Validação](VALIDATION.md).
+
 ## 2026-12-08.10 · checkpoints permanentes
 
 - Adotado protocolo de salvamento incremental e síntese de decisões para todos os agentes ativos, com recuperação local e publicação pública sanitizada por marco. Não instalado serviço em segundo plano. Preservados os estados e autorizações do snapshot anterior. [Protocolo](CHECKPOINT_PROTOCOL.md).

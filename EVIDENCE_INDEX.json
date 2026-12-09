@@ -541,6 +541,54 @@
       "papel": "360 quadros, nove tomadas, ritmo, áudio guia e critérios.",
       "acesso": "privado",
       "publicacao_bytes": "retida"
+    },
+    {
+      "id": "PREVIS-15S-MP4-AUDIO-GUIA",
+      "kind": "MP4 privado previs",
+      "sha256": "3a92569851f1e29f3302c1d621131dbf8371ac03336ca020e44571d95d9959db",
+      "papel": "Previs esquemática 15 s (360 quadros, 24 fps, 360x640) com áudio guia sintético próprio.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "PREVIS-15S-MP4-SILENCIOSA",
+      "kind": "MP4 privado previs",
+      "sha256": "b8544c4f9e017c66a9bc654e40d170ab1ca4e4bef282b4353a7c9f4b2b1be10c",
+      "papel": "Previs esquemática 15 s (360 quadros, 24 fps, 360x640) versão silenciosa.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "PREVIS-15S-FOLHA-CONTATO",
+      "kind": "PNG privado folha de contato",
+      "sha256": "ab2d2b14644781a561159dc536afc191a42e886ae0809e227b53175811023485",
+      "papel": "Folha de contato 3x3 das 9 tomadas da previs 15 s.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "PREVIS-15S-MAPA-PTS",
+      "kind": "JSON privado mapa de correspondência",
+      "sha256": "45b11c6e2a56fb66470673b2a1393a8d45e01e293dfd55d6471aeffe4f135309",
+      "papel": "Mapa quadro a quadro (0..359) e por tomada (S001-S009) em timebase 1/12288.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "PREVIS-15S-PARECER-EXECUCAO",
+      "kind": "parecer privado",
+      "sha256": "d39dda24e4d73204c89f8d60a69fbf0bff341d98222b6851fd6ee8fca415340",
+      "papel": "Capacidades demonstradas, elementos provisórios, parecer de evolução e resultado cold-start.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "CHECKPOINT-LOCAL-RECUPERAVEL",
+      "kind": "JSON privado checkpoint",
+      "sha256": "144d432ce7f03935c762b9216ab83db45221fc4b8d9f0c1523d0ac2d7688ab35",
+      "papel": "Último checkpoint operacional local verificado antes da publicação 2026-12-08.11.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
     }
   ],
   "ausentes": [
@@ -565,5 +613,5 @@
       "status": "retorno pendente"
     }
   ],
-  "snapshot_revision": "2026-12-08.9"
+  "snapshot_revision": "2026-12-08.11"
 }

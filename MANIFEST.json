@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0.0",
   "snapshot": "2026-12-08",
-  "snapshot_revision": "2026-12-08.10",
+  "snapshot_revision": "2026-12-08.11",
   "scope": "documentação pública sanitizada",
   "public_visual_assets": [],
   "file_counts": {
+    ".json": 3,
     ".md": 28,
-    ".json": 4,
     ".txt": 1
   },
   "self_hash": "O manifesto é verificado pelo commit Git; sua própria entrada fica fora desta lista.",
-  "previous_public_commit": "5410d9cd427e906085cd1992e66deaca93cc9b67",
+  "previous_public_commit": "71fb72a3939f79ae19f2e42a8d390938550c5f3f",
   "files": [
     {
       "path": "AGENTS.md",
@@ -32,8 +32,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 5103,
-      "sha256": "3e60e1c20728a0c598d09160c481db3c37dc36f7d8303836e1c9517ffc233ee6",
+      "bytes": 5840,
+      "sha256": "843b03b3edfebfcad7369ba12be6fb4c0c1053cd9fdf85746b3187b02acf69ed",
       "classification": "documentacao_publica"
     },
     {
@@ -56,20 +56,20 @@
     },
     {
       "path": "CURRENT_STATE.md",
-      "bytes": 2817,
-      "sha256": "a1070a78991fc83331157b6718d535c4990708b0fbfd483a4d1b0cda0765b17a",
+      "bytes": 3126,
+      "sha256": "7e482e6606aa6044ac68de3abc851553d383ca427f30349b51438dc5f3a02d96",
       "classification": "documentacao_publica"
     },
     {
       "path": "DECISIONS.md",
-      "bytes": 8230,
-      "sha256": "5c62079f3da7940c3ebbf689eb7624994e0b8b589c5ace78088205f690e37bf7",
+      "bytes": 9183,
+      "sha256": "72bcc1855aba7b82e73cf5560c2e9c571b551fed5173b9a621088798578ed22f",
       "classification": "documentacao_publica"
     },
     {
       "path": "EVIDENCE_INDEX.json",
-      "bytes": 20373,
-      "sha256": "38647b41be874cfb2cb7d9a7ad96d46bd5148d34b72156f58dda3f94ffff4da3",
+      "bytes": 22403,
+      "sha256": "45c99f2a91f232d341462541c54bb8abef370ec519036d4078698479e5e63ff8",
       "classification": "documentacao_publica"
     },
     {
@@ -140,20 +140,20 @@
     },
     {
       "path": "LLM_CONTEXT.md",
-      "bytes": 12382,
-      "sha256": "3986e08d5fd0e7596b80489b4fa11beeb797893e3986a5fb231c111c254a98e5",
+      "bytes": 12380,
+      "sha256": "5f5adcb391f3c302c511020a1d7001120dc0e7150f884ffa538d2cf63a13d70f",
       "classification": "documentacao_publica"
     },
     {
       "path": "llms.txt",
-      "bytes": 1641,
-      "sha256": "82cd2443c2c28599e1e071b3c54ee8eebd73198c670c77ee5cbbde0a67bf18c1",
+      "bytes": 1741,
+      "sha256": "88303ca0b8bca7df3ff6dc475f660a30ba44ff15807f03787864140c89655c4f",
       "classification": "documentacao_publica"
     },
     {
       "path": "NEXT_ACTION.md",
-      "bytes": 2618,
-      "sha256": "38240670d85c5652220fca969e23e6a707af31b185a6096a7f68b04d54831eb9",
+      "bytes": 2575,
+      "sha256": "dc3f775fd6b70636460d4e0262b15d3b8acded978c6dab67b7ca4ab2c171bd47",
       "classification": "documentacao_publica"
     },
     {
@@ -164,8 +164,8 @@
     },
     {
       "path": "PROJECT_STATE.json",
-      "bytes": 10931,
-      "sha256": "59e1f826ee1b5b391060a1b3f6176530e83751c9ad5f99d57c373de44623aba0",
+      "bytes": 11528,
+      "sha256": "521b21406ba99e97513823be71caee05b269937d5df07642bfb3bed1449b03fa",
       "classification": "documentacao_publica"
     },
     {
@@ -188,8 +188,8 @@
     },
     {
       "path": "START_HERE.md",
-      "bytes": 3073,
-      "sha256": "255c8e4d54e58172a0a8c44685a0d2368c0c66219dc588fb42d10663694f6a86",
+      "bytes": 3132,
+      "sha256": "807e917913705fbfbd55379e154c7c90f1a859d5abebb232f98fb8c903089963",
       "classification": "documentacao_publica"
     },
     {
@@ -200,8 +200,8 @@
     },
     {
       "path": "VALIDATION.md",
-      "bytes": 5420,
-      "sha256": "e478f7f158793537b251bb08f841264009035e8ce35c45d9aa1eba60c62148e9",
+      "bytes": 6207,
+      "sha256": "425db1570536dca24795df640eedac5c3418d6d8a43a59c29e4a22495e929388",
       "classification": "documentacao_publica"
     }
   ]

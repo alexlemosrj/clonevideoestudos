@@ -1,8 +1,8 @@
 # Comece aqui
 
-**Snapshot 2026-12-08.10 · G3-A.** P9-S1 permanece aceito. P10-L2 tem recomendação de aceite estático. P7-L1 e P2-L2 têm recomendação de reprovação como stills finais e seguem disponíveis como provas de oclusão e gesto. Os três pareceres aguardam decisão humana. G3-B segue bloqueado. A pesquisa temporal local de S009 foi executada com autorização pontual e ficou reprovada. O ensaio generativo e a previs local têm autorizações próprias. [Resultado e próxima ação](NEXT_ACTION.md).
+**Snapshot 2026-12-08.11 · G3-A.** P9-S1 permanece aceito. P10-L2 tem recomendação de aceite estático. P7-L1 e P2-L2 têm recomendação de reprovação como stills finais e seguem disponíveis como provas de oclusão e gesto. Os três pareceres aguardam decisão humana. G3-B segue bloqueado. A pesquisa temporal local de S009 foi executada com autorização pontual e ficou reprovada. O ensaio generativo e a previs local têm autorizações próprias. [Resultado e próxima ação](NEXT_ACTION.md).
 
-**Retomada imediata:** [Handoff Gemini](HANDOFF_GEMINI.md) — sessão recuperada por Gemini no Antigravity; pacote temporal e previs consolidados para autorizações separadas do Product Owner.
+**Retomada imediata:** [Handoff Gemini](HANDOFF_GEMINI.md) — previs esquemática local de 15 s executada e verificada em CPU (US$ 0) e protocolo de checkpoints validado em cold-start; aguardando avaliação da previs e decisões para a prova temporal.
 
 **Obrigatório em toda sessão:** [Protocolo de checkpoints](CHECKPOINT_PROTOCOL.md). Salve durante o trabalho; não apenas ao encerrar.
 

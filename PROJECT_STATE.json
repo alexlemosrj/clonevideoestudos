@@ -212,12 +212,13 @@
     }
   ],
   "next_action": {
-    "id": "PIVOT-TEMPORAL-PREVIS-15S",
-    "status": "aguarda_decisoes_de_escopo_separado",
+    "id": "AVALIACAO-PREVIS-15S-E-DECISAO-TEMPORAL",
+    "status": "previs_15s_executada_aguarda_avaliacao_e_decisao_wan",
     "inputs": [
-      "S009-PACOTE-GENERATIVO",
-      "PREVIS-15S-MAPA",
-      "PREVIS-15S-PARECER"
+      "PREVIS-15S-MP4-AUDIO-GUIA",
+      "PREVIS-15S-FOLHA-CONTATO",
+      "PREVIS-15S-PARECER-EXECUCAO",
+      "S009-PACOTE-GENERATIVO"
     ],
     "record": "NEXT_ACTION.md"
   },
@@ -240,9 +241,9 @@
     "novas_variantes_locais": 3,
     "novas_pranchas_privadas": 3
   },
-  "snapshot_revision": "2026-12-08.10",
+  "snapshot_revision": "2026-12-08.11",
   "distribution": "documentacao_publica_sanitizada",
-  "predecessor_local": "2026-12-08.9",
+  "predecessor_local": "2026-12-08.10",
   "providers": {
     "record": "PROVEDORES_VISUAL_REMAKE.md",
     "private_balances": "heygen_api_verificado_privadamente_fora_escopo_s009; fal_balance_aguarda_confirmacao_privada_po",
@@ -330,13 +331,28 @@
     "evidence": "S009-PACOTE-GENERATIVO"
   },
   "previs_15s": {
-    "status": "go_tecnico_condicional_sem_execucao",
+    "status": "executada_aguarda_avaliacao_humana",
+    "artistic_approval": false,
     "shot_count": 9,
     "frame_count": 360,
+    "physical_cuts": 8,
     "fps": "24/1",
+    "timebase": "1/12288",
+    "resolution": [
+      360,
+      640
+    ],
+    "audio_mode": "audio_guia_sintetico_proprio_e_versao_silenciosa",
     "external_budget_usd": 0,
-    "record": "PREVIS-15S-PARECER",
-    "timeline": "PREVIS-15S-MAPA"
+    "external_spend_usd": 0,
+    "ffprobe_verified": true,
+    "record": "PREVIS-15S-PARECER-EXECUCAO",
+    "timeline": "PREVIS-15S-MAPA-PTS",
+    "outputs": [
+      "PREVIS-15S-MP4-AUDIO-GUIA",
+      "PREVIS-15S-MP4-SILENCIOSA",
+      "PREVIS-15S-FOLHA-CONTATO"
+    ]
   },
   "checkpoint_policy": {
     "record": "CHECKPOINT_PROTOCOL.md",
@@ -345,6 +361,9 @@
     "public_interval_minutes_if_material_changes": 30,
     "event_driven": true,
     "background_service_installed": false,
+    "local_cli_helper_tested": true,
+    "cold_start_recovery_tested": true,
+    "bmad_memory_integrated": true,
     "scope": "agentes ativos; publicação sanitizada e autorizada"
   }
 }
