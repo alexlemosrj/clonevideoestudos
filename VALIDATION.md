@@ -61,3 +61,7 @@ Verificado `CP-011` (`PASS`, 7 artefatos) e conferidos por SHA-256 os insumos of
 ## Snapshot 2026-12-09.2
 
 Concluído o lote de geração gratuita no Google Flow via Microsoft Edge (`7` keyframes 1K `768x1376` em `Nano Banana 2.1`, modo Imagem, `0 créditos`, custo externo `US$ 0,00`, `0` frames do benchmark). Validada a correção da trança de Iara em `KF-S009-TURN_try2` (resolução em 2ª tentativa após `try1` reprovada) e conferido `--dry-run` (`PASS`: `360` quadros, `9` tomadas, `8` cortes físicos, `10` hashes verificados, `7` candidatos técnicos, `NO-GO` artístico preservado). Auditados os checkpoints `CP-019`–`CP-021` (`within_limits=false` por `elapsed_minutes > 10.0`), mantendo manifesto, JSONs, links relativos e sanitização aprovados antes do envio.
+
+## Snapshot 2026-12-09.3
+
+Revisão focada concluída a custo zero (`0 créditos` no Google Flow via Microsoft Edge CDP): `KF-S006_try3`, `KF-S008A_try2` e `KF-S003_try3` inspecionadas visualmente e aprovadas em `TECH_PASS` 13/13 (`ARTISTIC_ACCEPTANCE_PENDING`, total de 13 tentativas arquivadas em 7 keyframes). Conferido SHA-256 intacto de `S009-PREFLIGHT-WAN22` (0 vídeos gerados). Validado `--dry-run` da timeline mestre (`PASS`: `360` quadros, `9` tomadas, `8` cortes, `10` hashes verificados, `7` candidatos técnicos, `0` benchmark, `NO-GO`). Storyboard atualizado verificado no Edge (`21/21` imagens carregadas, `broken=[]`), cadência de checkpoints `within_limits=true` e auditoria de sanitização/links/hashes aprovada antes do envio.

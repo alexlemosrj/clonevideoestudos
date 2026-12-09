@@ -1,5 +1,11 @@
 # Histórico do acervo público
 
+## 2026-12-09.3 · revisão focada 7/7 TECH_PASS, dossiê S004 e pacotes de animação 15 s
+
+- Concluída a revisão focada no Google Flow via Microsoft Edge (`0 créditos`, `US$ 0,00`, teto de 3 tentativas): `KF-S006_try3`, `KF-S008A_try2` e `KF-S003_try3` atingiram `TECH_PASS` 13/13 mantendo os 7 `try1` preservados e `ARTISTIC_ACCEPTANCE_PENDING`.
+- Integrados checkpoints por evento no executor do Flow (`within_limits=true`), concluído dossiê óptico não bloqueante de `S004` (Opções Autorais A/B/C) e gerados pacotes de animação de 11 campos para todas as 9 tomadas preservando o pacote `Wan 2.2` de `S009`.
+- Atualizado o storyboard realista com os 6 blocos obrigatórios no Microsoft Edge (`21/21` imagens OK) e validada a timeline mestre (`--dry-run PASS`: `360` quadros, `9` tomadas, `8` cortes, `0` benchmark, `NO-GO`). [Estado](CURRENT_STATE.md) · [Próxima ação](NEXT_ACTION.md).
+
 ## 2026-12-09.2 · consolidação do lote Flow (7 keyframes) e auditoria de cadência
 
 - Concluído o lote autônomo gratuito no Google Flow via Microsoft Edge dedicado (`Nano Banana 2.1`, modo Imagem, `9:16`, `x1`, `0 créditos`, `US$ 0,00` externos): gerados 7 keyframes 1K (`S005`, `S008A`, `S008B`, `S009-TURN try2`, `S001`, `S006`, `S003`), com `S004` adiado por vínculo óptico.

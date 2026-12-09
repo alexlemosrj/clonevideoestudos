@@ -1,15 +1,17 @@
-# Próxima ação · correção focada, dossiê S004 e preparação temporal (`2026-12-09.2`)
+# Próxima ação · rodada única de aceite e autorização P0 (`2026-12-09.3`)
 
-**Snapshot 2026-12-09.2 · Custo externo acumulado: US$ 0,00.** Lote Flow base concluído (`7` keyframes a `0` créditos) e `NO-GO` artístico / `G3-B` / `G4` preservados. [Estado](CURRENT_STATE.md) · [Operação](OPERATIONS.md).
+**Snapshot 2026-12-09.3 · Custo externo acumulado: US$ 0,00.** Storyboard consolidado com comparativos, estado dos 9 planos, pacotes temporais e menor caminho executável já carregado no Microsoft Edge dedicado. [Estado](CURRENT_STATE.md) · [Operação](OPERATIONS.md).
 
-## Em execução imediata (sem gasto externo)
+## Decisão única do Product Owner (no Storyboard aberto no Edge)
 
-1. **Cadência por evento:** vincular checkpoints automáticos via `checkpoint_helper.py` antes da submissão, após retorno, após avaliação, após correção e antes de operações longas (sem daemon no SO).
-2. **Revisão focada (Missão 3):** reavaliar e corrigir exclusivamente `S008A` (bracelete direito), `S006` (mão direita com 5 dedos visíveis) e `S003` (trança dorsal legível e coerência de espelho), mantendo intactos os 7 candidatos já gerados e sem regerar `S005`, `S008B`, `S009-TURN` e `S001`.
-3. **Análise óptica `S004` (Missão 4):** recuperar evidências das 4 aparições periféricas, determinar coerência física ou estruturar alternativa autoral para decisão humana, sem bloquear as demais tomadas.
-4. **Pacotes de animação 15 s (Missão 5):** mapear os 11 campos temporais nas 9 tomadas (`360` quadros em `1/12288`), separar rotas gratuitas vs créditos e preservar intacto o pacote `Wan 2.2` de `S009`.
+1. **Aceite artístico dos 7 keyframes `TECH_PASS` (`ARTISTIC_ACCEPTANCE_PENDING`):** `KF-S001_try1`, `KF-S003_try3`, `KF-S005_try1`, `KF-S006_try3`, `KF-S008A_try2`, `KF-S008B_try1` e `KF-S009-TURN_try2` (além de `P10-L2`, `P7-L1`, `P2-L2`).
+2. **Vínculos ópticos pendentes:** escolher a Opção Autoral de **`S004`** (A inclinada ~20–25° recomendada, B vertical 18 mm, ou C poética) e o vão óptico de **`S007`**.
+3. **Autorização `P0` (`S009` · `Wan 2.2 Animate Replace` 480p 5 s):** confirmar saldo privado `>= US$ 0,32`, custo efetivo e direitos de envio externo **ou** autorizar captura própria equivalente de 5 s (`US$ 0`). (`HeyGen` permanece vedado).
 
-## Rodada única do Product Owner (após consolidação no Microsoft Edge)
+## Menor caminho executável pós-autorização (15 s realistas)
 
-- Avaliar storyboard atualizado, comparativos `try1` vs correções, alternativas de `S004` e pacotes prontos de animação.
-- Decidir autorização `P0` de `S009` (`Wan 2.2 Animate Replace` 480p 5 s `<= US$ 0,32` ou captura própria 5 s) e rota dos demais planos. [Índice](EVIDENCE_INDEX.json).
+1. Executar `P0` (`S009`, `4,625 s`) com compositor local protegido por guardas.
+2. Produzir planos gratuitos (`US$ 0`): `S001`, `S005`, `S004` (Flow 0 créditos + CPU), `S002` (captura própria mãos) e `S006` (captura própria mão ou I2V curto).
+3. Produzir híbridos (`S003` em 2 mattes CPU ou I2V 1 s; `S007` multicamadas após placa limpa e janela de fala `5,345–6,065 s`).
+4. Produzir `S008` (`3,958 s`) via I2V `KF-S008A_try2 -> KF-S008B_try1` após `S009`.
+5. Compilar a timeline mestre (`360` quadros em `1/12288`) e somente então submeter `G3-B` e `G4`. [Índice](EVIDENCE_INDEX.json).

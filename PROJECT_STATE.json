@@ -242,9 +242,9 @@
     "novas_variantes_locais": 3,
     "novas_pranchas_privadas": 3
   },
-  "snapshot_revision": "2026-12-09.2",
+  "snapshot_revision": "2026-12-09.3",
   "distribution": "documentacao_publica_sanitizada",
-  "predecessor_local": "2026-12-09.1",
+  "predecessor_local": "2026-12-09.2",
   "providers": {
     "record": "PROVEDORES_VISUAL_REMAKE.md",
     "private_balances": "heygen_api_verificado_privadamente_fora_escopo_s009; fal_balance_aguarda_confirmacao_privada_po",
@@ -487,37 +487,33 @@
   },
   "sprint_2026_12_09": {
     "entry_checkpoint": "CP-011",
-    "latest_local_checkpoint": "CP-023",
+    "latest_local_checkpoint": "CP-045",
+    "cadence_within_limits": true,
     "edge_review_tabs_opened": true,
+    "storyboard_loaded_in_edge": true,
     "s009_preflight_ready": true,
     "s009_submitted": false,
     "flow_batch_completed": true,
-    "keyframes_generated_count": 7,
-    "keyframes_generated": [
-      "S005",
-      "S008A",
-      "S008B",
-      "S009-TURN (try2)",
-      "S001",
-      "S006",
-      "S003"
+    "keyframes_tech_pass_count": 7,
+    "keyframes_tech_pass": [
+      "KF-S001 (try1)",
+      "KF-S003 (try3)",
+      "KF-S005 (try1)",
+      "KF-S006 (try3)",
+      "KF-S008A (try2)",
+      "KF-S008B (try1)",
+      "KF-S009-TURN (try2)"
     ],
-    "s004_status": "adiado_vinculo_optico",
-    "s009_turn_braid_fix": "try1_fail_to_try2_tech_pass",
-    "under_focused_review": [
-      "S008A",
-      "S006",
-      "S003"
-    ],
-    "cadence_root_cause_identified": true,
+    "s004_status": "aguarda_decisao_optica_po_nao_bloqueante",
+    "animation_packages_ready": 9,
     "timeline_15s_dry_run": "PASS",
     "external_spend_usd": 0.0,
     "artistic_gate": "NO-GO",
     "g3_b": "BLOQUEADO",
     "g4": "BLOQUEADO",
     "pending_single_human_round": [
-      "Aceite artistico humano dos keyframes Flow (apos revisao focada S008A/S006/S003)",
-      "Decisao optica S004 e S007; decisoes P10-L2, P7-L1, P2-L2; Previs V2 e G001",
+      "Aceite artistico humano dos 7 keyframes TECH_PASS no Storyboard aberto no Edge",
+      "Decisao optica S004 (Opcao A inclinada recomendada / B / C) e S007; decisoes P10-L2, P7-L1, P2-L2",
       "Autorizacao P0 S009 Wan 2.2 (saldo >= US$ 0.32, custo efetivo, direitos ou captura propria 5s)"
     ]
   }

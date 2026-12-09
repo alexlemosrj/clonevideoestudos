@@ -737,16 +737,16 @@
     {
       "id": "FLOW-BATCH-LEDGER",
       "kind": "JSON privado controle lote",
-      "sha256": "3ac47d12a04efb12f678dc77e25da4d2bb733808262b6930089aa0d249383353",
-      "papel": "Ledger do lote Flow concluido (8 tentativas / 7 tomadas geradas a 0 creditos).",
+      "sha256": "7ad02b1f391caa47a70c2e0b78de9580ea15ca9fe3549ffc75b4506f426055d2",
+      "papel": "Ledger completo do lote Flow (13 tentativas, 7 vencedores TECH_PASS, 0 creditos).",
       "acesso": "privado",
       "publicacao_bytes": "retida"
     },
     {
       "id": "TIMELINE-15S-MATERIALIZACAO-JSON",
       "kind": "JSON privado timeline",
-      "sha256": "5dd0bc4ea57ac7aed2bb4bebb1836cbe0a0e5a6b7436c5cfacfa6daeb225edb5",
-      "papel": "Timeline 360q / 9 tomadas com candidatos tecnicos e gates NO-GO.",
+      "sha256": "fcf9796061a18325605b8586b3c872a2306d4eccde85c9b32f1ec9a3f696bd07",
+      "papel": "Timeline 360q / 9 tomadas atualizada com 7 candidatos TECH_PASS e gates NO-GO.",
       "acesso": "privado",
       "publicacao_bytes": "retida"
     },
@@ -761,8 +761,8 @@
     {
       "id": "STORYBOARD-REALISTA-2026-12-09",
       "kind": "HTML privado storyboard",
-      "sha256": "1aa758410aa063fc02004f7ac2c84df4a65cc258f79c279c319dcfbd1b31f5fb",
-      "papel": "Storyboard realista do lote Flow aberto no Microsoft Edge para avaliacao.",
+      "sha256": "6c0dfc75b45e50b87e15ed42e0e5a44cf9c2ac0927ce5745e1b35dfa4f307dee",
+      "papel": "Storyboard consolidado (6 blocos obrigatorios) carregado no Microsoft Edge.",
       "acesso": "privado",
       "publicacao_bytes": "retida"
     },
@@ -778,7 +778,7 @@
       "id": "KF-S008A-TRY1",
       "kind": "keyframe privado 1K Flow",
       "sha256": "a6557439c44ac95f564f45a77e7d8988cf0572781d84826ab5e4f13c37f3b93d",
-      "papel": "Candidato KF-S008A tentativa 1 (TECH_PASS_COM_NOTA, 0 creditos).",
+      "papel": "Candidato KF-S008A tentativa 1 (TECH_FAIL, 0 creditos).",
       "acesso": "privado",
       "publicacao_bytes": "retida"
     },
@@ -818,7 +818,7 @@
       "id": "KF-S006-TRY1",
       "kind": "keyframe privado 1K Flow",
       "sha256": "5f928099734c9dc2c26bd6c688798e7cb03d1a71dafd3cd9bc2066dc9fd97404",
-      "papel": "Candidato KF-S006 tentativa 1 (TECH_PASS_COM_RESSALVAS, 0 creditos).",
+      "papel": "Candidato KF-S006 tentativa 1 (TECH_FAIL, 0 creditos).",
       "acesso": "privado",
       "publicacao_bytes": "retida"
     },
@@ -826,7 +826,63 @@
       "id": "KF-S003-TRY1",
       "kind": "keyframe privado 1K Flow",
       "sha256": "64f2dd19059e1d38fceee413cc50c49f551e29da552712d0258ff15bf8514eb9",
-      "papel": "Candidato KF-S003 tentativa 1 (TECH_PASS_COM_RESSALVA, 0 creditos).",
+      "papel": "Candidato KF-S003 tentativa 1 (TECH_FAIL, 0 creditos).",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "S004-ANALISE-OPTICA-JSON",
+      "kind": "JSON privado dossie S004",
+      "sha256": "863997b321fffc7be98d93a5f8bcd546048f105f08d17e9ac8b7dd776c8e3f72",
+      "papel": "Evidencias forenses e Opcoes Autorais A/B/C para S004 (nao bloqueante).",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "PACOTES-ANIMACAO-15S-JSON",
+      "kind": "JSON privado pacotes temporais",
+      "sha256": "7af9e95ea4d4833986df0df2e0448eb322155315d4f096c3b0f5bdd3e12d18f9",
+      "papel": "Contratos de animacao (11 campos nas 9 tomadas) + viabilidade US$0 vs creditos.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "KF-S008A-TRY2",
+      "kind": "keyframe privado 1K Flow",
+      "sha256": "b1c8eaa79b5cefc8d8bf6304f711d0d45d0d8b4ecd648a48582395264b23dfec",
+      "papel": "Candidato KF-S008A tentativa 2 (TECH_PASS, 0 creditos).",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "KF-S006-TRY2",
+      "kind": "keyframe privado 1K Flow",
+      "sha256": "39dd4f5933bb5e1aab15ae3effc9116c1347a5bd82114a15a6468fe68e3cbdd1",
+      "papel": "Candidato KF-S006 tentativa 2 (TECH_FAIL, 0 creditos).",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "KF-S006-TRY3",
+      "kind": "keyframe privado 1K Flow",
+      "sha256": "457db75086b5b8a878a9037ac33c29214408772e5439ad96d03aa7b7a3dce812",
+      "papel": "Candidato KF-S006 tentativa 3 (TECH_PASS, 0 creditos).",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "KF-S003-TRY2",
+      "kind": "keyframe privado 1K Flow",
+      "sha256": "693565143ebb9a86a6b7517f586809b9bdaa9bb1477cc81f2f3a293b51a94c86",
+      "papel": "Candidato KF-S003 tentativa 2 (TECH_FAIL, 0 creditos).",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "KF-S003-TRY3",
+      "kind": "keyframe privado 1K Flow",
+      "sha256": "2bda6be77a233e7726186e8397a02d7ceb450bcfee8df3c121815f97e452780c",
+      "papel": "Candidato KF-S003 tentativa 3 (TECH_PASS, 0 creditos).",
       "acesso": "privado",
       "publicacao_bytes": "retida"
     }
@@ -853,5 +909,5 @@
       "status": "retorno pendente"
     }
   ],
-  "snapshot_revision": "2026-12-09.2"
+  "snapshot_revision": "2026-12-09.3"
 }
