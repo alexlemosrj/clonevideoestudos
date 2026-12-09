@@ -65,3 +65,7 @@ Concluído o lote de geração gratuita no Google Flow via Microsoft Edge (`7` k
 ## Snapshot 2026-12-09.3
 
 Revisão focada concluída a custo zero (`0 créditos` no Google Flow via Microsoft Edge CDP): `KF-S006_try3`, `KF-S008A_try2` e `KF-S003_try3` inspecionadas visualmente e aprovadas em `TECH_PASS` 13/13 (`ARTISTIC_ACCEPTANCE_PENDING`, total de 13 tentativas arquivadas em 7 keyframes). Conferido SHA-256 intacto de `S009-PREFLIGHT-WAN22` (0 vídeos gerados). Validado `--dry-run` da timeline mestre (`PASS`: `360` quadros, `9` tomadas, `8` cortes, `10` hashes verificados, `7` candidatos técnicos, `0` benchmark, `NO-GO`). Storyboard atualizado verificado no Edge (`21/21` imagens carregadas, `broken=[]`), cadência de checkpoints `within_limits=true` e auditoria de sanitização/links/hashes aprovada antes do envio.
+
+## Snapshot 2026-12-09.4
+
+Checkpoint de pausa `CP-048` gravado e verificado via `checkpoint_helper.py verify` (`PASS`, `9` artefatos conferidos por SHA-256, `within_limits=true`, `background_service_installed=false`). Lacre `SHA256SUMS-PAUSA-2026-12-09` gerado para `30` arquivos da sprint e governança do repositório principal confirmada (`governança ok`), mantendo custo externo `US$ 0,00`, `NO-GO`, `G3-B` e `G4` bloqueados.

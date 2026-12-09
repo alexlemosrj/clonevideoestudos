@@ -242,9 +242,9 @@
     "novas_variantes_locais": 3,
     "novas_pranchas_privadas": 3
   },
-  "snapshot_revision": "2026-12-09.3",
+  "snapshot_revision": "2026-12-09.4",
   "distribution": "documentacao_publica_sanitizada",
-  "predecessor_local": "2026-12-09.2",
+  "predecessor_local": "2026-12-09.3",
   "providers": {
     "record": "PROVEDORES_VISUAL_REMAKE.md",
     "private_balances": "heygen_api_verificado_privadamente_fora_escopo_s009; fal_balance_aguarda_confirmacao_privada_po",
@@ -487,7 +487,7 @@
   },
   "sprint_2026_12_09": {
     "entry_checkpoint": "CP-011",
-    "latest_local_checkpoint": "CP-045",
+    "latest_local_checkpoint": "CP-048",
     "cadence_within_limits": true,
     "edge_review_tabs_opened": true,
     "storyboard_loaded_in_edge": true,
@@ -515,6 +515,9 @@
       "Aceite artistico humano dos 7 keyframes TECH_PASS no Storyboard aberto no Edge",
       "Decisao optica S004 (Opcao A inclinada recomendada / B / C) e S007; decisoes P10-L2, P7-L1, P2-L2",
       "Autorizacao P0 S009 Wan 2.2 (saldo >= US$ 0.32, custo efetivo, direitos ou captura propria 5s)"
-    ]
+    ],
+    "session_state": "paused_safely_recoverable",
+    "flow_attempts_total": 13,
+    "pause_handoff_sealed": true
   }
 }

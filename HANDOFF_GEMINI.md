@@ -1,5 +1,11 @@
 # Handoff operacional · Gemini no Antigravity
 
+**Atualização 2026-12-09.4 (checkpoint de pausa operacional 09/12 · `CP-048`):**
+- Sessão encerrada em pausa segura sobre **`CP-048`** (sucessor de `CP-047`, `within_limits=true`) e snapshot `2026-12-09.3` (`9c924a1`), com custo externo acumulado **US$ 0,00**, `NO-GO` artístico vigente, `G3-B` BLOQUEADO, `G4` BLOQUEADO e pacote `S009` `Wan 2.2` preservado sem submissão.
+- **Conquistas preservadas:** `7/7` keyframes `TECH_PASS` em `13` tentativas no Google Flow via Microsoft Edge dedicado (`KF-S001_try1`, `KF-S003_try3`, `KF-S005_try1`, `KF-S006_try3`, `KF-S008A_try2`, `KF-S008B_try1`, `KF-S009-TURN_try2`), todos os `try1`/intermediários intactos, `ARTISTIC_ACCEPTANCE_PENDING`, Seção 85 atualizada, `FLOW-BATCH-LEDGER.json`, `STORYBOARD-REALISTA-2026-12-09.html` carregado no Edge (`21/21` imagens OK), `PACOTES-ANIMACAO-15S.md`/`.json` (11 campos nas 9 tomadas), timeline mestre `360` quadros (`--dry-run PASS`), dossiê óptico `S004` (`Opções A/B/C`), `cp_evento.py` integrado e cadência corrigida (`CP-019`–`CP-021` auditados). Handoff privado e lacre `SHA256SUMS-PAUSA-2026-12-09` gravados (`30` artefatos).
+- **Não repetir na retomada:** não regerar os 7 keyframes `TECH_PASS` sem pedido expresso do PO, não repetir pesquisas de provedores, previs esquemáticas ou auditorias já concluídas.
+- **Próximo passo na retomada:** rodada única de avaliação do PO no Storyboard aberto no Edge (aceite artístico, opção `S004`, vão óptico `S007`, `P10-L2`/`P7-L1`/`P2-L2`) + autorização `P0` de `S009` (`Wan 2.2` `<= US$ 0,32` ou captura própria `5 s`).
+
 **Atualização 2026-12-08.13 (encerramento 08/12 → retomada 09/12):**
 - Sessão encerrada em **08/12/2026** com custo externo **US$ 0,00** e handoff privado consolidado (`HANDOFF-ENCERRAMENTO-2026-12-08`). Fase repetitiva de previs esquemáticas **encerrada**.
 - **Não repetir em 09/12:** engenharia reversa já concluída, auditorias gerais, pesquisa documental ampla de provedores, refinamentos estáticos sem hipótese nova, propagação determinística já reprovada, criação de novas centrais, planejamento de arquitetura sem necessidade demonstrada nem testes cold-start já aprovados.

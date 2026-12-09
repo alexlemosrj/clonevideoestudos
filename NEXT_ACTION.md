@@ -1,6 +1,6 @@
-# Próxima ação · rodada única de aceite e autorização P0 (`2026-12-09.3`)
+# Próxima ação · rodada única de aceite e autorização P0 (`2026-12-09.4`)
 
-**Snapshot 2026-12-09.3 · Custo externo acumulado: US$ 0,00.** Storyboard consolidado com comparativos, estado dos 9 planos, pacotes temporais e menor caminho executável já carregado no Microsoft Edge dedicado. [Estado](CURRENT_STATE.md) · [Operação](OPERATIONS.md).
+**Snapshot 2026-12-09.4 · Custo externo acumulado: US$ 0,00.** Storyboard consolidado com comparativos, estado dos 9 planos, pacotes temporais e menor caminho executável já carregado no Microsoft Edge dedicado. [Estado](CURRENT_STATE.md) · [Operação](OPERATIONS.md).
 
 ## Decisão única do Product Owner (no Storyboard aberto no Edge)
 
@@ -15,3 +15,5 @@
 3. Produzir híbridos (`S003` em 2 mattes CPU ou I2V 1 s; `S007` multicamadas após placa limpa e janela de fala `5,345–6,065 s`).
 4. Produzir `S008` (`3,958 s`) via I2V `KF-S008A_try2 -> KF-S008B_try1` após `S009`.
 5. Compilar a timeline mestre (`360` quadros em `1/12288`) e somente então submeter `G3-B` e `G4`. [Índice](EVIDENCE_INDEX.json).
+
+Consulte [HANDOFF_GEMINI.md](HANDOFF_GEMINI.md) para o resumo de retomada da pausa (`CP-048`).

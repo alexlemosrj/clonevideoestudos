@@ -885,6 +885,22 @@
       "papel": "Candidato KF-S003 tentativa 3 (TECH_PASS, 0 creditos).",
       "acesso": "privado",
       "publicacao_bytes": "retida"
+    },
+    {
+      "id": "HANDOFF-PAUSA-2026-12-09",
+      "kind": "documento privado handoff pausa",
+      "sha256": "411a8947de11f030ae9857eef816172644c9611976822447d0e9d616668391cf",
+      "papel": "Handoff operacional de pausa (CP-048) para retomada cold-start.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "SHA256SUMS-PAUSA-2026-12-09",
+      "kind": "lacre 30 arquivos pausa",
+      "sha256": "68f3ac1f0d1e0f83a23483adf645fa76505faa904d6637ee27e9069d39fe66df",
+      "papel": "Lacre SHA-256 completo dos artefatos da sprint na pausa de 09/12/2026.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
     }
   ],
   "ausentes": [
@@ -909,5 +925,5 @@
       "status": "retorno pendente"
     }
   ],
-  "snapshot_revision": "2026-12-09.3"
+  "snapshot_revision": "2026-12-09.4"
 }

@@ -1,5 +1,9 @@
 # Histórico do acervo público
 
+## 2026-12-09.4 · checkpoint de pausa e handoff operacional (`CP-048`)
+
+- Encerrada a sessão em pausa segura e recuperável (`CP-048`, `within_limits=true`, `status: PASS`, sem daemon de SO), preservando `7/7` keyframes `TECH_PASS` em `13` tentativas, retornos originais/corrigidos, Seção 85, `FLOW-BATCH-LEDGER`, Storyboard no Edge, `PACOTES-ANIMACAO-15S`, timeline `360` q, dossiê `S004`, pacote `S009` `Wan 2.2` intacto, `cp_evento.py` e custo externo `US$ 0,00`. [Handoff](HANDOFF_GEMINI.md) · [Próxima ação](NEXT_ACTION.md).
+
 ## 2026-12-09.3 · revisão focada 7/7 TECH_PASS, dossiê S004 e pacotes de animação 15 s
 
 - Concluída a revisão focada no Google Flow via Microsoft Edge (`0 créditos`, `US$ 0,00`, teto de 3 tentativas): `KF-S006_try3`, `KF-S008A_try2` e `KF-S003_try3` atingiram `TECH_PASS` 13/13 mantendo os 7 `try1` preservados e `ARTISTIC_ACCEPTANCE_PENDING`.
