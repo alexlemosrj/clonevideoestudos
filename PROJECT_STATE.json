@@ -242,9 +242,9 @@
     "novas_variantes_locais": 3,
     "novas_pranchas_privadas": 3
   },
-  "snapshot_revision": "2026-12-09.1",
+  "snapshot_revision": "2026-12-09.2",
   "distribution": "documentacao_publica_sanitizada",
-  "predecessor_local": "2026-12-08.13",
+  "predecessor_local": "2026-12-09.1",
   "providers": {
     "record": "PROVEDORES_VISUAL_REMAKE.md",
     "private_balances": "heygen_api_verificado_privadamente_fora_escopo_s009; fal_balance_aguarda_confirmacao_privada_po",
@@ -475,7 +475,7 @@
     }
   },
   "autonomous_flow_policy": {
-    "status": "incorporated_permanent_awaiting_batch_auth",
+    "status": "incorporated_permanent_and_executed_batch1",
     "provider": "Google Flow (Microsoft Edge authenticated session)",
     "model": "Nano Banana 2.1",
     "mode": "image_only_0_credits",
@@ -487,26 +487,38 @@
   },
   "sprint_2026_12_09": {
     "entry_checkpoint": "CP-011",
-    "latest_local_checkpoint": "CP-014",
+    "latest_local_checkpoint": "CP-023",
     "edge_review_tabs_opened": true,
     "s009_preflight_ready": true,
     "s009_submitted": false,
-    "missing_keyframes_packages_ready": 8,
-    "missing_keyframes_covered": [
-      "S001",
-      "S003",
-      "S004",
+    "flow_batch_completed": true,
+    "keyframes_generated_count": 7,
+    "keyframes_generated": [
       "S005",
+      "S008A",
+      "S008B",
+      "S009-TURN (try2)",
+      "S001",
       "S006",
-      "S008",
-      "S009_TURN"
+      "S003"
     ],
+    "s004_status": "adiado_vinculo_optico",
+    "s009_turn_braid_fix": "try1_fail_to_try2_tech_pass",
+    "under_focused_review": [
+      "S008A",
+      "S006",
+      "S003"
+    ],
+    "cadence_root_cause_identified": true,
     "timeline_15s_dry_run": "PASS",
     "external_spend_usd": 0.0,
+    "artistic_gate": "NO-GO",
+    "g3_b": "BLOQUEADO",
+    "g4": "BLOQUEADO",
     "pending_single_human_round": [
-      "Avaliacao Previs V2, Microprova G001, Comparativo S009, P10-L2, P7-L1, P2-L2 e vinculos opticos S004/S007",
-      "Autorizacao P0 S009 Wan 2.2 (saldo >= US$ 0.32, custo efetivo, direitos ou captura propria 5s)",
-      "Aprovacao em lote Flow (4 referencias oficiais sem benchmark, 13 criterios, direitos de envio e 0 creditos)"
+      "Aceite artistico humano dos keyframes Flow (apos revisao focada S008A/S006/S003)",
+      "Decisao optica S004 e S007; decisoes P10-L2, P7-L1, P2-L2; Previs V2 e G001",
+      "Autorizacao P0 S009 Wan 2.2 (saldo >= US$ 0.32, custo efetivo, direitos ou captura propria 5s)"
     ]
   }
 }

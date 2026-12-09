@@ -1,5 +1,12 @@
 # Histórico do acervo público
 
+## 2026-12-09.2 · consolidação do lote Flow (7 keyframes) e auditoria de cadência
+
+- Concluído o lote autônomo gratuito no Google Flow via Microsoft Edge dedicado (`Nano Banana 2.1`, modo Imagem, `9:16`, `x1`, `0 créditos`, `US$ 0,00` externos): gerados 7 keyframes 1K (`S005`, `S008A`, `S008B`, `S009-TURN try2`, `S001`, `S006`, `S003`), com `S004` adiado por vínculo óptico.
+- Validada correção inteligente de prompt na trança de Iara em `S009-TURN` (`try1` falhou com cabelo preso → `try2` aprovado tecnicamente com instrução anatômica explícita do lado esquerdo e 5 dedos).
+- Auditada a causa de `within_limits=false` em `CP-019`, `CP-020` e `CP-021`: estouro exclusivo do teto de `10 min` por agrupamento de etapas sem salvamento nas fronteiras de evento.
+- Aberta revisão focada para `S008A`, `S006` e `S003` preservando os 7 candidatos iniciais, `NO-GO` artístico e bloqueio de `G3-B`/`G4`. [Estado](CURRENT_STATE.md) · [Próxima ação](NEXT_ACTION.md).
+
 ## 2026-12-09.1 · sprint de materialização 15 s e operação autônoma Google Flow
 
 - Retomada sobre `CP-011` e snapshot `2026-12-08.13` com custo externo `US$ 0,00`, preparando a rodada única de avaliação humana no Microsoft Edge (Previs V2, Microprova G001, Comparativo S009, P10-L2, `Balance` da `fal.ai` e Google Flow).

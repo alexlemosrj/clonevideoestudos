@@ -737,16 +737,16 @@
     {
       "id": "FLOW-BATCH-LEDGER",
       "kind": "JSON privado controle lote",
-      "sha256": "acc7ccc1924ef6b2a6ae3232055af178bb09bb9b9302d97ffc0dc1a3d3d0e693",
-      "papel": "Estado inicial do lote autonomo de 8 keyframes (0 tentativas executadas).",
+      "sha256": "3ac47d12a04efb12f678dc77e25da4d2bb733808262b6930089aa0d249383353",
+      "papel": "Ledger do lote Flow concluido (8 tentativas / 7 tomadas geradas a 0 creditos).",
       "acesso": "privado",
       "publicacao_bytes": "retida"
     },
     {
       "id": "TIMELINE-15S-MATERIALIZACAO-JSON",
       "kind": "JSON privado timeline",
-      "sha256": "b2c3603f68d69a85d520994f77c675ea571c3c4f4595bc20188fff85b832f607",
-      "papel": "Timeline 360q / 9 tomadas com 9 campos por tomada e status de substituicao.",
+      "sha256": "5dd0bc4ea57ac7aed2bb4bebb1836cbe0a0e5a6b7436c5cfacfa6daeb225edb5",
+      "papel": "Timeline 360q / 9 tomadas com candidatos tecnicos e gates NO-GO.",
       "acesso": "privado",
       "publicacao_bytes": "retida"
     },
@@ -755,6 +755,78 @@
       "kind": "lacre 18 arquivos",
       "sha256": "38158651913089fde7fa9d15c3e6055bc8e7a06357eedd0c9a91cf3b1f1e024f",
       "papel": "Lacre SHA-256 dos artefatos da sprint 2026-12-09.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "STORYBOARD-REALISTA-2026-12-09",
+      "kind": "HTML privado storyboard",
+      "sha256": "1aa758410aa063fc02004f7ac2c84df4a65cc258f79c279c319dcfbd1b31f5fb",
+      "papel": "Storyboard realista do lote Flow aberto no Microsoft Edge para avaliacao.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "KF-S005-TRY1",
+      "kind": "keyframe privado 1K Flow",
+      "sha256": "fb9ba26f74afc6b1ad90dbf8e4945de44306e5fbbaac1638407576301c2f5799",
+      "papel": "Candidato KF-S005 tentativa 1 (TECH_PASS, 0 creditos).",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "KF-S008A-TRY1",
+      "kind": "keyframe privado 1K Flow",
+      "sha256": "a6557439c44ac95f564f45a77e7d8988cf0572781d84826ab5e4f13c37f3b93d",
+      "papel": "Candidato KF-S008A tentativa 1 (TECH_PASS_COM_NOTA, 0 creditos).",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "KF-S008B-TRY1",
+      "kind": "keyframe privado 1K Flow",
+      "sha256": "22098360b44e080ea6a8e0f99c4aa85259890808a3a1d5aaea67901bd550dd3b",
+      "papel": "Candidato KF-S008B tentativa 1 (TECH_PASS, 0 creditos).",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "KF-S009-TURN-TRY1",
+      "kind": "keyframe privado 1K Flow",
+      "sha256": "0198bf4c4a2e9c59c36c09f0b416d70a9ad681d491f971d3dec4dd40a1d0849e",
+      "papel": "Candidato KF-S009-TURN tentativa 1 (TECH_FAIL, 0 creditos).",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "KF-S009-TURN-TRY2",
+      "kind": "keyframe privado 1K Flow",
+      "sha256": "14a4b3b9702b2236ec61f86c6506d2695cf731679b745684702b771ae707b61e",
+      "papel": "Candidato KF-S009-TURN tentativa 2 (TECH_PASS, 0 creditos).",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "KF-S001-TRY1",
+      "kind": "keyframe privado 1K Flow",
+      "sha256": "381bad9560f9a8fb8e211dc3fb92e9022cad5d86d9696a822645190314cbd2e8",
+      "papel": "Candidato KF-S001 tentativa 1 (TECH_PASS, 0 creditos).",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "KF-S006-TRY1",
+      "kind": "keyframe privado 1K Flow",
+      "sha256": "5f928099734c9dc2c26bd6c688798e7cb03d1a71dafd3cd9bc2066dc9fd97404",
+      "papel": "Candidato KF-S006 tentativa 1 (TECH_PASS_COM_RESSALVAS, 0 creditos).",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "KF-S003-TRY1",
+      "kind": "keyframe privado 1K Flow",
+      "sha256": "64f2dd19059e1d38fceee413cc50c49f551e29da552712d0258ff15bf8514eb9",
+      "papel": "Candidato KF-S003 tentativa 1 (TECH_PASS_COM_RESSALVA, 0 creditos).",
       "acesso": "privado",
       "publicacao_bytes": "retida"
     }
@@ -781,5 +853,5 @@
       "status": "retorno pendente"
     }
   ],
-  "snapshot_revision": "2026-12-09.1"
+  "snapshot_revision": "2026-12-09.2"
 }

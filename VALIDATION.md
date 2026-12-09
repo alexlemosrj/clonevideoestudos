@@ -57,3 +57,7 @@ Handoff de encerramento (`HANDOFF-ENCERRAMENTO-2026-12-08`) gravado sem iniciar 
 ## Snapshot 2026-12-09.1
 
 Verificado `CP-011` (`PASS`, 7 artefatos) e conferidos por SHA-256 os insumos oficiais de Iara e Mia (`REF-H01-FRONT`, `REF-H01-BACK-V1`, `REF-F01-MASTER-V1`, `REF-F01-NEUTRO`). Validado `--dry-run` (`PASS`) do pipeline incremental da timeline de 15 s (`360` quadros, `9` tomadas, `8` cortes físicos, `timebase 1/12288`, `PTS 0..183808`, `0` frames do benchmark, `159` q provisórios estáticos, `201` q esquemáticos, `NO-GO` artístico vigente). Gravados checkpoints incrementais `CP-012`..`CP-014` via `checkpoint_helper.py` e auditados manifesto, JSONs, links relativos e sanitização antes do envio.
+
+## Snapshot 2026-12-09.2
+
+Concluído o lote de geração gratuita no Google Flow via Microsoft Edge (`7` keyframes 1K `768x1376` em `Nano Banana 2.1`, modo Imagem, `0 créditos`, custo externo `US$ 0,00`, `0` frames do benchmark). Validada a correção da trança de Iara em `KF-S009-TURN_try2` (resolução em 2ª tentativa após `try1` reprovada) e conferido `--dry-run` (`PASS`: `360` quadros, `9` tomadas, `8` cortes físicos, `10` hashes verificados, `7` candidatos técnicos, `NO-GO` artístico preservado). Auditados os checkpoints `CP-019`–`CP-021` (`within_limits=false` por `elapsed_minutes > 10.0`), mantendo manifesto, JSONs, links relativos e sanitização aprovados antes do envio.

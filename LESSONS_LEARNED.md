@@ -10,4 +10,7 @@
 - **Capacidade de interface é observacional.** Crop, prompt e indicação de custo vistos em determinada rodada descrevem aquele modo e momento. Procure evidência antes de usar um controle em outra execução.
 - **Estático e temporal pedem provas distintas.** P9 abre S009. P10 é o marco dorsal do mesmo plano. O par adjacente F0305/F0306 exige análise do movimento original por PTS quando o piloto for autorizado.
 
+- **Trança dorsal e lateralidade no Google Flow (`S009-TURN`):** em rotação corporal (`try1`), o modelo simplificou o penteado prendendo o cabelo mesmo com as referências anexadas. Reforçar no prompt `"ONE thick long braid clearly visible hanging down over her anatomical left shoulder and upper back, never pinned up, never a bun"` e `"five clearly defined fingers on each hand"` resolveu em 1 tentativa (`try2`) sem perder cenário nem iluminação. O mesmo princípio de explicitude anatômica + lado em quadro vale para acessórios (`S008A`) e mãos (`S006`).
+- **Cadência de checkpoints exige gatilho por evento:** salvar só ao fim de múltiplas gerações viola o teto de 10 minutos (`CP-019`–`CP-021`). Gravar antes da submissão, após o retorno, após avaliação, após correção e antes de operações longas mantém a recuperabilidade contínua.
+
 [Abordagens reprovadas](FAILED_APPROACHES.md) · [Decisões](DECISIONS.md).
