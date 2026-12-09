@@ -212,12 +212,14 @@
     }
   ],
   "next_action": {
-    "id": "AVALIACAO-PREVIS-15S-E-DECISAO-TEMPORAL",
-    "status": "previs_15s_executada_aguarda_avaliacao_e_decisao_wan",
+    "id": "AVALIACAO-PREVIS-V2-E-MICROPROVA-G001-E-DECISAO-S009",
+    "status": "previs_v2_e_generalizacao_executadas_aguardam_avaliacao_e_decisao_wan",
     "inputs": [
-      "PREVIS-15S-MP4-AUDIO-GUIA",
-      "PREVIS-15S-FOLHA-CONTATO",
-      "PREVIS-15S-PARECER-EXECUCAO",
+      "PREVIS-V2-15S-AUDIO-GUIA",
+      "FOLHA-CONTATO-COMPARATIVA-V1-VS-V2",
+      "G001-MP4-AUDIO-GUIA",
+      "G001-FOLHA-CONTATO",
+      "PLANO-GERACAO-REALISTA-15S",
       "S009-PACOTE-GENERATIVO"
     ],
     "record": "NEXT_ACTION.md"
@@ -241,9 +243,9 @@
     "novas_variantes_locais": 3,
     "novas_pranchas_privadas": 3
   },
-  "snapshot_revision": "2026-12-08.11",
+  "snapshot_revision": "2026-12-08.12",
   "distribution": "documentacao_publica_sanitizada",
-  "predecessor_local": "2026-12-08.10",
+  "predecessor_local": "2026-12-08.11",
   "providers": {
     "record": "PROVEDORES_VISUAL_REMAKE.md",
     "private_balances": "heygen_api_verificado_privadamente_fora_escopo_s009; fal_balance_aguarda_confirmacao_privada_po",
@@ -365,5 +367,66 @@
     "cold_start_recovery_tested": true,
     "bmad_memory_integrated": true,
     "scope": "agentes ativos; publicação sanitizada e autorizada"
+  },
+  "previs_v2_15s": {
+    "status": "executada_aguarda_avaliacao_humana",
+    "artistic_approval": false,
+    "shot_count": 9,
+    "frame_count": 360,
+    "upgraded_static_plate_frames": 159,
+    "schematic_preserved_frames": 201,
+    "plates_used": [
+      "P2-R2",
+      "P7-R2",
+      "P9-R2",
+      "P10-R2"
+    ],
+    "benchmark_frames_used_as_output": 0,
+    "fake_25d_motion_used": false,
+    "fps": "24/1",
+    "timebase": "1/12288",
+    "resolution": [
+      360,
+      640
+    ],
+    "external_spend_usd": 0,
+    "ffprobe_verified": true,
+    "wall_s": 20.088,
+    "cpu_s": 10.5,
+    "outputs": [
+      "PREVIS-V2-15S-AUDIO-GUIA",
+      "PREVIS-V2-15S-SILENCIOSA",
+      "FOLHA-CONTATO-COMPARATIVA-V1-VS-V2"
+    ]
+  },
+  "generalization_microproof_g001": {
+    "status": "executada_validada_p14_aguarda_avaliacao",
+    "schema_used": "CinematicPlan@6",
+    "new_engine_modules_created": 0,
+    "frame_count": 96,
+    "duration_s": 4.0,
+    "fps": "24/1",
+    "timebase": "1/12288",
+    "resolution": [
+      360,
+      640
+    ],
+    "external_spend_usd": 0,
+    "ffprobe_verified": true,
+    "wall_s": 5.325,
+    "cpu_s": 2.375,
+    "proves_universal_video_interpretation": false,
+    "outputs": [
+      "G001-MP4-AUDIO-GUIA",
+      "G001-MP4-SILENCIOSA",
+      "G001-FOLHA-CONTATO"
+    ]
+  },
+  "reuse_inventory": {
+    "reusable_and_demonstrated": 9,
+    "reusable_not_yet_tested_outside_benchmark": 2,
+    "dependent_on_implementation": 1,
+    "dependent_on_visual_generation": 2,
+    "human_interpretation_cross_cutting": 4
   }
 }

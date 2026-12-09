@@ -1,5 +1,12 @@
 # Histórico do acervo público
 
+## 2026-12-08.12 · Previs Visual V2, microprova de generalização G001 e plano realista
+
+- Inventariada a reutilização cinematográfica das 14 operações nos contratos P1.4 (9 reutilizáveis e demonstradas, 2 reutilizáveis fora do benchmark pendentes de teste externo, 1 dependente de implementação, 2 dependentes de geração visual, além de 4 critérios de interpretação humana).
+- Renderizada e verificada via `ffprobe` a **Previs Visual V2 de 15 s** (360 quadros, 24 fps, `1/12288`, custo US$ 0): 159 quadros com retornos inéditos estáticos (`P2-R2`, `P7-R2`, `P9-R2`, `P10-R2`) + PiP sincronizado do blocking V1 e 201 quadros esquemáticos preservados com lacunas explícitas, acompanhada de folha comparativa V1 vs V2.
+- Executada e validada nos contratos `CinematicPlan@6` a **Microprova de Generalização `G001`** (4,0 s, 96 quadros, *Oficina Noturna*, Iara + Mia, câmera `compound`, rack focus `f036–f060` e iluminação baixa-chave quente, sem novos módulos).
+- Consolidado o plano realista das 9 tomadas mantendo `S009-PACOTE-GENERATIVO` (`Wan 2.2 Animate Replace` 480p) como única próxima tomada priorizada e preservando `NO-GO` artístico de 15 s e `G3-B` bloqueado. [Próxima ação](NEXT_ACTION.md) · [Validação](VALIDATION.md).
+
 ## 2026-12-08.11 · previs esquemática 15 s executada e checkpoints validados
 
 - Incorporado `CHECKPOINT_PROTOCOL.md` ao grafo BMAD local e validado mecanismo CLI auxiliar isolado (sem daemon no SO) com teste simulado de recuperação cold-start (`PASS`).

@@ -1,13 +1,13 @@
 # InfinityAI Cinematic Director Engine
 
-> Acervo documental público de continuidade. Snapshot 2026-12-08.11. P9-S1 permanece aceito. P10-L2 tem recomendação de aceite estático. P7-L1 e P2-L2 têm recomendação de reprovação como stills finais e seguem disponíveis como provas de oclusão e gesto. Os três pareceres aguardam decisão humana. G3-B segue bloqueado. A pesquisa temporal isolada de S009 foi autorizada e executada. Gate experimental reprovado por cobertura e cintilação.
+> Acervo documental público de continuidade. Snapshot 2026-12-08.12. P9-S1 permanece aceito. P10-L2 tem recomendação de aceite estático. P7-L1 e P2-L2 têm recomendação de reprovação como stills finais e seguem disponíveis como provas de oclusão e gesto. Os três pareceres aguardam decisão humana. G3-B segue bloqueado. Previs Visual V2 (15 s) e Microprova de Generalização G001 (4,0 s) concluídas a custo US$ 0. A pesquisa temporal isolada de S009 foi autorizada e executada. Gate experimental reprovado por cobertura e cintilação.
 
 ## Leitura essencial
 - [Guia](START_HERE.md) — ordem e prompt de retomada.
 - [Governança](AGENTS.md) — papéis, segurança, critérios e encerramento.
 - [Contexto](LLM_CONTEXT.md) — produto, lições, estado e autorizações.
 - [Estado atual](CURRENT_STATE.md) — snapshot e quatro marcos.
-- [Próxima missão](NEXT_ACTION.md) — avaliação da previs 15 s executada e decisões pendentes da prova temporal.
+- [Próxima missão](NEXT_ACTION.md) — avaliação da Previs V2 e Microprova G001 e decisões pendentes da prova temporal única S009.
 - [Protocolo de checkpoints](CHECKPOINT_PROTOCOL.md) — salvamento incremental obrigatório.
 - [Handoff Gemini](HANDOFF_GEMINI.md) — continuidade operacional temporária e limites vigentes.
 

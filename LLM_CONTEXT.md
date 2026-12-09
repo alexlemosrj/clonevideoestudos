@@ -1,6 +1,6 @@
 # Contexto essencial · InfinityAI Cinematic Director
 
-Este texto acompanha o snapshot 2026-12-08.11. A fase em curso é **G3-A, validação estática**. P9-S1 permanece aceito. P10-L2 tem recomendação de aceite estático. P7-L1 e P2-L2 têm recomendação de reprovação como stills finais e seguem disponíveis como provas de oclusão e gesto. Os três pareceres aguardam decisão humana. G3-B segue bloqueado. Consulte [estado](CURRENT_STATE.md) e [próxima ação](NEXT_ACTION.md).
+Este texto acompanha o snapshot 2026-12-08.12. A fase em curso é **G3-A, validação estática**. P9-S1 permanece aceito. P10-L2 tem recomendação de aceite estático. P7-L1 e P2-L2 têm recomendação de reprovação como stills finais e seguem disponíveis como provas de oclusão e gesto. Os três pareceres aguardam decisão humana. G3-B segue bloqueado. Consulte [estado](CURRENT_STATE.md) e [próxima ação](NEXT_ACTION.md).
 
 ## Produto e objetivo
 
@@ -50,4 +50,4 @@ A rodada artística revisou P10, P7 e P2 com transferência localizada de materi
 
 ## Memória operacional durante a execução
 
-Siga [CHECKPOINT_PROTOCOL.md](CHECKPOINT_PROTOCOL.md): checkpoints locais frequentes, sínteses de decisões e evidências, publicação sanitizada incremental. Não dependa do fim da sessão. Previs local de 15 s executada e verificada; geração temporal externa segue condicionada ao saldo, autorização expressa, direitos por ativo e conferência de custo.
+Siga [CHECKPOINT_PROTOCOL.md](CHECKPOINT_PROTOCOL.md): checkpoints locais frequentes, sínteses de decisões e evidências, publicação sanitizada incremental. Não dependa do fim da sessão. Previs V1 (15 s), **Previs Visual V2 (15 s)** com placas inéditas estáticas + PiP V1 e lacunas identificadas, e **Microprova de Generalização `G001` (4,0 s)** fora do benchmark já foram executadas e verificadas em CPU (`US$ 0`); a geração temporal externa (`S009-PACOTE-GENERATIVO`) segue condicionada ao saldo, autorização expressa, direitos por ativo e conferência de custo, com `HeyGen` vedada para funções incompatíveis.

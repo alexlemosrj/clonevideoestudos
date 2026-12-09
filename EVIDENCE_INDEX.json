@@ -585,8 +585,104 @@
     {
       "id": "CHECKPOINT-LOCAL-RECUPERAVEL",
       "kind": "JSON privado checkpoint",
-      "sha256": "144d432ce7f03935c762b9216ab83db45221fc4b8d9f0c1523d0ac2d7688ab35",
-      "papel": "Último checkpoint operacional local verificado antes da publicação 2026-12-08.11.",
+      "sha256": "2f3e811e03ee1e1ecd8554ce3c9fd5035efc24b110202cc42d3a28e687587f8a",
+      "papel": "Último checkpoint local CP-009 antes da publicação 2026-12-08.12.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "INVENTARIO-REUTILIZACAO-CINEMATOGRAFICA",
+      "kind": "documento privado JSON/MD",
+      "sha256": "ed0453a70dd7067f981b560bac7ae2007cf12c8ebaa494b152ff873aebe371a1",
+      "papel": "Classificação das 14 operações cinematográficas nos contratos P1.4.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "INVENTARIO-ATIVOS-PREVIS-V2",
+      "kind": "documento privado MD",
+      "sha256": "a7bb1a9c33e0a2789d11da28d1b497cf5f2e9a80cb4b5ddc7748900d840cc8bf",
+      "papel": "Elegibilidade, hashes e lacunas dos ativos para Previs V2.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "PREVIS-V2-15S-AUDIO-GUIA",
+      "kind": "MP4 privado previs V2",
+      "sha256": "1a255fe7cded7bd77edf67f719e780d24b2774f020fc9c03ad56f0bfe1b1ea22",
+      "papel": "Previs Visual V2 15 s (159 q placas inéditas estáticas + PiP V1, 201 q esquemáticos).",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "PREVIS-V2-15S-SILENCIOSA",
+      "kind": "MP4 privado previs V2",
+      "sha256": "bf6ac1bd92c094c9680a7dc7a0028e33d6c7cb5d26c57d64c9971f2faa2a1a81",
+      "papel": "Previs Visual V2 15 s versão silenciosa.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "FOLHA-CONTATO-COMPARATIVA-V1-VS-V2",
+      "kind": "PNG privado comparativo",
+      "sha256": "ff0f405b97ca3701b0c83ee29d5aa89ed953acd11ed61fcc51fccd660e51addf",
+      "papel": "Folha comparativa V1 vs V2 em 10 momentos representativos.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "G001-MP4-AUDIO-GUIA",
+      "kind": "MP4 privado microprova",
+      "sha256": "accb615105c5a07ca6299ce15b4367d37adabab1cf5a1d1018a52deb297b26f3",
+      "papel": "Microprova inédita G001 (Oficina Noturna, 4,0 s, CinematicPlan@6).",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "G001-MP4-SILENCIOSA",
+      "kind": "MP4 privado microprova",
+      "sha256": "552d7059482f09e63f99dfc3c047d2e125989db322a170516c865ed51f280db5",
+      "papel": "Microprova inédita G001 versão silenciosa.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "G001-FOLHA-CONTATO",
+      "kind": "PNG privado microprova",
+      "sha256": "3c90366f1550c03c4f4a804f29b6718a835927a4213c0cb752e57d5d3c875427",
+      "papel": "Folha de contato 4 quadros da Microprova G001.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "G001-PARECER",
+      "kind": "parecer privado microprova",
+      "sha256": "182d4a19be08de36a921282f1ffa7fb89da08ce6c57a7583f76c6c149a56a436",
+      "papel": "Parecer técnico e limite de escopo da Microprova G001.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "PLANO-GERACAO-REALISTA-15S",
+      "kind": "plano privado geração",
+      "sha256": "df2b5af6904e19cb81067944440b595b1814821cc595fc642b59f4f6ac2746c3",
+      "papel": "Matriz realista das 9 tomadas e priorização única de S009.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "RELATORIO-CONSOLIDADO-V2",
+      "kind": "relatório privado consolidado",
+      "sha256": "ddea97ba648b5703d5cde163e489a13720b0990955d4d5cc19383c9ef4be0d44",
+      "papel": "Síntese das entregas V2, G001 e métricas medidas.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "SHA256SUMS-V2-E-GENERALIZACAO",
+      "kind": "lacre 23 arquivos",
+      "sha256": "8689e14da4bbf0c7fc2587b2b7d6324ca032c351f12e8b80d2f56aeffcf195a2",
+      "papel": "Lacre SHA-256 dos 23 artefatos produzidos na rodada.",
       "acesso": "privado",
       "publicacao_bytes": "retida"
     }
@@ -613,5 +709,5 @@
       "status": "retorno pendente"
     }
   ],
-  "snapshot_revision": "2026-12-08.11"
+  "snapshot_revision": "2026-12-08.12"
 }
