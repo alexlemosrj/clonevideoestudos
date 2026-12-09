@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot": "2026-12-08",
+  "snapshot": "2026-12-09",
   "public_visual_assets": 0,
   "recovery": "Solicite ao custodiante autorizado pelo ID e confira o SHA-256 antes de usar.",
   "rights": "RIGHTS_PROVENANCE.md",
@@ -693,6 +693,70 @@
       "papel": "Handoff consolidado 08/12 -> 09/12 com checkpoints, artefatos, gates, aprendizados e prioridades P0-P3.",
       "acesso": "privado",
       "publicacao_bytes": "retida"
+    },
+    {
+      "id": "S009-PREFLIGHT-WAN22-JSON",
+      "kind": "JSON privado preflight",
+      "sha256": "89c87e4747a80efb5f0161f862d81f88b283c0b5ce0fe97c2423951b9c808020",
+      "papel": "Preflight travado Wan 2.2 Animate Replace 480p 5s sem submissao.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "S009-PREFLIGHT-WAN22-MD",
+      "kind": "documento privado preflight",
+      "sha256": "b4ac83978518b9e24084bbd83571920c27f0bb3fd17f9dcc0b4604f51e3b5c36",
+      "papel": "Ficha operacional S009 com as 3 autorizacoes pendentes.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "PACOTES-KEYFRAMES-FALTANTES-JSON",
+      "kind": "JSON privado pacotes",
+      "sha256": "ac9a8d8e71f73499706060662d4111a450cef36374fd865a28c55a288532c8ea",
+      "papel": "Pacotes dos 7 keyframes faltantes + raccord S008B.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "REFERENCIAS-AUTORIZACAO-FLOW",
+      "kind": "JSON privado manifesto lote",
+      "sha256": "027765860648dbd66bd4318fd243c00a620b274337c7900ddf1065d8cffc1424",
+      "papel": "Manifesto de 4 referencias oficiais para aprovacao unica Flow (0 frames benchmark).",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "PROTOCOLO-OPERACAO-AUTONOMA-FLOW",
+      "kind": "documento privado protocolo",
+      "sha256": "853426af3f6187c93359f979ec96ea9f61d985096dafc2e79695c01f6698928c",
+      "papel": "Protocolo permanente de operacao autonoma Google Flow + Quality Gate 13 pontos.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "FLOW-BATCH-LEDGER",
+      "kind": "JSON privado controle lote",
+      "sha256": "acc7ccc1924ef6b2a6ae3232055af178bb09bb9b9302d97ffc0dc1a3d3d0e693",
+      "papel": "Estado inicial do lote autonomo de 8 keyframes (0 tentativas executadas).",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "TIMELINE-15S-MATERIALIZACAO-JSON",
+      "kind": "JSON privado timeline",
+      "sha256": "b2c3603f68d69a85d520994f77c675ea571c3c4f4595bc20188fff85b832f607",
+      "papel": "Timeline 360q / 9 tomadas com 9 campos por tomada e status de substituicao.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
+    },
+    {
+      "id": "SHA256SUMS-SPRINT-2026-12-09",
+      "kind": "lacre 18 arquivos",
+      "sha256": "38158651913089fde7fa9d15c3e6055bc8e7a06357eedd0c9a91cf3b1f1e024f",
+      "papel": "Lacre SHA-256 dos artefatos da sprint 2026-12-09.",
+      "acesso": "privado",
+      "publicacao_bytes": "retida"
     }
   ],
   "ausentes": [
@@ -717,5 +781,5 @@
       "status": "retorno pendente"
     }
   ],
-  "snapshot_revision": "2026-12-08.13"
+  "snapshot_revision": "2026-12-09.1"
 }

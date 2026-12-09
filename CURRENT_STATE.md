@@ -1,6 +1,15 @@
 # Estado atual
 
-**Snapshot 2026-12-08.13 · G3-A (Encerramento 08/12 → Retomada 09/12).** A rodada de refinamento estático foi encerrada com os pareceres da revisão 2026-12-08.5. P9-S1 e seu aceite estático foram preservados. Checkpoint P1.4 `761c1ba` e R3.1 continuam registrados no [histórico](HISTORY.md).
+**Snapshot 2026-12-09.1 · Sprint de Materialização Cinematográfica (15 s).** Retomada executada sobre `CP-011` e snapshot `2026-12-08.13` com custo externo **US$ 0,00**, núcleo intacto, arquivos lacrados preservados, `NO-GO` artístico de 15 s vigente e `G3-B`/`G4` bloqueados. [Próxima ação](NEXT_ACTION.md) · [Decisões](DECISIONS.md) · [Operação](OPERATIONS.md).
+
+- **Missão 1 (Recuperação e avaliação em rodada única):** `CP-011` (`PASS`, 7 artefatos) e integridade das 4 referências oficiais (`REF-H01-FRONT`, `REF-H01-BACK-V1`, `REF-F01-MASTER-V1`, `REF-F01-NEUTRO`) conferidos. Previs Visual V2, Microprova G001, Comparativo S009, P10-L2, página `Balance` da `fal.ai` e Google Flow abertos no Microsoft Edge para avaliação e liberação humana em rodada única.
+- **Missão 2 (Primeira tomada realista · `S009`):** preflight operacional de `Wan 2.2 Animate Replace` (`5 s`, `480p`, 1 submissão única, teto `US$ 0,32`, `HeyGen` vedado) preparado no acervo privado (`S009-PREFLIGHT-WAN22`) sem submissão antes das 3 autorizações indispensáveis (saldo disponível, custo efetivo e direitos de envio por ativo ou captura própria equivalente de 5 s).
+- **Missão 3 + Operação Autônoma Google Flow:** preparados os 8 pacotes cirúrgicos dos 7 keyframes faltantes (`S001`, `S003`, `S004`, `S005`, `S006`, `S008A/B`, `S009_TURN`) e o manifesto em lote de referências oficiais (`REFERENCIAS-AUTORIZACAO-FLOW`, zero frames do benchmark). Capacidade permanente de operação autônoma no Google Flow via Microsoft Edge (`14` passos, `13` critérios de Quality Gate, teto `3` tentativas e checkpoint imediato) incorporada à memória permanente BMAD e grafo.
+- **Missão 4 (Pipeline incremental dos 15 s):** timeline mestre de `360` quadros / `9` tomadas / `8` cortes físicos em `1/12288` estruturada (`TIMELINE-15S-MATERIALIZACAO`) e validada via `dry-run` (`PASS`, `159` q provisórios estáticos, `201` q esquemáticos, `0` frames do benchmark, `NO-GO` artístico preservado).
+
+---
+
+**Base consolidada anterior (2026-12-08.13 · G3-A):** P9-S1 e seu aceite estático seguem preservados. Checkpoint P1.4 `761c1ba` e R3.1 continuam registrados no [histórico](HISTORY.md).
 
 | Plano | Variante atual | Parecer | Estado humano |
 | --- | --- | --- | --- |

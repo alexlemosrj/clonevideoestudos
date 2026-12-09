@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot": "2026-12-08",
+  "snapshot": "2026-12-09",
   "project": "InfinityAI Cinematic Director Engine",
   "phase": {
     "id": "G3-A",
@@ -242,9 +242,9 @@
     "novas_variantes_locais": 3,
     "novas_pranchas_privadas": 3
   },
-  "snapshot_revision": "2026-12-08.13",
+  "snapshot_revision": "2026-12-09.1",
   "distribution": "documentacao_publica_sanitizada",
-  "predecessor_local": "2026-12-08.12",
+  "predecessor_local": "2026-12-08.13",
   "providers": {
     "record": "PROVEDORES_VISUAL_REMAKE.md",
     "private_balances": "heygen_api_verificado_privadamente_fora_escopo_s009; fal_balance_aguarda_confirmacao_privada_po",
@@ -473,5 +473,40 @@
       "G3-B": "bloqueado",
       "G4": "bloqueado"
     }
+  },
+  "autonomous_flow_policy": {
+    "status": "incorporated_permanent_awaiting_batch_auth",
+    "provider": "Google Flow (Microsoft Edge authenticated session)",
+    "model": "Nano Banana 2.1",
+    "mode": "image_only_0_credits",
+    "video_generation_authorized": false,
+    "quality_gate_criteria_count": 13,
+    "max_attempts_per_keyframe": 3,
+    "checkpoint_after_every_generation": true,
+    "distinguishes_tech_pass_from_human_acceptance": true
+  },
+  "sprint_2026_12_09": {
+    "entry_checkpoint": "CP-011",
+    "latest_local_checkpoint": "CP-014",
+    "edge_review_tabs_opened": true,
+    "s009_preflight_ready": true,
+    "s009_submitted": false,
+    "missing_keyframes_packages_ready": 8,
+    "missing_keyframes_covered": [
+      "S001",
+      "S003",
+      "S004",
+      "S005",
+      "S006",
+      "S008",
+      "S009_TURN"
+    ],
+    "timeline_15s_dry_run": "PASS",
+    "external_spend_usd": 0.0,
+    "pending_single_human_round": [
+      "Avaliacao Previs V2, Microprova G001, Comparativo S009, P10-L2, P7-L1, P2-L2 e vinculos opticos S004/S007",
+      "Autorizacao P0 S009 Wan 2.2 (saldo >= US$ 0.32, custo efetivo, direitos ou captura propria 5s)",
+      "Aprovacao em lote Flow (4 referencias oficiais sem benchmark, 13 criterios, direitos de envio e 0 creditos)"
+    ]
   }
 }

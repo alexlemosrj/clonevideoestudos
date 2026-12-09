@@ -53,3 +53,7 @@ Verificadas via `ffprobe` as versões MP4 da **Previs Visual V2 (15 s)** (`PREVI
 ## Snapshot 2026-12-08.13
 
 Handoff de encerramento (`HANDOFF-ENCERRAMENTO-2026-12-08`) gravado sem iniciar novos experimentos, gerações ou testes repetitivos, mantendo `CP-010` e `SHA256SUMS-V2-E-GENERALIZACAO` intactos, custo externo `US$ 0`, todos os gates preservados e manifesto, JSONs, links relativos e sanitização auditados antes do envio.
+
+## Snapshot 2026-12-09.1
+
+Verificado `CP-011` (`PASS`, 7 artefatos) e conferidos por SHA-256 os insumos oficiais de Iara e Mia (`REF-H01-FRONT`, `REF-H01-BACK-V1`, `REF-F01-MASTER-V1`, `REF-F01-NEUTRO`). Validado `--dry-run` (`PASS`) do pipeline incremental da timeline de 15 s (`360` quadros, `9` tomadas, `8` cortes físicos, `timebase 1/12288`, `PTS 0..183808`, `0` frames do benchmark, `159` q provisórios estáticos, `201` q esquemáticos, `NO-GO` artístico vigente). Gravados checkpoints incrementais `CP-012`..`CP-014` via `checkpoint_helper.py` e auditados manifesto, JSONs, links relativos e sanitização antes do envio.

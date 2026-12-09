@@ -1,5 +1,12 @@
 # Histórico do acervo público
 
+## 2026-12-09.1 · sprint de materialização 15 s e operação autônoma Google Flow
+
+- Retomada sobre `CP-011` e snapshot `2026-12-08.13` com custo externo `US$ 0,00`, preparando a rodada única de avaliação humana no Microsoft Edge (Previs V2, Microprova G001, Comparativo S009, P10-L2, `Balance` da `fal.ai` e Google Flow).
+- Preparado preflight `S009` (`Wan 2.2 Animate Replace`, 5 s, 480p, teto `US$ 0,32`, `HeyGen` vedado) sem submeter antes das 3 autorizações indispensáveis.
+- Preparados os pacotes e prompts cirúrgicos para os 7 keyframes faltantes (`S001`, `S003`, `S004`, `S005`, `S006`, `S008A/B`, `S009_TURN`) e incorporado o protocolo permanente de operação autônoma no Google Flow (`Quality Gate` de 13 critérios, máx. 3 tentativas e checkpoint imediato).
+- Validado em `--dry-run` (`PASS`) o pipeline incremental dos 15 s (`360` quadros, `9` tomadas, `8` cortes físicos, `1/12288`, `0` frames do benchmark, `NO-GO` artístico preservado). [Estado](CURRENT_STATE.md) · [Próxima ação](NEXT_ACTION.md).
+
 ## 2026-12-08.13 · handoff de encerramento 08/12 e prioridades 09/12
 
 - Consolidado o handoff de encerramento da sessão de `08/12/2026` (`HANDOFF-ENCERRAMENTO-2026-12-08`), preservando `CP-010`, todas as evidências de engenharia reversa, `P1.4`/`R3.1`, `S009` determinístico reprovado, Previs V1/V2, `G001` e `S009-PACOTE-GENERATIVO`, com custo externo `US$ 0`.

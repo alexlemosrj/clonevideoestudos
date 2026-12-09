@@ -23,3 +23,10 @@ Atualize os três documentos de estado e registre decisão, resultado e limitaç
 ## Salvamento incremental durante a sessão
 
 Execute o [protocolo permanente](CHECKPOINT_PROTOCOL.md) desde o primeiro passo. Grave o progresso, decisão fundamentada e próximo passo antes de iniciar outro lote. Aplique a cadência e os gatilhos de checkpoint também em caso de erro, interrupção e troca de agente.
+
+## Operação autônoma de keyframes no Google Flow (incorporada em 2026-12-09)
+
+1. **Aprovação única em lote:** o Product Owner aprova antecipadamente o manifesto de referências oficiais (sem frames do benchmark), os direitos de envio, os 13 critérios do Quality Gate e a condição gratuita em modo **Imagem** (`0 créditos` exibidos, sem geração de vídeo).
+2. **Ciclo autônomo por tomada:** selecionar próxima tomada → carregar contrato cinematográfico e prompt → anexar referências autorizadas → confirmar `0 créditos` na interface do Edge → gerar e baixar → inspecionar nos 13 critérios (identidade, anatomia, figurino, expressão, escala, perspectiva, profundidade, foco, iluminação, arte, oclusões, contato, continuidade).
+3. **Correção inteligente e teto:** até 3 tentativas por keyframe diagnosticando causa raiz (`prompt` vs `referência` vs `modelo`), preservando acertos. Se não resolver, preservar retornos, registrar bloqueio e avançar.
+4. **Memória imediata e trava de segurança:** gravar checkpoint após cada geração com prompt, config, referências, original, SHA-256, parecer, correções, aprendizados e próxima ação. Em cobrança inesperada ou erro, parar somente a operação afetada. Nunca ler credenciais ou tokens de sessão nem liberar `G3-B` ou `G4`.
